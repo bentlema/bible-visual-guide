@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Remove conflicting speech and smile cues from new reference drafts · January 1, 2027
+
+The shared intake and inventory compiler now handles “lips just parted”, the Midianite dreamer’s mid-sentence pose, the arrow gatherer’s visible teeth, the treasure finder’s grin and Joash’s speaking cue. Keep the existing global frontal instruction. Preserve historical source text, sealed replays, approval history and narrative expression. Rebuild prospective requests and their digests before use.
+
+Read-only comparison against the pinned December 31 snapshot verified all 3,426 prompt digests (3,387 primary and 39 later stages). Of these, 157 said “lips just parted”. The revised function changes 161 results relative to the previous function. All outputs remain distinct and a second pass leaves them unchanged. Of 174 candidate phrases in the original text, only two remain under the same scan, a subtle grin and a restrained grin. This is a targeted text check, not visual approval. No live inventory replacement, rendering or deployment.
+
 ## Align stage studies with frontal portrait standards while preserving age and sight · January 1, 2027
 
 Revised 204 editorial prompts. Across the 229 proposals, 213 now specify direct gaze and a square frontal pose, including the previous 24 corrections. Twelve newborn and infant studies retain supported heads and natural resting expressions. Captive Samson, aged Isaac and older Ahijah face forward without a forced sighted gaze. The concealed disciple remains a continuity study only. Keep upward glances, grief and speaking poses in the appropriate narrative scenes.

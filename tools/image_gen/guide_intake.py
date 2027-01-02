@@ -77,6 +77,13 @@ def family_direction(identity, version, cues):
 
 def portrait_expression(text):
     """Correct incompatible mouth cues only in new reference drafts."""
+    text = text.replace("His mouth is slightly open in mid-sentence.",
+                        "His lips rest together as he listens.")
+    text = text.replace("a faint gap between the front teeth in a natural smile",
+                        "a gentle closed-mouth smile")
+    text = text.replace("an irrepressible grin", "a subtle grin")
+    text = text.replace("Let his parted lips suggest a measured answer.",
+                        "Give him a focused look with relaxed, closed lips.")
     text = text.replace("calling out from mount Gerizim", "on mount Gerizim")
     text = text.replace("Part his lips naturally as if projecting his voice.",
                         "Keep his lips closed and his gaze focused.")
@@ -84,6 +91,8 @@ def portrait_expression(text):
     text = text.replace("lips slightly parted in the quiet certainty of speech",
                         "lips gently closed in quiet confidence")
     text = text.replace("lips are parted to catch breath", "lips are gently closed")
+    text = re.sub(r"\blips (?:just |slightly |softly |faintly )parted\b",
+                  "lips gently closed", text, flags=re.I)
     text = re.sub(r"\b(?:(?:slightly|softly|faintly) )?parted lips\b",
                   "closed lips", text, flags=re.I)
     text = re.sub(r"\b(?:slightly )?open mouth\b", "closed mouth", text, flags=re.I)
