@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Compare the census and sanctuary preparations in 1 Chronicles 21–22 · January 1, 2027
+
+Reviewed 49 verses in nine sections. Added 16 scene links and four relationships for 3,974 links across 2,774 sections and 2,410 relationships. Preserved both KJV accounts of the census and purchase. All 183 coverage and nine portrait tests passed locally using historical inventory. Continue at 1 Chronicles 23. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the promise to David and the campaigns in 1 Chronicles 17–20 · January 1, 2027
 
 Reviewed 71 verses across 12 sections. Added 21 scene links, six relationships and three portrait studies for totals of 3,958 links across 2,762 sections, 2,406 relationships and 241 studies. Local checks passed with 182 coverage tests and nine portrait checks using historical inventory. Continue at 1 Chronicles 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

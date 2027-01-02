@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,762 reviewed section anchors with 3,958 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,774 reviewed section anchors with 3,974 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -799,3 +799,7 @@ Follow the thanksgiving in chapter 16 to Psalms 105, 96 and 106 in that order. T
 ## 1 Chronicles 17–20
 
 The night message and the dedicatory gifts cross section boundaries in Samuel. Follow both parallel links at those boundaries. The return to Rabbah continues the Ammonite war after the year changes. The comparison with 2 Samuel 21:18–22 already runs from Samuel to Chronicles and needs no reverse copy.
+
+## Census and sanctuary
+
+Compare each of the five sections of 1 Chronicles 21 with its counterpart in 2 Samuel 24. Keep local numbers and purchase descriptions visible. Follow the altar into 1 Chronicles 22, then use the backward links from 2 Chronicles 3:1–7 and 5:1–5 to distinguish the site designation and charge from later construction and transfer.

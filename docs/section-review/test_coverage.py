@@ -11,6 +11,11 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_census_and_temple_charge(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["Joab", "objected_to", "David", "1 Chronicles 21:2-4"], data["links"])
+        self.assertIn(["David", "commissioned", "Solomon", "1 Chronicles 22:6-10"], data["links"])
+
     def test_chronicles_philistine_encounters(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["LahmiC", "sibling_of", "Goliath", "1 Chronicles 20:5"], data["links"])

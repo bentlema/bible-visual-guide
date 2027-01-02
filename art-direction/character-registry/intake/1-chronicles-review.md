@@ -209,4 +209,27 @@ Read all eight verses against 2 Samuel 12:26–31 and 21:18–22.
 | 1–3 | Joab strikes Rabbah while David has stayed in Jerusalem. Preserve Samuel’s additional summons in its own sequence. Acknowledge the violence against the captives without displaying wounds. |
 | 4–8 | Hold Sippai at Gezer apart from Saph at Gob. Record Lahmi as Goliath’s brother on verse 5, where he is named explicitly. Preserve Jair alongside Samuel’s Jaareoregim. Jonathan son of Shimea faces the unnamed man of twenty-four digits in a separate encounter. |
 
-Next review 1 Chronicles 21, comparing the census, plague and altar with 2 Samuel 24.
+## Chapter 21 · The census and the altar
+
+Read all 30 verses alongside 2 Samuel 24.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Chronicles names Satan provoking David. Samuel opens with the LORD’s anger against Israel. Retain both readings. Use 1,100,000 and 470,000 here against 800,000 and 500,000 in Samuel. Joab omits Levi and Benjamin. The text supplies no calculation reconciling the counts. |
+| 7–13 | Gad offers three years of famine here and seven in 2 Samuel 24:13. Both give three months before enemies and three days of pestilence. David appeals to mercy. |
+| 14–17 | Both record 70,000 deaths. Distinguish the command to stay the hand from the later sheathing of the sword. Keep angel imagery under review. |
+| 18–25 | The Jebusite owner, location, plague, direction through Gad and exchange support reusing Araunah for Ornan. Preserve 600 shekels of gold for the place here and 50 of silver for the floor and oxen in 2 Samuel 24:24. Do not infer a payment schedule. Four unnamed sons hide. Keep a group description without invented identities or ages. |
+| 26–30 | Fire answers at the floor. The tabernacle and altar remain at Gibeon. No journey by David to Gibeon here. |
+
+## Chapter 22 · Preparing the sanctuary
+
+Read all 19 verses with 1 Chronicles 17:7–15 and 2 Chronicles 3:1 and 5:1–5.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Carry the location forward from Ornan’s floor. The later construction account explicitly identifies Moriah. The masons and cedar suppliers belong to preparation. |
+| 6–10 | David names Solomon when retelling the promise. Distinguish the building commission from biological parentage. Preserve the contrast between bloodshed and rest. |
+| 11–16 | Keep the appeal for wisdom together with obedience to the law. Record 100,000 talents of gold and 1,000,000 of silver in narration without inventing a modern value. |
+| 17–19 | The princes receive a charge to help. Link the intended transfer to the later movement of the ark and vessels in 2 Chronicles 5. |
+
+Next review 1 Chronicles 23, tracking the Levite divisions and age thresholds.
