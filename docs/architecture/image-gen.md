@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Verify Judges 07 decisions and compare the approved original with both inventories · January 1, 2027
+
+Reconstructed all seven recorded requests and decisions, matched the ordered manifest, pins and votes, and checked each final image against its version, length and SHA-256. The adult v001 for the concubine from Bethlehemjudah is owner approved. The six other submissions require revisions. The offline preview preserves the historical escalation and rejects conflicting records. Both baseline exports passed the comparison and two regression tests passed. The dashboard still uses the older snapshot.
+
+After workspace recovery, 64 section tests passed. The Python audit reproduced 637 matching drafts, 2,221 held and 1,976 unassigned. Fourteen intake tests passed and one full-history rehearsal skipped for absent frozen inputs. No new vote, queue operation, deployment or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Separate Judges family dependencies and trace 40 affected sections · January 1, 2027
 
 The working compiler reports 21 independent corrections, three requiring family verification and five awaiting replacement parents. Its serialized output remains unchanged. The portrait-matches register now maps all 40 affected sections. Eleven would retain another dependency even after all 29 corrections pass.

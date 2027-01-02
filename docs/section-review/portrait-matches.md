@@ -1,5 +1,11 @@
 # Portrait matches for section review
 
+## Verify Judges 07 decisions and compare the approved original with both inventories · January 1, 2027
+
+Reconstructed all seven recorded requests and decisions, matched the ordered manifest, pins and votes, and checked each final image against its version, length and SHA-256. The adult v001 for the concubine from Bethlehemjudah is owner approved. The six other submissions require revisions. The offline preview preserves the historical escalation and rejects conflicting records. Both baseline exports passed the comparison and two regression tests passed. The dashboard still uses the older snapshot.
+
+After workspace recovery, 64 section tests passed. The Python audit reproduced 637 matching drafts, 2,221 held and 1,976 unassigned. Fourteen intake tests passed and one full-history rehearsal skipped for absent frozen inputs. No new vote, queue operation, deployment or paid render.
+
 ## Separate Judges family dependencies and trace 40 affected sections · January 1, 2027
 
 The working compiler reports 21 independent corrections, three requiring family verification and five awaiting replacement parents. Its serialized output remains unchanged. The portrait-matches register now maps all 40 affected sections. Eleven would retain another dependency even after all 29 corrections pass.
@@ -191,7 +197,7 @@ The [working copy report](../../tools/image_gen/judges_working.py) counts the 29
 
 ### Owner decision missing from the snapshot
 
-The Judges 07 adult v001 for the concubine from Bethlehemjudah is one of the eleven retained approvals. The older inventory row has delegated status **escalated**, a matching source ID, no checksum and no selected primary. The live version-one decision says **approve** with owner attestation. A read of the exact S3 final version matched the recorded length and both SHA-256 values in the decision and final pointer. Preserve the delegated record and reconcile the later vote through the verified review packet before changing the dashboard projection. Do not re-render or solicit a duplicate vote. Judges 19:1–9 and 19:10–21 also depend on other portraits.
+The Judges 07 adult v001 for the concubine from Bethlehemjudah is one of the eleven retained approvals. The older inventory row has delegated status **escalated**, a matching source ID, no checksum and no selected primary. The live version-one decision says **approve** with owner attestation. A read of the exact S3 final version matched the recorded length and both SHA-256 values in the decision and final pointer. The ordered seven-member packet now reconciles. Preserve the delegated record alongside the owner decision. Do not re-render or solicit a duplicate vote. Judges 19:1–9 and 19:10–21 also depend on other portraits.
 
 ### How to read the passage counts
 
@@ -256,3 +262,11 @@ Each affected section appears once, under its last outstanding category. Review 
 | [Judges 19:1-9](judges.txt) | levite-at-gibeah, servant-of-levite-at-gibeah | judges/concubine-from-bethlehemjudah |
 | [Judges 19:10-21](judges.txt) | levite-at-gibeah, servant-of-levite-at-gibeah, old-man-of-gibeah | judges/concubine-from-bethlehemjudah |
 | [Hebrews 11:32-32](hebrews.txt) | gideon-son-of-joash | judges/jephthah, ruth/david, 1-samuel/samuel |
+
+## Judges 07 evidence check
+
+The ordered submitted roster omits the deferred Jephthah study. Both strongly consistent reads agreed on batch, sheet, attempts, jobs and votes. The seven request objects reproduced the approved batch digest. Each metadata record matched its job, dispatch, provider receipt and final image hash. The seven pinned final objects matched their lengths and digests and had 1104 × 1472 PNG headers and end markers. No image was visually reapproved. This check did not decompress scanlines.
+
+The ordered review pins and vote export reproduced both recorded hashes. Six decisions request revisions and the seventh approves the adult v001 for the concubine from Bethlehemjudah. Its source and prompt digest matched the dated inventory. No identity hold or v002 job was found at readback.
+
+Run `python3 -I -B tools/image_gen/judges_owner_preview.py "$INVENTORY_JSON"` locally against either December baseline. The [comparison](../../tools/image_gen/judges_owner_preview.py) prints the two decisions and evidence digests without emitting an approval manifest. It neither reads current AWS state nor updates the dashboard. Before live selection, recheck current holds, newer revisions and the packet against the pinned original. Preserve any later preferred portrait and the original delegated escalation. Keep the current 590-person snapshot count separate from this comparison.
