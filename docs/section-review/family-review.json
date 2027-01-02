@@ -2751,6 +2751,16 @@
       ],
       "decision": "Use after the evening loss and during the explanation. Keep the earlier pot scene separate. Shoes belong in the full scene, outside the portrait crop.",
       "prompt": "Keep the adult Ezekiel reference recognizable under a bound linen headdress. Leave his lips uncovered. Quiet eyes without visible tears, relaxed cheeks and jaw, subdued earth tones. No funeral props or additional figures. One clothed adult facing forward at eye level, head and shoulders, rich watercolor over fine engraved ink on warm ivory with no lettering. Colour and unspecified design details are editorial choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-kings/michaiah-father-of-achbor",
+      "name": "Michaiah, father of Achbor",
+      "stage": "older-adult",
+      "evidence": [
+        "2 Kings 22:12"
+      ],
+      "decision": "Father named in the commission, not a sixth delegate. Compare Micah in 2 Chronicles 34:20 before any identity merge or likeness reuse.",
+      "prompt": "An older man with a narrow brow, brown eyes, a short grey beard and a plain ochre wool mantle over a linen tunic. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -4771,7 +4781,23 @@
     "KingsKingOfHamath": "2-kings/king-of-hamath",
     "KingsKingOfArpad": "2-kings/king-of-arpad",
     "KingsKingOfTheCityOfSepharvaim": "2-kings/king-of-the-city-of-sepharvaim",
-    "KingsBaladan": "2-kings/baladan"
+    "KingsBaladan": "2-kings/baladan",
+    "KingsHephzibah": "2-kings/hephzibah",
+    "KingsHaruz": "2-kings/haruz",
+    "KingsMeshullemeth": "2-kings/meshullemeth",
+    "KingsAdaiah2Kings221": "2-kings/adaiah-2-kings-22-1",
+    "KingsJedidah": "2-kings/jedidah",
+    "KingsMeshullam2Kings223": "2-kings/meshullam-2-kings-22-3",
+    "KingsAzaliah": "2-kings/azaliah",
+    "KingsShallum2Kings2214": "2-kings/shallum-2-kings-22-14",
+    "KingsHarhas": "2-kings/harhas",
+    "KingsTikvah2Kings2214": "2-kings/tikvah-2-kings-22-14",
+    "MichaiahAchbor": "2-kings/michaiah-father-of-achbor",
+    "KingsKingOfAssyria": "2-kings/king-of-assyria",
+    "KingsJeremiah2Kings2331": "2-kings/jeremiah-2-kings-23-31",
+    "KingsHamutal": "2-kings/hamutal",
+    "KingsPedaiah2Kings2336": "2-kings/pedaiah-2-kings-23-36",
+    "KingsZebudah": "2-kings/zebudah"
   },
   "columns": [
     "subject",
@@ -10395,6 +10421,252 @@
       "sibling_of",
       "Esarhaddon",
       "2 Kings 19:37"
+    ],
+    [
+      "KingsHephzibah",
+      "parent_of",
+      "ManassehChild",
+      "2 Kings 21:1"
+    ],
+    [
+      "ManassehAdult",
+      "parent_of",
+      "AmonKing",
+      "2 Kings 21:18"
+    ],
+    [
+      "AmonKing",
+      "succeeded",
+      "ManassehAdult",
+      "2 Kings 21:18"
+    ],
+    [
+      "KingsHaruz",
+      "parent_of",
+      "KingsMeshullemeth",
+      "2 Kings 21:19"
+    ],
+    [
+      "KingsMeshullemeth",
+      "parent_of",
+      "AmonKing",
+      "2 Kings 21:19"
+    ],
+    [
+      "AmonKing",
+      "parent_of",
+      "JosiahChild",
+      "2 Kings 21:24"
+    ],
+    [
+      "JosiahChild",
+      "succeeded",
+      "AmonKing",
+      "2 Kings 21:24"
+    ],
+    [
+      "KingsAdaiah2Kings221",
+      "parent_of",
+      "KingsJedidah",
+      "2 Kings 22:1"
+    ],
+    [
+      "KingsJedidah",
+      "parent_of",
+      "JosiahChild",
+      "2 Kings 22:1"
+    ],
+    [
+      "KingsMeshullam2Kings223",
+      "parent_of",
+      "KingsAzaliah",
+      "2 Kings 22:3"
+    ],
+    [
+      "KingsAzaliah",
+      "parent_of",
+      "Shaphan",
+      "2 Kings 22:3"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "Shaphan",
+      "2 Kings 22:3"
+    ],
+    [
+      "HilkiahPriest",
+      "gave_book_to",
+      "Shaphan",
+      "2 Kings 22:8"
+    ],
+    [
+      "Shaphan",
+      "read_to",
+      "JosiahAdult",
+      "2 Kings 22:10"
+    ],
+    [
+      "Shaphan",
+      "parent_of",
+      "Ahikam",
+      "2 Kings 22:12"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "HilkiahPriest",
+      "2 Kings 22:12-14"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "Ahikam",
+      "2 Kings 22:12-14"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "Achbor",
+      "2 Kings 22:12-14"
+    ],
+    [
+      "HilkiahPriest",
+      "consulted",
+      "Huldah",
+      "2 Kings 22:14"
+    ],
+    [
+      "Ahikam",
+      "consulted",
+      "Huldah",
+      "2 Kings 22:14"
+    ],
+    [
+      "Achbor",
+      "consulted",
+      "Huldah",
+      "2 Kings 22:14"
+    ],
+    [
+      "Shaphan",
+      "consulted",
+      "Huldah",
+      "2 Kings 22:14"
+    ],
+    [
+      "Huldah",
+      "spouse_of",
+      "KingsShallum2Kings2214",
+      "2 Kings 22:14"
+    ],
+    [
+      "KingsHarhas",
+      "parent_of",
+      "KingsTikvah2Kings2214",
+      "2 Kings 22:14"
+    ],
+    [
+      "KingsTikvah2Kings2214",
+      "parent_of",
+      "KingsShallum2Kings2214",
+      "2 Kings 22:14"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "Asahiah",
+      "2 Kings 22:12-14"
+    ],
+    [
+      "Asahiah",
+      "consulted",
+      "Huldah",
+      "2 Kings 22:12-14"
+    ],
+    [
+      "MichaiahAchbor",
+      "parent_of",
+      "Achbor",
+      "2 Kings 22:12"
+    ],
+    [
+      "Necho",
+      "opposed",
+      "KingsKingOfAssyria",
+      "2 Kings 23:29"
+    ],
+    [
+      "Necho",
+      "killed",
+      "JosiahAdult",
+      "2 Kings 23:29"
+    ],
+    [
+      "JosiahAdult",
+      "parent_of",
+      "JehoahazSouth",
+      "2 Kings 23:30"
+    ],
+    [
+      "JehoahazSouth",
+      "succeeded",
+      "JosiahAdult",
+      "2 Kings 23:30"
+    ],
+    [
+      "KingsJeremiah2Kings2331",
+      "parent_of",
+      "KingsHamutal",
+      "2 Kings 23:31"
+    ],
+    [
+      "KingsHamutal",
+      "parent_of",
+      "JehoahazSouth",
+      "2 Kings 23:31"
+    ],
+    [
+      "Necho",
+      "captured",
+      "JehoahazSouth",
+      "2 Kings 23:33"
+    ],
+    [
+      "JehoahazSouth",
+      "sibling_of",
+      "Jehoiakim",
+      "2 Chronicles 36:4"
+    ],
+    [
+      "JosiahAdult",
+      "parent_of",
+      "Jehoiakim",
+      "2 Kings 23:34"
+    ],
+    [
+      "Necho",
+      "installed_as_king",
+      "Jehoiakim",
+      "2 Kings 23:34"
+    ],
+    [
+      "Jehoiakim",
+      "succeeded",
+      "JehoahazSouth",
+      "2 Kings 23:34"
+    ],
+    [
+      "KingsPedaiah2Kings2336",
+      "parent_of",
+      "KingsZebudah",
+      "2 Kings 23:36"
+    ],
+    [
+      "KingsZebudah",
+      "parent_of",
+      "Jehoiakim",
+      "2 Kings 23:36"
     ]
   ],
   "scene_reviews": {

@@ -11,6 +11,26 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_josiah_sons_have_distinct_mothers(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for son in ("JehoahazSouth", "Jehoiakim"):
+            self.assertIn(("JosiahAdult", "parent_of", son), edges)
+        self.assertIn(("KingsHamutal", "parent_of", "JehoahazSouth"), edges)
+        self.assertIn(("KingsZebudah", "parent_of", "Jehoiakim"), edges)
+        self.assertNotIn(("KingsHamutal", "parent_of", "Jehoiakim"), edges)
+
+    def test_josiah_delegation_and_achbor_patronymic(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("MichaiahAchbor", "parent_of", "Achbor"), edges)
+        self.assertNotIn(("MichaiahAchbor", "parent_of", "AbdonDelegate"), edges)
+        self.assertIn(("Shaphan", "read_to", "JosiahAdult"), edges)
+        self.assertIn(("AmonKing", "parent_of", "JosiahChild"), edges)
+        self.assertEqual({a for a, rel, b, ref in data["links"]
+                          if rel == "consulted" and b == "Huldah" and ref.startswith("2 Kings 22:")},
+                         {"HilkiahPriest", "Ahikam", "Achbor", "Shaphan", "Asahiah"})
+
     def test_assyrian_succession_and_isaiah_delegation(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

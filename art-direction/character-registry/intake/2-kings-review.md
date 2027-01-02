@@ -243,4 +243,40 @@ Read all 21 verses.
 | 12–19 | Compare Berodachbaladan with Merodachbaladan in Isaiah 39:1. The father Baladan, kingship and message support the shared identity. The king sends a present. He does not have to visit. Retain the inquiry in 2 Chronicles 32:31 and leave the future descendants unnamed. |
 | 20–21 | Compare the watercourse of Gihon in 2 Chronicles 32:30. Do not supply engineering dimensions. Use the child stage for Manasseh’s accession per 21:1. |
 
-Next review 2 Kings 21, beginning with Manasseh and the parallel account in 2 Chronicles 33.
+## Chapter 21 · Manasseh and Amon
+
+Read all 26 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Hephzibah is Manasseh’s mother. Preserve twelve years at accession and fifty-five years reigning. Separate the child from later acts of undated age. Compare the son in verse 6 with children in 2 Chronicles 33:6. Do not identify a specific victim. |
+| 10–18 | Keep the warning and innocent blood in Kings. Read the captivity, prayer, return and removal of idols in 2 Chronicles 33:10–17 on their own terms. Kings specifies the garden of Uzza at the house for burial. Compare 2 Chronicles 33:20. |
+| 19–26 | Meshullemeth daughter of Haruz of Jotbah is Amon’s mother. He begins at twenty-two and reigns two years. Compare 2 Chronicles 33:21–25 for the contrast with his father’s humility. The people’s action and the closing notice refer to one succession. |
+
+## Chapter 22 · The book and Huldah’s answer
+
+Read all 20 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Jedidah daughter of Adaiah of Boscath is Josiah’s mother. Preserve eight years at accession and thirty-one reigning. Compare years eight, twelve and eighteen in 2 Chronicles 34:3,8. Use the adult for the repairs. Preserve Meshullam to Azaliah to Shaphan. |
+| 8–11 | Hilkiah finds the book. Shaphan first reads it himself, reports the financial transfer and reads before Josiah. Leave the extent of the book unspecified beyond the text. |
+| 12–14 | Keep five delegates. Ahikam and his father Shaphan both go. Add Michaiah as Achbor’s father only. Compare Abdon son of Micah in 2 Chronicles 34:20 without merging either pair. Asahiah and Asaiah share the servant role. Preserve Huldah’s husband Shallum and Tikvah son of Harhas alongside Tikvath son of Hasrah in 2 Chronicles 34:22. No connection to the northern king Shallum is established. |
+| 15–20 | Distinguish judgment on the place from the answer to the humbled king. Compare 2 Chronicles 34:28 and retain the peace wording alongside the death at Megiddo. Do not depict the king dying peacefully in bed. |
+
+## Chapter 23 · The covenant and the succession
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | The king now reads publicly by the covenant assembly. Compare 2 Chronicles 34:29–33. Do not repeat the private reading by Shaphan. |
+| 4–9 | Distinguish the two destinations of the ashes and powder. Joshua the governor identifies the gate. Naming it need not place the governor in the action. Keep bread sharing distinct from altar duty. |
+| 10–14 | Nathanmelech’s chamber supplies a location. The horses are removed and the chariots burned. Keep the chamber of Ahaz distinct from the altars attributed to Manasseh and the high places associated with Solomon. |
+| 15–20 | Compare 1 Kings 13:1–10,26–32. Preserve the two sets of remains spared together. Neither prophet is a living participant here. |
+| 21–25 | Compare the judges in Kings with Samuel in 2 Chronicles 35:18–19. The eighteenth year agrees. The comparison concerns the character of this passover, without denying earlier observances. |
+| 26–30 | Preserve the KJV campaign wording in Kings. Compare Carchemish in 2 Chronicles 35:20. Kings says dead from Megiddo. Chronicles 35:23–24 reports archers, a second chariot and the return to Jerusalem before reporting death. Keep both sequences. Attribution to Necho does not require showing him striking Josiah personally. |
+| 31–35 | Compare 2 Chronicles 36:1–4. Jehoahaz reigns three months at twenty-three. Retain Riblah in Kings and deposition at Jerusalem in Chronicles. His mother is Hamutal daughter of Jeremiah of Libnah. Keep this Jeremiah separate from the prophet. Eliakim is renamed Jehoiakim. |
+| 36–37 | Jehoiakim reigns eleven years from age twenty-five. Zebudah daughter of Pedaiah of Rumah is his mother. Compare 2 Chronicles 36:5. The brothers share Josiah as father. Defer the comparison with Zedekiah to 24:17–18 and 1 Chronicles 3:15–16. |
+
+Next review 2 Kings 24, including the age of Jehoiachin and the two Zedekiah references.

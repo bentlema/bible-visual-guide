@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Manasseh, Huldah and Josiah’s household in 2 Kings 21–23 · January 1, 2027
+
+Reviewed 83 verses and revised 15 drafts. Added 41 proposed relationships (977 total), one portrait study for Michaiah father of Achbor (230 total), and 27 reader links (3,786 across 2,630 anchors). Preserve the Achbor and Abdon hold and both accounts of Megiddo. All 170 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 24. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Separate the fall of Samaria from the threat to Jerusalem in 2 Kings 17–20 · January 1, 2027
 
 Reviewed 136 verses and revised 19 drafts. Added 43 proposed relationships (936 total) and 20 reader links (3,759 across 2,618 anchors). Keep the final conqueror unnamed, distinguish the two delegations and separate the Assyrian succession from the attack. All 168 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
