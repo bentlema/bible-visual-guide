@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the two royal houses in 2 Kings 8–12 · January 1, 2027
+
+Reviewed 144 verses and revised 21 drafts. Added 67 proposed relationships (841 total) and 43 reader links (3,697 across 2,586 anchors). Preserve both accession ages for Ahaziah and distinguish repair expenditure from the later surplus. All 164 local coverage and portrait audit tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Follow Elisha from the Moab campaign to Samaria in 2 Kings 3–7 · January 1, 2027
 
 Reviewed 151 verses and revised 25 drafts. Added 62 proposed relationships (774 total) and 25 reader links (3,654 across 2,559 anchors). Keep the siege testimony outside confirmed descent. All 163 local coverage and portrait audit tests passed. The snapshot matches 637 drafts. Continue at 2 Kings 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
