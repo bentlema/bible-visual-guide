@@ -108,4 +108,16 @@ Read all 40 verses.
 | 29–34 | The father of Gibeon is unnamed here. Compare Jehiel, Maachah and firstborn Abdon in 9:35–36. Do not insert Ner into verse 30 or merge the two Kish positions. Retain the Ner hold alongside Abiel in 1 Samuel 9:1. Preserve Eshbaal, Meribbaal and Micah locally. Compare Micha in 2 Samuel 9:12. |
 | 35–40 | Compare Tarea, Jehoadah and Rapha with Tahrea, Jarah and Rephaiah in 9:41–43. Keep the local readings. Distinguish Azel’s six sons from his brother Eshek’s three. The 150 include sons and grandsons of Ulam. Do not assign 150 immediate children. |
 
-Next review 1 Chronicles 9, including the returned households, gatekeepers and parallel Gibeon register.
+## Chapter 9 · Jerusalem, service and Gibeon
+
+Read all 44 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Retain 690 and 956 in their own contexts. Nehemiah 11:6,8 has 468 and 928 with different descriptions. Compare Sallu son of Meshullam with Hodaviah here and Joed in Nehemiah 11:7. Do not merge the two Meshullams in verses 7–8. |
+| 10–16 | Preserve Azariah here and Seraiah in Nehemiah 11:11. Verse 12 explicitly includes Pashur between Malchijah and Jeroham. Nehemiah 11:12 includes Zechariah, Amzi and Pelaliah between Pashur and Jeroham. Preserve the short form as named links without inferring immediate generations across accounts. Verse 15 names Micah between Zichri and Mattaniah. Compare Micha and Zabdi in Nehemiah 11:17. Keep both new studies on hold for identity review. |
+| 17–27 | Distinguish the 212 chosen porters here from 172 in Nehemiah 11:19. Preserve the east gate and all four quarters. Phinehas belongs to the earlier notice. Do not place every named participant in the same watch. |
+| 28–34 | Separate counting vessels, supplies, ointment, pans, sabbath shewbread and continuous singing. Mattithiah is Shallum’s firstborn. Do not assign every task to this pair. |
+| 35–44 | Compare 8:29–40. The father is named Jehiel here. Retain Ner in verse 36, Zechariah, Shimeam, Tahrea, Jarah and Rephaiah in this account. Retain the Ner identification hold from chapter 8. Do not import Eshek’s household into this shorter ending. |
+
+Next review 1 Chronicles 10 alongside 1 Samuel 31.

@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_chronicles_preserves_intervening_names(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for ancestor, middle, descendant in (
+            ("ChrMalchijah1Chronicles912", "PashurChron", "ChrJeroham1Chronicles912"),
+            ("ChrZichri1Chronicles915", "MicahChron", "MattaniahReturn"),
+        ):
+            self.assertNotIn((ancestor, "parent_of", descendant), edges)
+            self.assertIn((descendant, "descended_from", ancestor), edges)
+            self.assertIn((ancestor, "named_father_of", middle), edges)
+            self.assertIn((middle, "named_father_of", descendant), edges)
+
     def test_benjaminite_namesakes_and_ephraim_line(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

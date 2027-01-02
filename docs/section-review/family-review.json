@@ -2781,6 +2781,26 @@
       ],
       "decision": "Simeonite family context. Do not borrow the portraits of Ishi in Judah or the half tribe of Manasseh. No appearance on the expedition is assumed.",
       "prompt": "An older man with a broad jaw, dark almond-shaped eyes, a salt-and-pepper beard and a rust wool mantle over a pale linen tunic. Fully clothed single subject, frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified age and features are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/pashur-father-of-jeroham",
+      "name": "Pashur in Adaiah’s line",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 9:12"
+      ],
+      "decision": "Retain the shorter genealogy here alongside Nehemiah 11:12. Do not equate this portrait with a named contemporary of Jeremiah.",
+      "prompt": "A mature man with dark wavy hair, a narrow grey-streaked beard and a muted brown wool mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/micah-father-of-mattaniah",
+      "name": "Micah in Mattaniah’s line",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 9:15"
+      ],
+      "decision": "Compare Micha and Zabdi in Nehemiah 11:17. Do not share a likeness across these readings pending review.",
+      "prompt": "A mature man with hazel eyes, a broad forehead, close black curls and a short beard above a slate blue mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5367,7 +5387,58 @@
     "ChrBaal1Chronicles830": "1-chronicles/baal-1-chronicles-8-30",
     "ChrNadab1Chronicles830": "1-chronicles/nadab-1-chronicles-8-30",
     "ChrGedor1Chronicles831": "1-chronicles/gedor-1-chronicles-8-31",
-    "ChrAhio1Chronicles831": "1-chronicles/ahio-1-chronicles-8-31"
+    "ChrAhio1Chronicles831": "1-chronicles/ahio-1-chronicles-8-31",
+    "ChrBani1Chronicles94": "1-chronicles/bani-1-chronicles-9-4",
+    "ChrImri1Chronicles94": "1-chronicles/imri-1-chronicles-9-4",
+    "ChrOmri1Chronicles94": "1-chronicles/omri-1-chronicles-9-4",
+    "ChrAmmihud1Chronicles94": "1-chronicles/ammihud-1-chronicles-9-4",
+    "ChrUthai1Chronicles94": "1-chronicles/uthai-1-chronicles-9-4",
+    "ChrAsaiah1Chronicles95": "1-chronicles/asaiah-1-chronicles-9-5",
+    "ChrJeuel": "1-chronicles/jeuel",
+    "ChrHasenuah": "1-chronicles/hasenuah",
+    "ChrHodaviah1Chronicles97": "1-chronicles/hodaviah-1-chronicles-9-7",
+    "ChrMeshullam1Chronicles97": "1-chronicles/meshullam-1-chronicles-9-7",
+    "ChrSallu1Chronicles97": "1-chronicles/sallu-1-chronicles-9-7",
+    "ChrJeroham1Chronicles98": "1-chronicles/jeroham-1-chronicles-9-8",
+    "ChrIbneiah": "1-chronicles/ibneiah",
+    "ChrMichri": "1-chronicles/michri",
+    "ChrUzzi1Chronicles98": "1-chronicles/uzzi-1-chronicles-9-8",
+    "ChrElah1Chronicles98": "1-chronicles/elah-1-chronicles-9-8",
+    "ChrIbnijah": "1-chronicles/ibnijah",
+    "ChrReuel1Chronicles98": "1-chronicles/reuel-1-chronicles-9-8",
+    "ChrShephathiah": "1-chronicles/shephathiah",
+    "ChrMeshullam1Chronicles98": "1-chronicles/meshullam-1-chronicles-9-8",
+    "ChrJedaiah1Chronicles910": "1-chronicles/jedaiah-1-chronicles-9-10",
+    "ChrJehoiarib1Chronicles910": "1-chronicles/jehoiarib-1-chronicles-9-10",
+    "ChrJachin1Chronicles910": "1-chronicles/jachin-1-chronicles-9-10",
+    "ChrJeroham1Chronicles912": "1-chronicles/jeroham-1-chronicles-9-12",
+    "ChrMalchijah1Chronicles912": "1-chronicles/malchijah-1-chronicles-9-12",
+    "ChrAdaiah1Chronicles912": "1-chronicles/adaiah-1-chronicles-9-12",
+    "ChrImmer1Chronicles912": "1-chronicles/immer-1-chronicles-9-12",
+    "ChrMeshillemith": "1-chronicles/meshillemith",
+    "ChrMeshullam1Chronicles912": "1-chronicles/meshullam-1-chronicles-9-12",
+    "ChrJahzerah": "1-chronicles/jahzerah",
+    "ChrAdiel1Chronicles912": "1-chronicles/adiel-1-chronicles-9-12",
+    "ChrMaasiai": "1-chronicles/maasiai",
+    "ChrHasshub": "1-chronicles/hasshub",
+    "ChrShemaiah1Chronicles914": "1-chronicles/shemaiah-1-chronicles-9-14",
+    "ChrBakbakkar": "1-chronicles/bakbakkar",
+    "ChrHeresh": "1-chronicles/heresh",
+    "ChrGalal": "1-chronicles/galal",
+    "ChrAsaph1Chronicles915": "1-chronicles/asaph-1-chronicles-9-15",
+    "ChrZichri1Chronicles915": "1-chronicles/zichri-1-chronicles-9-15",
+    "ChrShemaiah1Chronicles916": "1-chronicles/shemaiah-1-chronicles-9-16",
+    "ChrObadiah1Chronicles916": "1-chronicles/obadiah-1-chronicles-9-16",
+    "ChrElkanah1Chronicles916": "1-chronicles/elkanah-1-chronicles-9-16",
+    "ChrAsa1Chronicles916": "1-chronicles/asa-1-chronicles-9-16",
+    "ChrBerechiah1Chronicles916": "1-chronicles/berechiah-1-chronicles-9-16",
+    "ChrAkkub1Chronicles917": "1-chronicles/akkub-1-chronicles-9-17",
+    "ChrTalmon": "1-chronicles/talmon",
+    "ChrAhiman1Chronicles917": "1-chronicles/ahiman-1-chronicles-9-17",
+    "ChrKore1Chronicles919": "1-chronicles/kore-1-chronicles-9-19",
+    "ChrZechariah1Chronicles937": "1-chronicles/zechariah-1-chronicles-9-37",
+    "PashurChron": "1-chronicles/pashur-father-of-jeroham",
+    "MicahChron": "1-chronicles/micah-father-of-mattaniah"
   },
   "columns": [
     "subject",
@@ -18581,6 +18652,498 @@
       "sibling_of",
       "ChrAhaz1Chronicles835",
       "1 Chronicles 8:35"
+    ],
+    [
+      "ChrBani1Chronicles94",
+      "parent_of",
+      "ChrImri1Chronicles94",
+      "1 Chronicles 9:4"
+    ],
+    [
+      "ChrImri1Chronicles94",
+      "parent_of",
+      "ChrOmri1Chronicles94",
+      "1 Chronicles 9:4"
+    ],
+    [
+      "ChrOmri1Chronicles94",
+      "parent_of",
+      "ChrAmmihud1Chronicles94",
+      "1 Chronicles 9:4"
+    ],
+    [
+      "ChrAmmihud1Chronicles94",
+      "parent_of",
+      "ChrUthai1Chronicles94",
+      "1 Chronicles 9:4"
+    ],
+    [
+      "ChrAsaiah1Chronicles95",
+      "listed_with",
+      "ChrJeuel",
+      "1 Chronicles 9:5-6"
+    ],
+    [
+      "ChrJeuel",
+      "descended_from",
+      "ZerahJudahC",
+      "1 Chronicles 9:6"
+    ],
+    [
+      "ChrHasenuah",
+      "parent_of",
+      "ChrHodaviah1Chronicles97",
+      "1 Chronicles 9:7"
+    ],
+    [
+      "ChrHodaviah1Chronicles97",
+      "parent_of",
+      "ChrMeshullam1Chronicles97",
+      "1 Chronicles 9:7"
+    ],
+    [
+      "ChrMeshullam1Chronicles97",
+      "parent_of",
+      "ChrSallu1Chronicles97",
+      "1 Chronicles 9:7"
+    ],
+    [
+      "ChrJeroham1Chronicles98",
+      "parent_of",
+      "ChrIbneiah",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrMichri",
+      "parent_of",
+      "ChrUzzi1Chronicles98",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrUzzi1Chronicles98",
+      "parent_of",
+      "ChrElah1Chronicles98",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrIbnijah",
+      "parent_of",
+      "ChrReuel1Chronicles98",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrReuel1Chronicles98",
+      "parent_of",
+      "ChrShephathiah",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrShephathiah",
+      "parent_of",
+      "ChrMeshullam1Chronicles98",
+      "1 Chronicles 9:8"
+    ],
+    [
+      "ChrJedaiah1Chronicles910",
+      "listed_with",
+      "ChrJehoiarib1Chronicles910",
+      "1 Chronicles 9:10"
+    ],
+    [
+      "ChrJedaiah1Chronicles910",
+      "listed_with",
+      "ChrJachin1Chronicles910",
+      "1 Chronicles 9:10"
+    ],
+    [
+      "ChrJeroham1Chronicles912",
+      "descended_from",
+      "ChrMalchijah1Chronicles912",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrJeroham1Chronicles912",
+      "parent_of",
+      "ChrAdaiah1Chronicles912",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrImmer1Chronicles912",
+      "parent_of",
+      "ChrMeshillemith",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrMeshillemith",
+      "parent_of",
+      "ChrMeshullam1Chronicles912",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrMeshullam1Chronicles912",
+      "parent_of",
+      "ChrJahzerah",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrJahzerah",
+      "parent_of",
+      "ChrAdiel1Chronicles912",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrAdiel1Chronicles912",
+      "parent_of",
+      "ChrMaasiai",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "AzrikamLine",
+      "parent_of",
+      "ChrHasshub",
+      "1 Chronicles 9:14"
+    ],
+    [
+      "ChrHasshub",
+      "parent_of",
+      "ChrShemaiah1Chronicles914",
+      "1 Chronicles 9:14"
+    ],
+    [
+      "ChrBakbakkar",
+      "listed_with",
+      "ChrHeresh",
+      "1 Chronicles 9:15"
+    ],
+    [
+      "ChrBakbakkar",
+      "listed_with",
+      "ChrGalal",
+      "1 Chronicles 9:15"
+    ],
+    [
+      "ChrAsaph1Chronicles915",
+      "parent_of",
+      "ChrZichri1Chronicles915",
+      "1 Chronicles 9:15"
+    ],
+    [
+      "MattaniahReturn",
+      "descended_from",
+      "ChrZichri1Chronicles915",
+      "1 Chronicles 9:15"
+    ],
+    [
+      "ChrShemaiah1Chronicles916",
+      "parent_of",
+      "ChrObadiah1Chronicles916",
+      "1 Chronicles 9:16"
+    ],
+    [
+      "ChrObadiah1Chronicles916",
+      "descended_from",
+      "JeduthunC",
+      "1 Chronicles 9:16"
+    ],
+    [
+      "ChrElkanah1Chronicles916",
+      "parent_of",
+      "ChrAsa1Chronicles916",
+      "1 Chronicles 9:16"
+    ],
+    [
+      "ChrAsa1Chronicles916",
+      "parent_of",
+      "ChrBerechiah1Chronicles916",
+      "1 Chronicles 9:16"
+    ],
+    [
+      "GateShallum",
+      "listed_with",
+      "ChrAkkub1Chronicles917",
+      "1 Chronicles 9:17"
+    ],
+    [
+      "GateShallum",
+      "listed_with",
+      "ChrTalmon",
+      "1 Chronicles 9:17"
+    ],
+    [
+      "GateShallum",
+      "listed_with",
+      "ChrAhiman1Chronicles917",
+      "1 Chronicles 9:17"
+    ],
+    [
+      "ChrKore1Chronicles919",
+      "parent_of",
+      "GateShallum",
+      "1 Chronicles 9:19"
+    ],
+    [
+      "GateShallum",
+      "parent_of",
+      "PanMattithiah",
+      "1 Chronicles 9:31"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:36-37"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:36-37"
+    ],
+    [
+      "David",
+      "worked_with",
+      "SamuelChild",
+      "1 Chronicles 9:22"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrZur1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrKish1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrBaal1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrNadab1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "AbdonGibeon",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrKish1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrBaal1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrNadab1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrZur1Chronicles830",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrBaal1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrNadab1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrKish1Chronicles830",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrBaal1Chronicles830",
+      "sibling_of",
+      "ChrNadab1Chronicles830",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrBaal1Chronicles830",
+      "sibling_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrBaal1Chronicles830",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrBaal1Chronicles830",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrBaal1Chronicles830",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrNadab1Chronicles830",
+      "sibling_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrNadab1Chronicles830",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrNadab1Chronicles830",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrNadab1Chronicles830",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrGedor1Chronicles831",
+      "sibling_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrGedor1Chronicles831",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrGedor1Chronicles831",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrAhio1Chronicles831",
+      "sibling_of",
+      "ChrMikloth1Chronicles832",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrAhio1Chronicles831",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrMikloth1Chronicles832",
+      "sibling_of",
+      "ChrZechariah1Chronicles937",
+      "1 Chronicles 9:35-37"
+    ],
+    [
+      "ChrMalchijah1Chronicles912",
+      "named_father_of",
+      "PashurChron",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "PashurChron",
+      "named_father_of",
+      "ChrJeroham1Chronicles912",
+      "1 Chronicles 9:12"
+    ],
+    [
+      "ChrZichri1Chronicles915",
+      "named_father_of",
+      "MicahChron",
+      "1 Chronicles 9:15"
+    ],
+    [
+      "MicahChron",
+      "named_father_of",
+      "MattaniahReturn",
+      "1 Chronicles 9:15"
     ]
   ],
   "scene_reviews": {
