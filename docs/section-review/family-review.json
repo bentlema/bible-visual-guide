@@ -6078,7 +6078,14 @@
     "AdaiahFather23": "2-chronicles/adaiah-2-chronicles-23-1",
     "ElishaphatCaptain23": "2-chronicles/elishaphat",
     "ZichriFather23": "2-chronicles/zichri-2-chronicles-23-1",
-    "ShimrithMoab": "2-chronicles/shimrith-the-moabitess"
+    "ShimrithMoab": "2-chronicles/shimrith-the-moabitess",
+    "MaaseiahRoyal": "2-chronicles/maaseiah-2-chronicles-28-7",
+    "AzrikamHouse": "2-chronicles/azrikam-2-chronicles-28-7",
+    "ElkanahDeputy": "2-chronicles/elkanah-2-chronicles-28-7",
+    "JohananRescue": "2-chronicles/johanan-2-chronicles-28-12",
+    "MeshillemothRescue": "2-chronicles/meshillemoth",
+    "ShallumRescue": "2-chronicles/shallum-2-chronicles-28-12",
+    "HadlaiRescue": "2-chronicles/hadlai"
   },
   "columns": [
     "subject",
@@ -23420,6 +23427,132 @@
       "conspired_with",
       "JehozabadKing",
       "2 Chronicles 24:25-26"
+    ],
+    [
+      "AmaziahMessenger",
+      "warned",
+      "Amaziah",
+      "2 Chronicles 25:7-9"
+    ],
+    [
+      "Amaziah",
+      "threatened",
+      "EdomRebuke",
+      "2 Chronicles 25:16"
+    ],
+    [
+      "Amaziah",
+      "challenged",
+      "JoashNorth",
+      "2 Chronicles 25:17"
+    ],
+    [
+      "JeielScribe",
+      "worked_with",
+      "MaaseiahOfficer",
+      "2 Chronicles 26:11"
+    ],
+    [
+      "JeielScribe",
+      "served_under",
+      "HananiahCaptain",
+      "2 Chronicles 26:11"
+    ],
+    [
+      "MaaseiahOfficer",
+      "served_under",
+      "HananiahCaptain",
+      "2 Chronicles 26:11"
+    ],
+    [
+      "AzariahIncense",
+      "confronted",
+      "UzziahAdult",
+      "2 Chronicles 26:17-20"
+    ],
+    [
+      "Isaiah",
+      "recorded_acts_of",
+      "UzziahAdult",
+      "2 Chronicles 26:22"
+    ],
+    [
+      "JothamKing",
+      "defeated",
+      "AmmonJotham",
+      "2 Chronicles 27:5"
+    ],
+    [
+      "ZichriWarrior",
+      "killed",
+      "MaaseiahRoyal",
+      "2 Chronicles 28:7"
+    ],
+    [
+      "ZichriWarrior",
+      "killed",
+      "AzrikamHouse",
+      "2 Chronicles 28:7"
+    ],
+    [
+      "ZichriWarrior",
+      "killed",
+      "ElkanahDeputy",
+      "2 Chronicles 28:7"
+    ],
+    [
+      "JohananRescue",
+      "parent_of",
+      "AzariahRescue",
+      "2 Chronicles 28:12"
+    ],
+    [
+      "MeshillemothRescue",
+      "parent_of",
+      "BerechiahRescue",
+      "2 Chronicles 28:12"
+    ],
+    [
+      "ShallumRescue",
+      "parent_of",
+      "JehizkiahRescue",
+      "2 Chronicles 28:12"
+    ],
+    [
+      "HadlaiRescue",
+      "parent_of",
+      "AmasaRescue",
+      "2 Chronicles 28:12"
+    ],
+    [
+      "AzariahRescue",
+      "worked_with",
+      "BerechiahRescue",
+      "2 Chronicles 28:12-15"
+    ],
+    [
+      "AzariahRescue",
+      "worked_with",
+      "JehizkiahRescue",
+      "2 Chronicles 28:12-15"
+    ],
+    [
+      "AzariahRescue",
+      "worked_with",
+      "AmasaRescue",
+      "2 Chronicles 28:12-15"
+    ],
+    [
+      "Ahaz",
+      "sent_treasure_to",
+      "Tiglath",
+      "2 Chronicles 28:21"
+    ],
+    [
+      "Tiglath",
+      "distressed",
+      "Ahaz",
+      "2 Chronicles 28:20"
     ]
   ],
   "scene_reviews": {
