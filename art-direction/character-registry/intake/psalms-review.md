@@ -383,4 +383,49 @@ Read all 9, 6 and 7 verses respectively.
 | 54:1–3 | The heading’s question includes “with us” as in 1 Samuel 23:19. The similar report at 26:1 names the hill but lacks that phrase. Prefer the first comparison while keeping the second available. Neither supplies an individual Ziphite name. |
 | 54:4–7 | Keep the anticipated offering separate from the deliverance recalled at the close. |
 
-Verified all 793 verses in 153 sections through Psalm 54. Next review Psalm 55. Formal inventory intake remains at 2 Samuel 1.
+Verified all 793 verses in 153 sections through Psalm 54.
+
+## Psalms 55–57 · Betrayal, Gath and the cave
+
+Read all 23, 13 and 11 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 55:1–8 | The dove’s wings express a wish. Leave the wilderness journey imagined. |
+| 55:9–15 | The guide shared counsel and worship with David. Compare Psalm 41:9 without naming the guide or equating the two figures. Keep a provisional prompt outside the cast. |
+| 55:16–23 | Preserve evening, morning and noon in that order. The broken covenant and deceptive speech do not supply a personal name. |
+| 56:1–4 | The heading specifies Philistines in Gath. Compare 1 Samuel 21:10–15 and Psalm 34 without resolving the Abimelech question. |
+| 56:5–13 | Keep tears in a bottle within the prayer. The closing walk is requested. |
+| 57:1–6 | The heading names Saul and a cave. Compare Adullam in 1 Samuel 22:1 and the cave of 1 Samuel 24:3. Neither location is specified here or in Psalm 142. |
+| 57:7–11 | Compare 108:1–5. Preserve the distinction between mercy reaching unto the heavens here and above the heavens in 108:4. |
+
+## Psalms 58–59 · Judgment and the watched house
+
+Read all 11 and 17 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 58:1–5 | The adder illustrates refusal. Leave the congregation unnamed. |
+| 58:6–11 | Use the running water and sudden whirlwind to carry the appeal. Keep injury off screen. |
+| 59:1–5 | Compare 1 Samuel 19:11. Saul sends the watchers. Michal warns David in Samuel. Retain the warning in the graph without adding her to the psalm’s speaking cast. |
+| 59:6–13 | The men are compared to dogs. Preserve both the request to scatter in verse 11 and the appeal to consume in verse 13. |
+| 59:14–17 | Repeat the evening circuit before the change to morning praise. |
+
+## Psalm 60 · The valley of salt
+
+Read all 12 verses against 2 Samuel 8:13–14 and 1 Chronicles 18:12–13. Compare all 13 verses of Psalm 108 with Psalms 57 and 60.
+
+| Passage | KJV account |
+|---|---|
+| Psalm 60 heading | David strives with Aramnaharaim and Aramzobah. Joab returns and smites twelve thousand of Edom in the valley of salt. |
+| 2 Samuel 8:13–14 | David gains a name on his return from smiting eighteen thousand Syrians in the valley of salt. The next verse concerns garrisons in Edom. |
+| 1 Chronicles 18:12–13 | Abishai son of Zeruiah slays eighteen thousand Edomites in the valley of salt. Garrisons in Edom follow. |
+
+**Open question.** How do the three reports relate? Shared geography warrants comparison. The passages alone do not establish whether the figures overlap or whether one action is described at different levels of command. Preserve each attribution and count. Do not sum the totals or substitute one people for another.
+
+| Section | Decision |
+|---|---|
+| 60:1–5 | Keep Joab’s action in the heading. The shaking earth and raised banner belong to the prayer. Verse 5 parallels 108:6. |
+| 60:6–12 | Compare 108:7–13. Preserve the address to Philistia in 60:8 beside the declaration of triumph over Philistia in 108:9. Leave the strong city unnamed. |
+
+Verified all 880 verses in 167 sections through Psalm 60. Next review Psalm 61. Formal inventory intake remains at 2 Samuel 1.

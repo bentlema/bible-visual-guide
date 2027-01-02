@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_cave_and_valley_comparisons(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for cave in ("1 Samuel 22:1-5", "1 Samuel 24:1-7"):
+            self.assertIn(["Psalms 57:1-6", "parallel", cave], links)
+        for valley in ("2 Samuel 8:13-18", "1 Chronicles 18:9-13"):
+            self.assertIn(["Psalms 60:1-5", "parallel", valley], links)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertNotEqual(data["people"]["GuidePsalm55"], data["people"]["FriendPsalm41"])
+
     def test_psalm_reports_and_family(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["DavidMother", "parent_of", "DavidPsalm", "1 Samuel 22:3"], data["links"])
