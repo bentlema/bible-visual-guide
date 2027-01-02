@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Distinguish priestly generations and the three singing houses in 1 Chronicles 6 · January 1, 2027
+
+Reviewed 81 verses and revised eight drafts. Added 74 proposed relationships (1,596 total) and 14 reader links (3,858 across 2,674 anchors). Preserve the two Zadoks and the competing Ebiasaph readings. Checked identity references, duplicate links, ancestry cycles and new reader endpoints. Local Python validation unavailable at submission. Continue at 1 Chronicles 7. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Distinguish the Simeonite captains and the two Gadite Michaels in 1 Chronicles 4–5 · January 1, 2027
 
 Reviewed 69 verses in twelve sections and revised nine drafts. Added 215 proposed links (1,522 total), two portrait studies (232 total) and 16 reader links (3,844 across 2,663 anchors). Checked link uniqueness, parent cycles, identity references and new section endpoints. The executor went offline before the Python suite could run. Continue at 1 Chronicles 6. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
