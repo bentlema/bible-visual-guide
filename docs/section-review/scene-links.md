@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,945 reviewed section anchors with 4,452 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,948 reviewed section anchors with 4,466 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -895,3 +895,7 @@ Begin with the sparsely occupied city in chapter 7 and follow the resettlement r
 ## Nehemiah 12
 
 Trace the first company by the dung and fountain gates and the second by the broad wall and the northern gates. Links to the repair register identify landmarks without assigning the builders to either procession. Follow the concluding provisions into chapter 13.
+
+## Nehemiah 13
+
+Follow the public reading back to Moses and Balaam. Compare the interrupted provisions, gates, marriages and wood offering with the covenant. The royal absence and the chamber narrative look back in time. The link to the priestly succession leaves the son-in-law unnamed.

@@ -884,7 +884,9 @@
       "name": "Artaxerxes at the cupbearer’s request",
       "stage": "adult",
       "evidence": [
-        "Nehemiah 2:1-8"
+        "Nehemiah 2:1-8",
+        "Nehemiah 5:14",
+        "Nehemiah 13:6"
       ],
       "decision": "Court role only. Compare Ezra 4 and 7 and Nehemiah 13:6. Prefer reuse after identity review.",
       "prompt": "Compare both Artaxerxes studies. Use the broad jaw, measured dark eyes, Persian band and carefully curled beard of the approved likeness if available. Deep blue wool with an understated gold edge. Attentive expression at the request, no cup or inscription. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
@@ -4643,6 +4645,26 @@
       ],
       "decision": "Provisional occurrence for comparison. Do not infer a shared portrait from repeated names, household labels or sequence alone.",
       "prompt": "A mature man with deep-set eyes, a full brown beard and a umber mantle over a linen tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "nehemiah/zadok-nehemiah-13-13",
+      "name": "Zadok the scribe",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 13:13"
+      ],
+      "decision": "Treasury office identifies this role. No patronymic links this man to a builder or earlier register entry.",
+      "prompt": "A mature man with a long oval face, short dark curls, a narrow grey beard and an indigo linen collar. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "nehemiah/pedaiah-nehemiah-13-13",
+      "name": "Pedaiah the Levite",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 13:13"
+      ],
+      "decision": "Treasury office identifies this role. No patronymic links this man to a builder or earlier register entry.",
+      "prompt": "A mature man with a broad brow, a close brown beard, silver temples and a warm ochre mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -8131,7 +8153,10 @@
     "NehJehohanan12v42": "nehemiah/jehohanan-nehemiah-12-42",
     "NehMalchijah12v42": "nehemiah/malchijah-nehemiah-12-42",
     "NehElam12v42": "nehemiah/elam-nehemiah-12-42",
-    "NehEzer12v42": "nehemiah/ezer-nehemiah-12-42"
+    "NehEzer12v42": "nehemiah/ezer-nehemiah-12-42",
+    "SanballatDaughterN": "nehemiah/the-daughter-of-sanballat-implied-by-the-marriage-to-joiadas-son",
+    "ZadokTreasury": "nehemiah/zadok-nehemiah-13-13",
+    "PedaiahTreasury": "nehemiah/pedaiah-nehemiah-13-13"
   },
   "columns": [
     "subject",
@@ -29373,6 +29398,78 @@
       "listed_with",
       "NehEzer12v42",
       "Nehemiah 12:42"
+    ],
+    [
+      "ArtaxCourt",
+      "granted_leave_to",
+      "NehemiahLater",
+      "Nehemiah 13:6"
+    ],
+    [
+      "NehemiahLater",
+      "appointed",
+      "ShelemiahTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "HananTreasury",
+      "worked_with",
+      "ShelemiahTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "NehemiahLater",
+      "appointed",
+      "ZadokTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "HananTreasury",
+      "worked_with",
+      "ZadokTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "NehemiahLater",
+      "appointed",
+      "PedaiahTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "HananTreasury",
+      "worked_with",
+      "PedaiahTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "EliashibLine",
+      "named_father_of",
+      "JoiadaFatherN",
+      "Nehemiah 13:28"
+    ],
+    [
+      "JoiadaFatherN",
+      "parent_of",
+      "JoiadaSon",
+      "Nehemiah 13:28"
+    ],
+    [
+      "SanballatN",
+      "parent_of",
+      "SanballatDaughterN",
+      "Nehemiah 13:28"
+    ],
+    [
+      "JoiadaSon",
+      "spouse_of",
+      "SanballatDaughterN",
+      "Nehemiah 13:28"
+    ],
+    [
+      "NehemiahLater",
+      "drove_away",
+      "JoiadaSon",
+      "Nehemiah 13:28"
     ]
   ],
   "scene_reviews": {
@@ -30383,8 +30480,7 @@
         "Ezra 4:7"
       ],
       "review": [
-        "Ezra 7:11",
-        "Nehemiah 13:6"
+        "Ezra 7:11"
       ],
       "action": "hold",
       "reason": "Keep the title and the settings of the letters distinct until the identification is reviewed."
@@ -30748,6 +30844,18 @@
         "Nehemiah 12:23"
       ],
       "reason": "The existing match requires corroboration across roles and generations. Preserve both source contexts pending review."
+    },
+    {
+      "person": "ArtaxLetter",
+      "candidate": "ArtaxCourt",
+      "keep": [
+        "Ezra 4:7"
+      ],
+      "review": [
+        "Nehemiah 13:6"
+      ],
+      "action": "hold",
+      "reason": "Compare the thirty-second year in Nehemiah 5:14 and 13:6 with the court of chapter 2. Hold the Ezra 4 correspondence match separately."
     }
   ]
 }
