@@ -22895,6 +22895,72 @@
       "listed_with",
       "IddoSeer",
       "2 Chronicles 12:15"
+    ],
+    [
+      "Abijam",
+      "addressed",
+      "Jeroboam",
+      "2 Chronicles 13:4-12"
+    ],
+    [
+      "Abijam",
+      "pursued",
+      "Jeroboam",
+      "2 Chronicles 13:19"
+    ],
+    [
+      "Abijam",
+      "captured_cities_from",
+      "Jeroboam",
+      "2 Chronicles 13:19"
+    ],
+    [
+      "IddoSeer",
+      "recorded_acts_of",
+      "Abijam",
+      "2 Chronicles 13:22"
+    ],
+    [
+      "ZerahEthiopia",
+      "opposed",
+      "Asa",
+      "2 Chronicles 14:9-11"
+    ],
+    [
+      "OdedFather",
+      "parent_of",
+      "AzariahOded",
+      "2 Chronicles 15:1"
+    ],
+    [
+      "AzariahOded",
+      "encouraged",
+      "Asa",
+      "2 Chronicles 15:2-7"
+    ],
+    [
+      "Asa",
+      "sent_treasure_to",
+      "BenAsa",
+      "2 Chronicles 16:2-3"
+    ],
+    [
+      "BenAsa",
+      "allied_with",
+      "Baasha",
+      "2 Chronicles 16:3"
+    ],
+    [
+      "HananiSeer",
+      "rebuked",
+      "Asa",
+      "2 Chronicles 16:7-9"
+    ],
+    [
+      "Asa",
+      "imprisoned",
+      "HananiSeer",
+      "2 Chronicles 16:10"
     ]
   ],
   "scene_reviews": {
@@ -24028,7 +24094,7 @@
         "2 Chronicles 13:2"
       ],
       "action": "hold",
-      "reason": "Keep the maternal notices side by side. Do not choose a second mother or supply a marriage between generations."
+      "reason": "Compare 1 Kings 15:2 with 2 Chronicles 11:20–22 and 13:2. The reign and succession identify the king. The texts do not explicitly equate the maternal names or connect Uriel with Tamar. Keep the second notice reported only."
     },
     {
       "person": "ShomerKings",

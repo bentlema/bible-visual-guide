@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Abijah’s maternal notices and Asa’s reign in 2 Chronicles 13–16 · January 1, 2027
+
+Reviewed all 70 verses in 13 sections. Added 25 scene links and 11 relationships for totals of 4,125 links across 2,830 sections and 2,820 relationships. Preserved the maternal identity hold and flagged Baasha’s chronology. All 190 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Solomon’s later reign and Rehoboam in 2 Chronicles 8–12 · January 1, 2027
 
 Reviewed 107 verses across 21 sections. Added 26 scene links and 23 relationships for 4,100 links across 2,821 sections and 2,809 relationships. Kept three maternal assignments open in 11:18–19. All 189 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

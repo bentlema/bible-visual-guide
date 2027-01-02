@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,821 reviewed section anchors with 4,100 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,830 reviewed section anchors with 4,125 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -827,3 +827,7 @@ The existing links to 1 Kings 8–9 remain in place. Follow the cloud back to Ex
 ## Solomon’s cities and Rehoboam’s kingdom
 
 Compare the temple duties with David’s orders. Follow the Ophir voyage into the separate cargo notice during the queen’s visit. Return from Shechem to Ahijah’s prophecy. The links from Shishak’s invasion lead back to the fortified cities and to Solomon’s gold shields.
+
+## Abijah and Asa
+
+Compare the opening of chapter 13 with the household register in chapter 11 and the reign notice in 1 Kings 15. The link to 1 Kings 14:19–20 concerns Jeroboam’s closing notice. Follow Hanani’s rebuke back to Asa’s prayer and the pursuit to Gerar. These links do not resolve disputed maternal identities or regnal dates.
