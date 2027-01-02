@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_copyists_and_context(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["CopyistPr", "served", "Hezekiah", "Proverbs 25:1"], data["links"])
+        self.assertIn(["CopyistPr", "copied_proverbs_of", "Solomon", "Proverbs 25:1"], data["links"])
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for ref in ("1 Kings 4:29-34", "2 Kings 18:1-8", "Luke 14:7-14"):
+            self.assertIn(["Proverbs 25:1-7", "parallel", ref], links)
+
     def test_proverbs_landmarks_and_words_of_the_wise(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for source in ("22:22-29", "23:9-18"):

@@ -4826,6 +4826,16 @@
       ],
       "decision": "Representative narrator study. The observer learns from the field and vineyard. Leave the observer unnamed and distinct from the owner. No automatic casting or rendering.",
       "prompt": "One fully clothed adult with warm brown eyes, an oval face, dark curls under an unbleached linen head wrap and a muted green wool mantle over a plain tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth and no visible teeth. Rich watercolor and delicate engraved ink on warm ivory paper. No text or props. Age, appearance and dress are artistic choices."
+    },
+    {
+      "id": "proverbs/one-of-hezekiahs-copyists",
+      "name": "One of Hezekiah’s men who copied the proverbs",
+      "stage": "adult",
+      "evidence": [
+        "Proverbs 25:1"
+      ],
+      "decision": "One representative of the unnamed group. The copying relationship concerns Solomon’s sayings. No personal meeting with Solomon, named scribe identification, automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with brown eyes, fine dark brows, short black curls and a neat beard. Pale linen head wrap and a muted ochre mantle over an undyed tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory. No lettering or props. Age, dress and features are artistic choices."
     }
   ],
   "people": {
@@ -8332,7 +8342,8 @@
     "FriendPsalm41": "psalms/familiar-friend-41",
     "KingPsalm45": "psalms/king-45",
     "QueenPsalm45": "psalms/queen-45",
-    "GuidePsalm55": "psalms/guide-55"
+    "GuidePsalm55": "psalms/guide-55",
+    "CopyistPr": "proverbs/one-of-hezekiahs-copyists"
   },
   "columns": [
     "subject",
@@ -30636,6 +30647,18 @@
       "followed",
       "WomanPr",
       "Proverbs 7:22"
+    ],
+    [
+      "CopyistPr",
+      "served",
+      "Hezekiah",
+      "Proverbs 25:1"
+    ],
+    [
+      "CopyistPr",
+      "copied_proverbs_of",
+      "Solomon",
+      "Proverbs 25:1"
     ]
   ],
   "scene_reviews": {

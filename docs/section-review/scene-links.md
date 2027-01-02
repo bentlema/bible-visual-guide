@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,546 reviewed section anchors with 5,757 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,550 reviewed section anchors with 5,782 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1055,3 +1055,7 @@ Read 19:24 beside 26:15 for the hand hidden in the bosom. Compare the pledge in 
 ## Proverbs 22–24
 
 Compare the landmarks of 22:28 and 23:10 with Deuteronomy 19:14. Follow the instruction to hear the wise in 22:17 to the additional sayings in 24:23. Compare 24:29 with Romans 12:17. The existing link to 6:10–11 carries the repeated warning about folded hands at the end of chapter 24.
+
+## Proverbs 25–27
+
+Read 25:1 beside 1 Kings 4:32 and 2 Kings 18:1 for the two royal contexts. Compare the invitation in 25:7 with Luke 14:10. The refreshing cold in 25:13 and incongruous snow in 26:1 serve different comparisons. Trace the pit in 26:27 to Psalm 7:15 and the warning about tomorrow in 27:1 to James 4:13–17.

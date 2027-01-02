@@ -166,4 +166,24 @@ Read all 29, 35 and 34 verses respectively. Mark the invitation to hear the word
 | 24:23–29 | The text supplies no court location. Retain the break at verse 23. |
 | 24:30–34 | The observer reports the condition of the land. The sleeper belongs to the lesson drawn from it. |
 
-Verified 713 verses across 90 sections through Proverbs 24. Next review Proverbs 25. Formal inventory intake remains at 2 Samuel 1.
+Verified 713 verses across 90 sections through Proverbs 24.
+
+## Proverbs 25–27 · Hezekiah’s copyists, answers to folly and care of flocks
+
+Read all 28, 28 and 27 verses respectively. Proverbs 25:1 names Solomon as the source of the proverbs and the men of Hezekiah as those who copied them. One unnamed representative study carries the service and copying links without identifying a specific official. Keep the historical roles separate in the scene.
+
+| Section | Decision |
+|---|---|
+| 25:1–7 | Keep the two kings in distinct historical settings. The royal invitation gives no banquet setting. |
+| 25:8–15 | Retain the distinction between refreshing cold and the unseasonable snow of 26:1. |
+| 25:16–22 | Keep the enemy’s care concrete. Compare Romans 12:20. |
+| 25:23–28 | Follow the KJV direction of the wind and rain. Keep the final city a comparison. |
+| 26:1–12 | Keep both reasons in verses 4–5. The dog comparison recurs in 2 Peter 2. |
+| 26:13–16 | Leave the lion unconfirmed and preserve the count of seven. |
+| 26:17–28 | Treat the dog and firebrands as warnings. Retain the final warning about lying and flattery in the reading. |
+| 27:1–6 | The enemy is explicit in verse 6. Friendship gives the rebuke its context. |
+| 27:7–16 | Keep the father’s friend, nearby neighbour and distant brother distinct. |
+| 27:17–22 | The mortar image stays with the grain. Compare the different application of refining in 17:3. |
+| 27:23–27 | Retain each provision separately. No sale price, acreage or herd size is supplied. |
+
+Verified 796 verses across 101 sections through Proverbs 27. Next review Proverbs 28. Formal inventory intake remains at 2 Samuel 1.
