@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,141 reviewed section anchors with 4,877 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,163 reviewed section anchors with 4,921 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -943,3 +943,7 @@ Compare the oppressor’s net in 10:9 with the reversed trap in 9:15. Follow bot
 ## Psalms 18–24
 
 Eight links align six Psalm 18 scenes with five sections of 2 Samuel 22. The scenes beginning at Psalm 18:16 and 18:25 each span two sections in Samuel. See the [verse comparison](../../art-direction/character-registry/intake/psalms-review.md). The Maon pursuit is an example of Saul pursuing David. Matthew 27:33–44 now points to both the mockery and the division of garments in Psalm 22.
+
+## Psalms 25–32
+
+The link from Psalm 29 to Deuteronomy 3:9 identifies Sirion with Hermon. It makes no claim that the storm accompanied the battle with Og. Compare the hidden net in Psalms 25 and 31, the calls to courage in Psalms 27 and 31, and the questions about praise in death in Psalms 6 and 30. Luke 23:46 and Romans 4:6–8 retain their own narrative and teaching contexts.

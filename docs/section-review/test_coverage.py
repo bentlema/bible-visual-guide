@@ -11,6 +11,12 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_geography_and_quotations(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Psalms 29:5-9", "parallel", "Deuteronomy 3:1-11"], links)
+        self.assertIn(["Luke 23:44-49", "recalls", "Psalms 31:1-8"], links)
+        self.assertIn(["Romans 4:1-8", "recalls", "Psalms 32:1-5"], links)
+
     def test_david_song_overlapping_sections(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for psalm, sections in (("16-24", ["8-20", "21-31"]), ("25-36", ["21-31", "32-46"])):

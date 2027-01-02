@@ -161,4 +161,58 @@ Read all 6 and 10 verses respectively.
 | 24:3–6 | Follow the existing Psalm 15 comparison. Link clean hands to 18:20 and 24. |
 | 24:7–10 | Preserve both questions and answers. The text identifies the King of glory as the LORD of hosts. Leave the specific procession open. |
 
-Verified all 312 verses in 71 sections through Psalm 24. Next review Psalm 25. Formal inventory intake remains at 2 Samuel 1.
+Verified all 312 verses in 71 sections through Psalm 24.
+
+## Psalms 25–26 · Paths and integrity
+
+Read all 22 and 12 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 25:1–7 | Keep the three requests about remembrance together. Leave sins of youth unspecified. |
+| 25:8–15 | The promise about seed concerns the man who fears the LORD. It supplies no named child of David. The net returns in 31:4. |
+| 25:16–22 | Widen the personal prayer to Israel at verse 22. |
+| 26:1–5 | Compare the refused seat in 1:1 and the request for examination in 17:3. |
+| 26:6–8 | Pair washed hands with 24:4. No priestly appointment follows from the altar imagery. |
+| 26:9–12 | Compare the bribe refused in 15:5. Distinguish the assembly avoided in verse 5 from the congregations of verse 12. |
+
+## Psalms 27–28 · Hearing and shelter
+
+Read all 14 and 9 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 27:1–6 | Distinguish the remembered fall of foes from the possibility of an encampment. Leave temple details undated. |
+| 27:7–10 | Preserve the call to seek and the heart’s response. Verse 10 supplies no date or account of parental abandonment. Add no abandonment relationship. |
+| 27:11–14 | Keep false witnesses anonymous. Compare waiting in 25:5 and the closing call in 31:24. |
+| 28:1–5 | Contrast prayerful hands with the hands of the wicked and the works of the LORD. |
+| 28:6–9 | Answer the fear of silence with the heard prayer. The closing petition includes the people. |
+
+## Psalms 29–30 · Thunder and thanksgiving
+
+Read all 11 and 12 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 29:1–4 | Begin with worship and then thunder over waters. Compare 18:13. |
+| 29:5–9 | Deuteronomy 3:9 gives Sirion as the Sidonian name of Hermon. The link concerns geography alone. Retain the young unicorn comparison and compare calving hinds in Job 39:1. |
+| 29:10–11 | Keep the flood and kingship together. Leave any particular flood event open. |
+| 30:1–5 | Preserve the dedication heading. Leave the building, date and illness unspecified. The singer says he was kept alive. |
+| 30:6–10 | Keep the earlier claim of security in its setting of prosperity. Compare the question about praise in death with 6:5. |
+| 30:11–12 | The exchange of sackcloth for gladness completes the movement from night to morning. |
+
+## Psalms 31–32 · Trust and forgiveness
+
+Read all 24 and 11 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 31:1–8 | Compare 31:5 with Luke 23:46. Keep the KJV distinctions between hand and hands, commit and commend. The Gospel supplies the crucifixion setting. |
+| 31:9–13 | Compare estranged acquaintances in Job 19:13–19. The broken vessel is a comparison. |
+| 31:14–18 | Trace the hands of verse 15 back to verses 5 and 8. Keep the requested silencing a petition. |
+| 31:19–24 | Leave the strong city unnamed. The admission of haste precedes reassurance and the appeal for courage. |
+| 32:1–5 | Romans 4:6–8 identifies David and quotes the opening blessing. Distinguish the silence about sin from audible groaning. Avoid assigning a specific offense. |
+| 32:6–7 | Pair the refuge with 31:20. The flood illustrates protection. |
+| 32:8–11 | Leave the teaching voice without a new portrait. Preserve the bit and bridle comparison and the final communal appeal. |
+
+Verified all 427 verses in 95 sections through Psalm 32. Next review Psalm 33. Formal inventory intake remains at 2 Samuel 1.
