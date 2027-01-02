@@ -215,4 +215,104 @@ Read all 34 verses.
 | 17–26 | The candle echoes 18:5–6. Preserve the contrast between ease and bitterness before the shared end in dust. |
 | 27–34 | The appeal to travellers supplies no named visitors. Close with the question of false comfort, echoing 16:2. |
 
-Verified all 520 verses through chapter 21 in 66 sections. Next review Job 22 and Eliphaz’s third speech.
+Verified all 520 verses through chapter 21 in 66 sections. ## Chapter 22 · Eliphaz’s third speech
+
+Read all 30 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Attribute the specific accusations to Eliphaz. Compare 29:12–17 and 31:16–23 before assigning any conduct to Job. |
+| 12–20 | Eliphaz attributes words to Job. Compare the rejection of God voiced by the prosperous in 21:14–16. Keep the flood in the warning without supplying a named generation. |
+| 21–30 | Gold, silver and answered prayer belong to the counsel. Retain the KJV wording of verse 30 without introducing an island setting. |
+
+## Chapter 23 · Job seeks a hearing
+
+Read all 17 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | The audience is desired. Compare the ordered cause in 13:18. |
+| 8–12 | Preserve the four directions and the contrast between Job’s inability to see and his confidence that his way is known. Gold here illustrates testing. |
+| 13–17 | Leave the fear and darkness in Job’s account without adding a change of location. |
+
+## Chapter 24 · The afflicted
+
+Read all 25 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | The seized animals, displaced boundaries and hungry labourers illustrate Job’s question. No named perpetrator is supplied. |
+| 13–17 | Keep the murderer, adulterer and housebreakers separate examples. |
+| 18–25 | Preserve the changes in number and perspective within the speech. Close with Job’s challenge. |
+
+## Chapter 25 · Bildad’s reply
+
+Read all six verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Bildad asks about justification and purity. Compare 9:2 and 15:14. The worm is a comparison. |
+
+## Chapter 26 · Job answers
+
+Read all 14 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Job questions the value and source of the preceding counsel. |
+| 5–14 | Retain the depths, clouds, sea and heavens as poetry. Leave the crooked serpent without a speculative identity. |
+
+## Chapter 27 · Integrity
+
+Read all 23 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | The KJV explicitly says Job continues. Do not supply a third speech for Zophar. |
+| 7–12 | Preserve the plural address to the companions and the questions about the hypocrite. |
+| 13–23 | Compare Zophar’s conclusion in 20:29 and Job’s earlier observations in 21:7–16. Similar language does not establish a speaker change. |
+
+## Chapter 28 · Wisdom
+
+Read all 28 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | No new speaker is named. Use the mining imagery without adding a named miner or narrator. |
+| 12–19 | Precious materials cannot purchase wisdom. Leave the personified depth and sea in the reading. |
+| 20–28 | Compare the final statement about fearing the Lord and departing from evil with the description of Job in 1:1. |
+
+## Chapter 29 · Earlier days
+
+Read all 25 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Job continues his parable. Use the earlier household stage for the recollection. |
+| 7–17 | Keep Job’s account of service at the gate distinct from the accusations in 22:6–9. Father to the poor describes advocacy. |
+| 18–25 | Separate past expectations from present events. The king comparison supplies no royal office. |
+
+## Chapter 30 · Present grief
+
+Read all 31 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Return to the afflicted stage. Attribute the social judgments to Job. |
+| 9–15 | Compare the blocked path in 19:8. The breach of waters is a comparison. |
+| 16–23 | Follow the turn to direct address at verse 20 without depicting an answer. |
+| 24–31 | The dragons and owls express isolation. Do not create kinship links. |
+
+## Chapter 31 · The closing oath
+
+Read all 40 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep the consequences conditional. Compare the earlier balance for grief with the balance for integrity. |
+| 9–15 | No named rival, servant or additional marriage follows from these conditions. Preserve the common Maker argument. |
+| 16–23 | Compare the bread, fleece and treatment of the fatherless with chapters 22 and 29. Do not enact the penalty. |
+| 24–34 | Keep the tests of trust and worship conditional. Compare the KJV reference to Adam with Genesis 3:8–13. |
+| 35–40 | The desired written accusation differs from the record Job wanted in 19:23–24. Preserve the conditional crop failure. The closing formula ends this address before Elihu. |
+
+Verified all 759 verses through chapter 31 in 96 sections. Next review Job 32 and Elihu’s introduction.

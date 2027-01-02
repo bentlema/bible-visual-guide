@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the accusations, wisdom poem and closing oath in Job 22–31 · January 1, 2027
+
+Reviewed 239 verses in 30 sections. Verified 759 verses in order across 96 sections through Job 31. Added five relationships and 63 scene links for 3,674 relationships and 4,692 links across 3,048 sections. All 213 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 32. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Follow the second round of speeches in Job 15–21 · January 1, 2027
 
 Reviewed 186 verses in 21 sections. Verified the first 520 verses in order across 66 sections. Added one provisional family portrait prompt, nine relationships and 45 scene links for 3,669 relationships and 4,629 links across 3,016 sections. All 212 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
