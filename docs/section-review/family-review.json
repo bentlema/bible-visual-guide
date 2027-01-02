@@ -4632,7 +4632,15 @@
     "GeraBahurim": "2-samuel/gera-2-samuel-16-5",
     "TekoaHusband": "2-samuel/the-husband-in-the-woman-of-tekoahs-account",
     "TekoaSurvivor": "2-samuel/the-surviving-son-in-the-tekoah-account",
-    "TekoaSlain": "2-samuel/the-slain-son-in-the-tekoah-account"
+    "TekoaSlain": "2-samuel/the-slain-son-in-the-tekoah-account",
+    "IthraAmasa": "2-samuel/ithra",
+    "Bichri": "2-samuel/bichri",
+    "AdoramTribute": "2-samuel/adoram",
+    "ShevaScribe": "2-samuel/sheva-2-samuel-20-25",
+    "IraJairite": "2-samuel/ira-2-samuel-20-26",
+    "AhiludRecorder": "2-samuel/ahilud-2-samuel-8-16",
+    "JehoshaphatRecorder": "2-samuel/jehoshaphat-2-samuel-8-16",
+    "JehoiadaBenaiah": "2-samuel/jehoiada-2-samuel-8-18"
   },
   "columns": [
     "subject",
@@ -6578,6 +6586,384 @@
       "advised",
       "Absalom",
       "2 Samuel 16:20-23"
+    ],
+    [
+      "Absalom",
+      "summoned",
+      "Hushai",
+      "2 Samuel 17:5-6"
+    ],
+    [
+      "Hushai",
+      "advised",
+      "Absalom",
+      "2 Samuel 17:7-14"
+    ],
+    [
+      "Hushai",
+      "briefed",
+      "Zadok",
+      "2 Samuel 17:15-16"
+    ],
+    [
+      "Hushai",
+      "briefed",
+      "Abiathar",
+      "2 Samuel 17:15-16"
+    ],
+    [
+      "Newswoman",
+      "informed",
+      "RunnerJonathan",
+      "2 Samuel 17:17"
+    ],
+    [
+      "Newswoman",
+      "informed",
+      "Ahimaaz",
+      "2 Samuel 17:17"
+    ],
+    [
+      "BahurimLad",
+      "reported_to",
+      "Absalom",
+      "2 Samuel 17:18"
+    ],
+    [
+      "WellWoman",
+      "concealed",
+      "RunnerJonathan",
+      "2 Samuel 17:18-21"
+    ],
+    [
+      "WellWoman",
+      "concealed",
+      "Ahimaaz",
+      "2 Samuel 17:18-21"
+    ],
+    [
+      "RunnerJonathan",
+      "warned",
+      "David",
+      "2 Samuel 17:21"
+    ],
+    [
+      "Ahimaaz",
+      "warned",
+      "David",
+      "2 Samuel 17:21"
+    ],
+    [
+      "Absalom",
+      "appointed",
+      "Amasa",
+      "2 Samuel 17:25"
+    ],
+    [
+      "IthraAmasa",
+      "parent_of",
+      "Amasa",
+      "2 Samuel 17:25"
+    ],
+    [
+      "SisterAbigail",
+      "parent_of",
+      "Amasa",
+      "2 Samuel 17:25"
+    ],
+    [
+      "Shobi",
+      "supplied",
+      "David",
+      "2 Samuel 17:27-29"
+    ],
+    [
+      "Machir",
+      "supplied",
+      "David",
+      "2 Samuel 17:27-29"
+    ],
+    [
+      "Barzillai",
+      "supplied",
+      "David",
+      "2 Samuel 17:27-29"
+    ],
+    [
+      "David",
+      "charged",
+      "Joab",
+      "2 Samuel 18:5"
+    ],
+    [
+      "David",
+      "charged",
+      "Abishai",
+      "2 Samuel 18:5"
+    ],
+    [
+      "David",
+      "charged",
+      "IttaiGittite",
+      "2 Samuel 18:5"
+    ],
+    [
+      "OakWitness",
+      "reported_to",
+      "Joab",
+      "2 Samuel 18:10"
+    ],
+    [
+      "Joab",
+      "questioned",
+      "OakWitness",
+      "2 Samuel 18:11"
+    ],
+    [
+      "Joab",
+      "struck",
+      "Absalom",
+      "2 Samuel 18:14"
+    ],
+    [
+      "Ahimaaz",
+      "petitioned",
+      "Joab",
+      "2 Samuel 18:19-23"
+    ],
+    [
+      "Joab",
+      "permitted_to_run",
+      "Ahimaaz",
+      "2 Samuel 18:23"
+    ],
+    [
+      "Ahimaaz",
+      "overtook",
+      "Cushi",
+      "2 Samuel 18:23"
+    ],
+    [
+      "GateWatch",
+      "reported_to",
+      "David",
+      "2 Samuel 18:25"
+    ],
+    [
+      "GateWatch",
+      "called_to",
+      "Porter",
+      "2 Samuel 18:26"
+    ],
+    [
+      "Ahimaaz",
+      "reported_to",
+      "David",
+      "2 Samuel 18:28-30"
+    ],
+    [
+      "David",
+      "questioned",
+      "Ahimaaz",
+      "2 Samuel 18:29"
+    ],
+    [
+      "David",
+      "questioned",
+      "Cushi",
+      "2 Samuel 18:32"
+    ],
+    [
+      "David",
+      "mourned",
+      "Absalom",
+      "2 Samuel 18:33"
+    ],
+    [
+      "Joab",
+      "rebuked",
+      "David",
+      "2 Samuel 19:5-7"
+    ],
+    [
+      "David",
+      "sent_word_to",
+      "Zadok",
+      "2 Samuel 19:11-13"
+    ],
+    [
+      "David",
+      "sent_word_to",
+      "Abiathar",
+      "2 Samuel 19:11-13"
+    ],
+    [
+      "David",
+      "promised_command_to",
+      "Amasa",
+      "2 Samuel 19:13"
+    ],
+    [
+      "Shimei",
+      "petitioned",
+      "David",
+      "2 Samuel 19:18-20"
+    ],
+    [
+      "David",
+      "swore_to",
+      "Shimei",
+      "2 Samuel 19:23"
+    ],
+    [
+      "David",
+      "questioned",
+      "MephJonathan",
+      "2 Samuel 19:25"
+    ],
+    [
+      "MephJonathan",
+      "accused",
+      "Ziba",
+      "2 Samuel 19:26-27"
+    ],
+    [
+      "David",
+      "invited",
+      "Barzillai",
+      "2 Samuel 19:33"
+    ],
+    [
+      "Barzillai",
+      "recommended",
+      "Chimham",
+      "2 Samuel 19:37"
+    ],
+    [
+      "David",
+      "blessed",
+      "Barzillai",
+      "2 Samuel 19:39"
+    ],
+    [
+      "Chimham",
+      "accompanied",
+      "David",
+      "2 Samuel 19:40"
+    ],
+    [
+      "Bichri",
+      "parent_of",
+      "Sheba",
+      "2 Samuel 20:1"
+    ],
+    [
+      "Sheba",
+      "rebelled_against",
+      "David",
+      "2 Samuel 20:1-2"
+    ],
+    [
+      "David",
+      "instructed",
+      "Amasa",
+      "2 Samuel 20:4"
+    ],
+    [
+      "David",
+      "instructed",
+      "Abishai",
+      "2 Samuel 20:6"
+    ],
+    [
+      "Joab",
+      "killed",
+      "Amasa",
+      "2 Samuel 20:9-10"
+    ],
+    [
+      "Joab",
+      "pursued",
+      "Sheba",
+      "2 Samuel 20:10"
+    ],
+    [
+      "Abishai",
+      "pursued",
+      "Sheba",
+      "2 Samuel 20:10"
+    ],
+    [
+      "JoabFollower",
+      "served",
+      "Joab",
+      "2 Samuel 20:11"
+    ],
+    [
+      "AbelWoman",
+      "negotiated_with",
+      "Joab",
+      "2 Samuel 20:16-21"
+    ],
+    [
+      "JehoiadaBenaiah",
+      "parent_of",
+      "Benaiah",
+      "2 Samuel 20:23"
+    ],
+    [
+      "AhiludRecorder",
+      "parent_of",
+      "JehoshaphatRecorder",
+      "2 Samuel 20:24"
+    ],
+    [
+      "Joab",
+      "served",
+      "David",
+      "2 Samuel 20:23"
+    ],
+    [
+      "Benaiah",
+      "served",
+      "David",
+      "2 Samuel 20:23"
+    ],
+    [
+      "AdoramTribute",
+      "served",
+      "David",
+      "2 Samuel 20:24"
+    ],
+    [
+      "JehoshaphatRecorder",
+      "served",
+      "David",
+      "2 Samuel 20:24"
+    ],
+    [
+      "ShevaScribe",
+      "served",
+      "David",
+      "2 Samuel 20:25"
+    ],
+    [
+      "Zadok",
+      "served",
+      "David",
+      "2 Samuel 20:25"
+    ],
+    [
+      "Abiathar",
+      "served",
+      "David",
+      "2 Samuel 20:25"
+    ],
+    [
+      "IraJairite",
+      "served",
+      "David",
+      "2 Samuel 20:26"
     ]
   ],
   "scene_reviews": {

@@ -242,4 +242,50 @@ Read all 23 verses.
 | 15–19 | Read Hushai’s greeting and professed service against 15:34 and 1 Chronicles 27:33. Preserve his friendship with David. |
 | 20–23 | Connect the rooftop tent to the ten women left in 15:16. Keep the abuse off screen. The oracle comparison describes the esteem for Ahithophel’s counsel without declaring it revelation. |
 
-Next review 2 Samuel 17, checking the proposed messenger relay against the actual journey.
+## Chapter 17 · Counsel and escape
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–14 | The twelve thousand and the general muster are rival proposals. Keep Hushai’s images in speech. Retain the LORD’s purpose in v. 14 alongside David’s prayer in 15:31. |
+| 15–22 | Hushai briefs both priests. The woman at Enrogel informs both runners. A lad reports them to Absalom. The woman at Bahurim conceals them under a well covering and ground corn. Treat v. 17 as a summary expanded in vv. 18–21. Count one warning to David and a complete crossing by morning. |
+| 23–26 | Keep Ahithophel’s death in narration. David reaches Mahanaim. Absalom appoints Amasa. His mother is Zeruiah’s sister Abigail, distinct from David’s wife. Retain the local paternal reading “Ithra an Israelite” beside “Jether the Ishmeelite” in 1 Chronicles 2:17. The proposal cites Samuel alone. Leave the differing descriptions unresolved. |
+| 27–29 | Shobi, Machir and Barzillai supply the company. Retain Nahash of Rabbah as Shobi’s father in the evidence. Hold identification with the earlier Ammonite king and keep Abigail’s father separate. Compare Machir of Lodebar in 9:4. |
+
+## Chapter 18 · The gate and the runners
+
+Read all 33 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Public charge to the three commanders. David stays behind. Record twenty thousand slain and the narrator’s comparison of wood and sword. |
+| 9–18 | The head catches in the oak. Hair is unspecified. The witness refuses to harm the prince. Distinguish Joab’s strike from the ten armour bearers’ subsequent action. Keep the trumpet, stones and retrospective pillar separate. Compare 14:27 without supplying a fate for the sons. |
+| 19–23 | Cushi receives the initial commission. Ahimaaz obtains permission after asking again and overtakes him by the plain. Joab’s “my son” is address. Zadok is explicitly the father. |
+| 24–33 | The watchman calls to the porter and tentatively identifies the gait. Ahimaaz reports victory but leaves David’s question open. Cushi answers indirectly. Place the lament above the gate. |
+
+## Chapter 19 · The king returns
+
+Read all 43 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Attribute the charge about David’s affections to Joab. Follow the grieving king to his public seat. |
+| 9–15 | Distinguish the priests’ message to Judah and David’s promise to Amasa from Absalom’s appointment in 17:25. |
+| 16–23 | Shimei comes with a thousand Benjamites. Ziba’s fifteen sons and twenty servants are a separate party. Keep the ferry, confession, Abishai’s objection and David’s oath. |
+| 24–30 | The table, disability and dispute identify Jonathan’s son (9:6–13, 16:1–4, 21:7–8). Do not derive direct paternity from “son of Saul” here. Record reciprocal allegations, the division and the offer to surrender all. |
+| 31–40 | Barzillai of Rogelim recommends Chimham. The sons in 1 Kings 2:7 are unnamed. Leave paternity open. Distinguish the Meholathite in 21:8. |
+| 41–43 | Israel argues ten parts and Judah proximity of kin. Retain the dispute as collective speech. |
+
+## Chapter 20 · Sheba and Abel
+
+Read all 26 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Retain both Sheba’s Benjamin identification and the mount Ephraim description in v. 21. Trace the ten women from 15:16 and 16:21–22 through their confinement. |
+| 4–13 | Amasa delays. David sends Abishai. Joab kills Amasa at Gibeon and a follower clears the road. “My brother” in the greeting supplies no new sibling link. |
+| 14–22 | Distinguish the woman of Abel from the woman of Tekoah. She negotiates and speaks to the people. The people act against Sheba. Keep the death off screen. |
+| 23–26 | Preserve the written offices and both patronymics. Compare 8:16–18 without merging Sheva with Seraiah or importing the earlier roster wholesale. |
+
+Next review 2 Samuel 21, including the two Mephibosheths and the distinction between bearing and bringing up children.

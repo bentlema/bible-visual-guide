@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the warning and return in 2 Samuel 17–20 · January 1, 2027
+
+Reviewed 131 verses and revised 12 scene drafts. Added 63 proposed links (386 total). Preserve the differing paternal descriptions in 2 Samuel 17:25 and 1 Chronicles 2:17. Leave Chimham’s parentage open. All 69 local tests passed, with 637 cast matches in the portrait snapshot. Continue at 2 Samuel 21. No deployments, approvals or paid renders.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review 2 Samuel 13–16 and distinguish the two Tamars · January 1, 2027
 
 Reviewed 132 verses, revised 15 scene drafts and added 44 proposed links (323 total). Separate testimony from verified descent and exclude the Tekoah plea from automatic ancestry. Continue with 2 Samuel 17. All 68 local tests passed. The portrait snapshot still matches 637 drafts. No deployments, approvals or paid renders.
