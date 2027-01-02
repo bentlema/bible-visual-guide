@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,550 reviewed section anchors with 5,782 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,562 reviewed section anchors with 5,815 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1059,3 +1059,7 @@ Compare the landmarks of 22:28 and 23:10 with Deuteronomy 19:14. Follow the inst
 ## Proverbs 25–27
 
 Read 25:1 beside 1 Kings 4:32 and 2 Kings 18:1 for the two royal contexts. Compare the invitation in 25:7 with Luke 14:10. The refreshing cold in 25:13 and incongruous snow in 26:1 serve different comparisons. Trace the pit in 26:27 to Psalm 7:15 and the warning about tomorrow in 27:1 to James 4:13–17.
+
+## Proverbs 28–31
+
+Compare the confession in 28:13 with Psalm 32:5 and the poor person’s cause in 29:14 with Lemuel’s instruction. The meeting in 29:13 changes the pair in 22:2. Read 30:5–6 alongside Psalm 18:30 and Deuteronomy 4:2. Follow the conies into the rocks in Psalm 104:18. The adjacent sections of chapter 31 follow reading order without assigning a common speaker.

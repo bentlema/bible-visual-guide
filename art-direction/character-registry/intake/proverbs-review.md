@@ -186,4 +186,32 @@ Read all 28, 28 and 27 verses respectively. Proverbs 25:1 names Solomon as the s
 | 27:17–22 | The mortar image stays with the grain. Compare the different application of refining in 17:3. |
 | 27:23–27 | Retain each provision separately. No sale price, acreage or herd size is supplied. |
 
-Verified 796 verses across 101 sections through Proverbs 27. Next review Proverbs 28. Formal inventory intake remains at 2 Samuel 1.
+Verified 796 verses across 101 sections through Proverbs 27.
+
+## Proverbs 28–31 · Agur’s hearers, Lemuel’s instruction and the woman at work
+
+Read all 28, 27, 33 and 31 verses respectively. Record Jakeh as Agur’s parent and Ithiel and Ucal as hearers in 30:1. Record Lemuel’s mother as both parent and teacher in 31:1–9. Keep the poem beginning at 31:10 distinct. It gives a spousal relationship, trust and praise without identifying the woman as the king’s mother. Neither a named royal identification nor a new child record follows from these passages.
+
+All 118 sections across 31 chapters have descriptions and reading links. The 915 verse references match the KJV in order with no gaps or overlaps. This is a scene review, with formal portrait intake tracked separately.
+
+| Section | Decision |
+|---|---|
+| 28:1–9 | Leave the fleeing figure without a pursuer. |
+| 28:10–18 | The lion of verse 15 depicts a different quality from the lion of verse 1. |
+| 28:19–28 | Keep the different uses of bread in verses 19 and 21. |
+| 29:1–7 | The righteous consider the case in verse 7. The king’s judgment comes in verse 14. |
+| 29:8–15 | Preserve the KJV pairing of poor and deceitful in verse 13. |
+| 29:16–21 | Verse 21 describes a servant becoming a son. No named adoption or link to the servant in verse 19 is supplied. |
+| 29:22–27 | Keep the unreported matter in verse 24 unspecified. |
+| 30:1–6 | The repeated Ithiel names one hearer. Keep the question about a son separate from Agur’s stated parentage. |
+| 30:7–10 | The servant and master are unnamed examples. |
+| 30:11–17 | Keep the daughters in the poetic image and the last warning offscreen. |
+| 30:18–23 | Preserve both lists of four with verse 20 between them. |
+| 30:24–28 | Use the KJV animal names and keep the palace unnamed. |
+| 30:29–33 | The four examples need no shared procession. |
+| 31:1–9 | Keep the mother unnamed and the king distinct from Solomon. |
+| 31:10–18 | The purchase and planting are accomplished. The merchant ships are a comparison. |
+| 31:19–24 | Distinguish the husband at the gates from the merchant. |
+| 31:25–31 | No name or number is given for the children. Keep the woman distinct from Lemuel’s mother. |
+
+Verified 915 verses across 118 sections through Proverbs 31. Next review Ecclesiastes 1. Formal inventory intake remains at 2 Samuel 1.

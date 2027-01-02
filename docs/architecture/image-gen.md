@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Proverbs 28–31 · Agur’s hearers, Lemuel’s instruction and the woman at work · January 1, 2027
+
+Reviewed the final 119 verses in 17 sections and added 33 reading links and eight evidenced relationships. Verified 915 verses across 118 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Proverbs 25–27 · Hezekiah’s copyists, answers to folly and care of flocks · January 1, 2027
 
 Reviewed 81 verses in eleven sections. Added 25 reading links, two typed relationships and a provisional copyist study. Verified 796 verses through Proverbs 27, new link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 28. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

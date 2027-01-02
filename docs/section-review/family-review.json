@@ -30659,6 +30659,54 @@
       "copied_proverbs_of",
       "Solomon",
       "Proverbs 25:1"
+    ],
+    [
+      "JakehPr",
+      "parent_of",
+      "AgurPr",
+      "Proverbs 30:1"
+    ],
+    [
+      "AgurPr",
+      "addressed",
+      "IthielPr",
+      "Proverbs 30:1"
+    ],
+    [
+      "AgurPr",
+      "addressed",
+      "UcalPr",
+      "Proverbs 30:1"
+    ],
+    [
+      "MotherPr",
+      "parent_of",
+      "LemuelPr",
+      "Proverbs 31:1-2"
+    ],
+    [
+      "MotherPr",
+      "instructed",
+      "LemuelPr",
+      "Proverbs 31:1-9"
+    ],
+    [
+      "VirtuousPr",
+      "spouse_of",
+      "HusbandPr",
+      "Proverbs 31:11-12"
+    ],
+    [
+      "HusbandPr",
+      "trusted",
+      "VirtuousPr",
+      "Proverbs 31:11"
+    ],
+    [
+      "HusbandPr",
+      "praised",
+      "VirtuousPr",
+      "Proverbs 31:28-29"
     ]
   ],
   "scene_reviews": {
