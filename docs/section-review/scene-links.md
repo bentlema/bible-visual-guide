@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,712 reviewed section anchors with 3,903 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,743 reviewed section anchors with 3,937 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -793,3 +793,5 @@ Read the Nehemiah lists alongside the local counts. Keep Pashur and Micah visibl
 ## Gilboa, Ziklag and Hebron
 
 Follow the judgment in 1 Chronicles 10 to the inquiry and Endor in 1 Samuel 28. Compare the two mighty-men registers without equating names by position. The Ziklag episodes look back to David’s flight before the narrative returns to the Hebron gathering.
+
+Follow the thanksgiving in chapter 16 to Psalms 105, 96 and 106 in that order. These comparisons preserve the words of each passage.

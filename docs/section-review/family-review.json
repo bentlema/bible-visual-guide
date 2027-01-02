@@ -2821,6 +2821,28 @@
       ],
       "decision": "Keep the Chronicles name and father. Do not assign a corresponding likeness from 2 Samuel 23 by roster position.",
       "prompt": "A broad cheek line, deep brown eyes, wavy black hair and a neat full beard. Faded red wool mantle over a sand-coloured tunic. Fully clothed single adult, frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/uriel-chief-of-kohath",
+      "name": "Uriel of the sons of Kohath",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 15:5",
+        "1 Chronicles 15:11-12"
+      ],
+      "decision": "Keep this chief separate from the name in 1 Chronicles 6 until identity is established. Tribal descent does not establish a direct father.",
+      "prompt": "A mature man with strong cheekbones, greying curls, a short full beard and a plain umber mantle over linen. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/asaiah-chief-of-merari",
+      "name": "Asaiah of the sons of Merari",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 15:6",
+        "1 Chronicles 15:11-12"
+      ],
+      "decision": "Keep this chief separate from the name in 1 Chronicles 6 until identity is established. Tribal descent does not establish a direct father.",
+      "prompt": "A mature man with a rounded face, a neat salt-and-pepper beard and a dark blue mantle over unbleached linen. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5527,7 +5549,33 @@
     "ChrElihu1Chronicles1220": "1-chronicles/elihu-1-chronicles-12-20",
     "ChrZilthai1Chronicles1220": "1-chronicles/zilthai-1-chronicles-12-20",
     "Naarai": "1-chronicles/naarai-son-of-ezbai",
-    "Mibhar": "1-chronicles/mibhar-son-of-haggeri"
+    "Mibhar": "1-chronicles/mibhar-son-of-haggeri",
+    "ChrJoel1Chronicles157": "1-chronicles/joel-1-chronicles-15-7",
+    "ChrShemaiah1Chronicles158": "1-chronicles/shemaiah-1-chronicles-15-8",
+    "ChrEliel1Chronicles159": "1-chronicles/eliel-1-chronicles-15-9",
+    "ChrAmminadab1Chronicles1510": "1-chronicles/amminadab-1-chronicles-15-10",
+    "ChrZechariah1Chronicles1518": "1-chronicles/zechariah-1-chronicles-15-18",
+    "ChrBen": "1-chronicles/ben",
+    "ChrJaaziel": "1-chronicles/jaaziel",
+    "ChrShemiramoth1Chronicles1518": "1-chronicles/shemiramoth-1-chronicles-15-18",
+    "ChrJehiel1Chronicles1518": "1-chronicles/jehiel-1-chronicles-15-18",
+    "ChrUnni1Chronicles1518": "1-chronicles/unni-1-chronicles-15-18",
+    "ChrEliab1Chronicles1518": "1-chronicles/eliab-1-chronicles-15-18",
+    "ChrBenaiah1Chronicles1518": "1-chronicles/benaiah-1-chronicles-15-18",
+    "ChrMaaseiah1Chronicles1518": "1-chronicles/maaseiah-1-chronicles-15-18",
+    "ChrMattithiah1Chronicles1518": "1-chronicles/mattithiah-1-chronicles-15-18",
+    "ChrMikneiah": "1-chronicles/mikneiah",
+    "ChrJeiel1Chronicles1518": "1-chronicles/jeiel-1-chronicles-15-18",
+    "ChrAziel": "1-chronicles/aziel",
+    "ChrElipheleh": "1-chronicles/elipheleh",
+    "ChrAzaziah1Chronicles1521": "1-chronicles/azaziah-1-chronicles-15-21",
+    "ChrShebaniah1Chronicles1524": "1-chronicles/shebaniah-1-chronicles-15-24",
+    "ChrJehoshaphat1Chronicles1524": "1-chronicles/jehoshaphat-1-chronicles-15-24",
+    "ChrNethaneel1Chronicles1524": "1-chronicles/nethaneel-1-chronicles-15-24",
+    "ChrEliezer1Chronicles1524": "1-chronicles/eliezer-1-chronicles-15-24",
+    "ChrJehiah": "1-chronicles/jehiah",
+    "UrielChief": "1-chronicles/uriel-chief-of-kohath",
+    "AsaiahChief": "1-chronicles/asaiah-chief-of-merari"
   },
   "columns": [
     "subject",
@@ -19731,6 +19779,210 @@
       "served",
       "David",
       "1 Chronicles 11:26-47"
+    ],
+    [
+      "David",
+      "summoned",
+      "ChrJoel1Chronicles157",
+      "1 Chronicles 15:4-11"
+    ],
+    [
+      "David",
+      "summoned",
+      "ChrShemaiah1Chronicles158",
+      "1 Chronicles 15:4-11"
+    ],
+    [
+      "David",
+      "summoned",
+      "ChrEliel1Chronicles159",
+      "1 Chronicles 15:4-11"
+    ],
+    [
+      "David",
+      "summoned",
+      "ChrAmminadab1Chronicles1510",
+      "1 Chronicles 15:4-11"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrBen",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrJaaziel",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrShemiramoth1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrJehiel1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrUnni1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrEliab1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrBenaiah1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrMaaseiah1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrMattithiah1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrMikneiah",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ObedGate",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrJeiel1Chronicles1518",
+      "1 Chronicles 15:17-18"
+    ],
+    [
+      "ChrAziel",
+      "worked_with",
+      "ChrZechariah1Chronicles1518",
+      "1 Chronicles 15:20"
+    ],
+    [
+      "ChrElipheleh",
+      "worked_with",
+      "ChrAzaziah1Chronicles1521",
+      "1 Chronicles 15:21"
+    ],
+    [
+      "ChenaniahC",
+      "served",
+      "David",
+      "1 Chronicles 15:22"
+    ],
+    [
+      "ChrShebaniah1Chronicles1524",
+      "worked_with",
+      "ChrJehoshaphat1Chronicles1524",
+      "1 Chronicles 15:24"
+    ],
+    [
+      "ChrShebaniah1Chronicles1524",
+      "worked_with",
+      "ChrNethaneel1Chronicles1524",
+      "1 Chronicles 15:24"
+    ],
+    [
+      "ChrShebaniah1Chronicles1524",
+      "worked_with",
+      "ChrEliezer1Chronicles1524",
+      "1 Chronicles 15:24"
+    ],
+    [
+      "ChrJehiah",
+      "served_beside",
+      "ObedGate",
+      "1 Chronicles 15:24"
+    ],
+    [
+      "Hiram",
+      "supplied",
+      "David",
+      "1 Chronicles 14:1"
+    ],
+    [
+      "David",
+      "summoned",
+      "Zadok",
+      "1 Chronicles 15:11-12"
+    ],
+    [
+      "David",
+      "summoned",
+      "Abiathar",
+      "1 Chronicles 15:11-12"
+    ],
+    [
+      "David",
+      "summoned",
+      "UrielChief",
+      "1 Chronicles 15:11"
+    ],
+    [
+      "UrielChief",
+      "descended_from",
+      "KohathGeRoll",
+      "1 Chronicles 15:5"
+    ],
+    [
+      "David",
+      "summoned",
+      "AsaiahChief",
+      "1 Chronicles 15:11"
+    ],
+    [
+      "AsaiahChief",
+      "descended_from",
+      "MerariGeRoll",
+      "1 Chronicles 15:6"
+    ],
+    [
+      "ChrZechariah1Chronicles1518",
+      "listed_with",
+      "ChrElipheleh",
+      "1 Chronicles 15:18"
+    ],
+    [
+      "David",
+      "appointed",
+      "HosahC",
+      "1 Chronicles 16:37-38"
+    ],
+    [
+      "JeduthunC",
+      "served_beside",
+      "HemanSinger",
+      "1 Chronicles 16:41-42"
+    ],
+    [
+      "David",
+      "entrusted_psalm_to",
+      "AsaphSinger",
+      "1 Chronicles 16:7"
     ]
   ],
   "scene_reviews": {

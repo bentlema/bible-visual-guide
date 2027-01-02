@@ -11,6 +11,21 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_thanksgiving_and_gibeon_service(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("David", "entrusted_psalm_to", "AsaphSinger"), edges)
+        self.assertIn(("JeduthunC", "served_beside", "HemanSinger"), edges)
+
+    def test_ark_procession_chiefs(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        called = {b for a, rel, b, ref in data["links"]
+                  if a == "David" and rel == "summoned" and ref.startswith("1 Chronicles 15:")}
+        self.assertEqual(called, {"UrielChief", "AsaiahChief", "ChrJoel1Chronicles157",
+                                  "ChrShemaiah1Chronicles158", "ChrEliel1Chronicles159",
+                                  "ChrAmminadab1Chronicles1510", "Zadok", "Abiathar"})
+        self.assertNotEqual(data["people"]["Obededom"], data["people"]["ObedGate"])
+
     def test_davids_roster_keeps_patronymics_and_repeated_names(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

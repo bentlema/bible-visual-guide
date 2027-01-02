@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the ark journeys and thanksgiving in 1 Chronicles 13–16 · January 1, 2027
+
+Reviewed 103 verses in 15 sections and revised 14 drafts. Added 34 proposed relationships (2,400 total), two portrait studies (238 total) and 34 reader links (3,937 across 2,743 anchors). Distinguish the six chiefs and two priests and retain separate host and porter studies. Graph and endpoint checks passed. Continue at 1 Chronicles 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the transfer from Saul to David in 1 Chronicles 10–12 · January 1, 2027
 
 Reviewed 101 verses in 14 sections and revised ten drafts. Added 83 proposed relationships (2,366 total), two portrait studies (236 total) and 19 reader links (3,903 across 2,712 anchors). Preserve the repeated roster positions and the longer list after Uriah. Graph and endpoint checks passed. Continue at 1 Chronicles 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
