@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Trace Revelation’s witnesses and the order of the sealed tribes · January 1, 2027
+
+Revised ten descriptions in Revelation. Preserve the order of the twelve tribes in Revelation 7:4–8 and the distinct multitude that follows. Retain both unnamed witnesses across Revelation 11:3–14 and keep Thyatira’s teacher separate from the queen in Kings. Compare the two angelic corrections in 19:10 and 22:8–9.
+
+All 62 local coverage tests passed. The 112 added links bring the register to 3,493 pairs across 2,433 anchors. The historical audit covers 4,834 drafts and 31,102 verses in all 1,189 chapters. This establishes draft coverage only. The private dashboard’s version-pinned Bible snapshot dated 2026-12-31 01:52:36 UTC passed byte-length and SHA-256 checks. Applying the reader selection rules and 29 owner holds yielded 590 distinct people with a selected approved primary among 3,422 roster entries. Both the roster digest and the digest of selected asset IDs matched the local comparison after accounting for Samson, Manoah and Manoah’s wife at v002. This checks selection metadata only. It does not attest image quality, reconcile all later ledger activity or authorize rendering the remaining 2,832 entries.
+
+Next reconcile outstanding portrait studies, graph evidence and section readiness with current inventories. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
 ## Review Peter, John and Jude on witnesses, hospitality and namesakes · January 1, 2027
 
 Revised 21 descriptions across six letters. Preserve the greeting by Silvanus and from Marcus without resolving their identities or assigning biological descent. Jude names James as brother while the portrait matches remain uncertain. Compare 2 John 10–11 with 3 John 5–8 for distinct instructions concerning teachers and travellers. Keep the two lists in 1 John 5:6–8 intact in the KJV reading.
