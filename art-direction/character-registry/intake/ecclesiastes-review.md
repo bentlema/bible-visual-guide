@@ -48,4 +48,29 @@ Read all 20, 12, 29 and 17 verses respectively. Retain the Preacher’s first-pe
 | 8:10–14 | Keep the speaker’s assurance beside the injustice he reports. |
 | 8:15–17 | Leave the sleepless person unnamed and the work of God beyond the observer’s grasp. |
 
-Verified 160 verses across 30 sections through Ecclesiastes 8. Next review Ecclesiastes 9. Formal inventory intake remains at 2 Samuel 1.
+Verified 160 verses across 30 sections through Ecclesiastes 8.
+
+## Ecclesiastes 9–12 · The little city, work under uncertainty and the conclusion
+
+Read all 18, 20, 10 and 14 verses respectively. Connect the poor wise man to the king through the siege and deliverance of the unnamed city (9:14–15). The account gives no direct encounter. Preserve the opening royal role in the closing account of the Preacher, with no separate portrait approval.
+
+The complete reading covers all 222 verses in order across 44 described sections. Each has at least one reading link. This measures editorial coverage only.
+
+| Section | Decision |
+|---|---|
+| 9:1–6 | Keep the scope of verse 6 audible in the closing lines. |
+| 9:7–10 | The couple illustrates counsel. Leave the wife unnamed. |
+| 9:11–12 | The uncertainty concerns all five examples. No particular race or battle is identified. |
+| 9:13–18 | Link the deliverer and besieger through the city only. No meeting, rescue method or city name is supplied. |
+| 10:1–3 | Keep the opening comparison separate from the traveller. |
+| 10:4–7 | Distinguish the counsel from the observed reversal. |
+| 10:8–11 | Preserve the hedge and the unwhetted edge in the KJV. |
+| 10:12–15 | Show the failure of direction without naming the city. |
+| 10:16–20 | Do not assign either kingship to the child in 4:13. The bird illustrates the warning. |
+| 11:1–6 | Keep the bread image open and the harvest uncertain. |
+| 11:7–10 | Carry the address to youth into the next chapter. |
+| 12:1–7 | Preserve the imagery in sequence without assigning a body part to each object. |
+| 12:8–12 | Keep the third-person account distinct from the earlier first-person testimony. No additional named narrator or son. |
+| 12:13–14 | Keep both the duty and the reason for it in the closing scene. |
+
+Verified 222 verses across 44 sections through Ecclesiastes 12. Next review Song of Solomon 1. Formal inventory intake remains at 2 Samuel 1.

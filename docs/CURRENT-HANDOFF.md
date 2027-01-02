@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Ecclesiastes 9–12 · The little city, work under uncertainty and the conclusion · January 1, 2027
+
+Reviewed the final 62 verses in fourteen sections. Added 29 reading links and one relationship through the siege. Verified all 222 verses across 44 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Song of Solomon 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Ecclesiastes 5–8 · Vows, possessions and the limits of human judgment · January 1, 2027
 
 Reviewed 78 verses across fourteen sections and added 32 reading links and one provisional labourer study. Verified 160 verses through Ecclesiastes 8, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
