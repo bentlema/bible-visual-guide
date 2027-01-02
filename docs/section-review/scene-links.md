@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,586 reviewed section anchors with 3,697 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,611 reviewed section anchors with 3,739 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -749,3 +749,11 @@ The Shunammite’s return in 2 Kings 8:1–6 recalls the restoration of her son 
 ## Two royal houses in 2 Kings 8–12
 
 Follow the wounded Joram to Jezreel and the Judean heir from hiding to coronation and later repairs. Parallel links preserve source-specific ages, routes and treasury details. A shared event alone does not justify a shared portrait stage or a direct parent link.
+
+## Two kings named Joash in 2 Kings 13–14
+
+The northern reign summary leads back to the same burial through 14:11–16. Follow Amaziah’s judgment to the law in Deuteronomy and the two halves of his challenge and defeat to the shared section in Chronicles. Jonah’s separate commission shares a prophet but describes another event.
+
+## Judah and Assyria in 2 Kings 15–16
+
+Read the siege alongside Isaiah 7 and compare the outcome of the appeal in Chronicles. Follow the sea and lavers back to their construction in 1 Kings 7. The palace conspiracy leaves the roles of Argob and Arieh open.
