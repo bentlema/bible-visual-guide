@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,534 reviewed section anchors with 5,726 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,546 reviewed section anchors with 5,757 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1051,3 +1051,7 @@ Compare the weighing of spirits in 16:2 with hearts in 21:2. Follow the fining p
 ## Proverbs 19–21
 
 Read 19:24 beside 26:15 for the hand hidden in the bosom. Compare the pledge in 20:16 with 27:13, the rooftop in 21:9 with 25:24 and the refusal to hear the poor in 21:13 with the hidden eyes of 28:27. The prepared horse in 21:31 recalls the question of safety in Psalm 33:17.
+
+## Proverbs 22–24
+
+Compare the landmarks of 22:28 and 23:10 with Deuteronomy 19:14. Follow the instruction to hear the wise in 22:17 to the additional sayings in 24:23. Compare 24:29 with Romans 12:17. The existing link to 6:10–11 carries the repeated warning about folded hands at the end of chapter 24.

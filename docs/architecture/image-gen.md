@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Proverbs 22–24 · Words of the wise and the neglected vineyard · January 1, 2027
+
+Reviewed 98 verses in twelve sections. Added 31 reading links and a provisional vineyard observer study. Verified 713 verses through Proverbs 24, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Proverbs 19–21 · Witnesses, trade and the cry of the poor · January 1, 2027
 
 Reviewed 90 verses across twelve sections. Added 28 reading links and a provisional buyer study. Verified 615 verses through Proverbs 21, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
