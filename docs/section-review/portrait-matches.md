@@ -42,7 +42,7 @@ Each draft appears in one column. **Study** means a recorded stage hold. **Missi
 | [Judges](judges.txt) | 10 | 21 | 5 | 41 | 6 | 83 |
 | [Ruth](ruth.txt) | 0 | 0 | 0 | 20 | 1 | 21 |
 | [1 Samuel](1-samuel.txt) | 7 | 0 | 0 | 24 | 69 | 100 |
-| [2 Samuel](2-samuel.txt) | 11 | 0 | 0 | 25 | 76 | 112 |
+| [2 Samuel](2-samuel.txt) | 11 | 0 | 0 | 19 | 82 | 112 |
 | [1 Kings](1-kings.txt) | 12 | 0 | 0 | 85 | 23 | 120 |
 | [2 Kings](2-kings.txt) | 7 | 0 | 0 | 94 | 23 | 124 |
 | [1 Chronicles](1-chronicles.txt) | 21 | 31 | 0 | 23 | 60 | 135 |
@@ -99,7 +99,7 @@ Each draft appears in one column. **Study** means a recorded stage hold. **Missi
 | [3 John](3-john.txt) | 0 | 0 | 0 | 5 | 0 | 5 |
 | [Jude](jude.txt) | 8 | 2 | 0 | 0 | 0 | 10 |
 | [Revelation](revelation.txt) | 104 | 1 | 0 | 3 | 7 | 115 |
-| **Total** | 1,976 | 637 | 132 | 1,317 | 772 | 4,834 |
+| **Total** | 1,976 | 637 | 132 | 1,311 | 778 | 4,834 |
 
 ## Passages with matching tracked cast
 

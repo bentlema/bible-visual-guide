@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Review 2 Samuel 1–2 from Ziklag to Gibeon · January 1, 2027
+
+The 2 Samuel editorial ledger covers all 59 verses of chapters 1–2. Distinguish the messenger’s testimony from the narrator’s account in 1 Samuel 31 and 1 Chronicles 10. Keep the reported father, the messenger and David’s attendant separate. Six scenes now carry David’s young-adult study through Ziklag. Reserve the age-30 study for Hebron. Added Abner’s warning to Asahel and his appeal to Joab to the proposed links. Continue editorial review at 2 Samuel 3 without advancing the frozen production checkpoint.
+
+All 65 local section tests passed. The six affected drafts already lacked selected cast, so the overall count stays at 637 matching, 2,221 held and 1,976 without tokens. The split now includes 778 drafts with both study and identity holds. No approvals or deployments changed.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Verify Judges 07 decisions and compare the approved original with both inventories · January 1, 2027
 
 Reconstructed all seven recorded requests and decisions, matched the ordered manifest, pins and votes, and checked each final image against its version, length and SHA-256. The adult v001 for the concubine from Bethlehemjudah is owner approved. The six other submissions require revisions. The offline preview preserves the historical escalation and rejects conflicting records. Both baseline exports passed the comparison and two regression tests passed. The dashboard still uses the older snapshot.

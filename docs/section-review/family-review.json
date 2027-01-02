@@ -277,9 +277,11 @@
         "1 Samuel 21:10",
         "1 Samuel 25:42-43",
         "1 Samuel 27:2-7",
+        "2 Samuel 1:1-16",
+        "2 Samuel 1:17-27",
         "2 Samuel 5:4"
       ],
-      "decision": "Intermediate continuity between shepherd and accession. No exact year is claimed. Compare the existing age proposals first.",
+      "decision": "Intermediate continuity between shepherd and accession. No exact year is claimed. Compare the existing age proposals first. Keep the same pre-accession study at Ziklag through the lament. Change to the age-30 study at Hebron.",
       "prompt": "Keep David’s ruddy complexion, dark waves, rounded chin, curved lids, full lower lip and clear brown eyes. A leaner cheek than the shepherd and short new beard bridge the youth and Hebron studies. Weathered ochre cloak over pale linen. Keep the gaze steady without showing court insignia. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     },
     {
@@ -5985,6 +5987,18 @@
       "sibling_of",
       "Moses",
       "Exodus 2:4"
+    ],
+    [
+      "Abner",
+      "warned",
+      "Asahel",
+      "2 Samuel 2:21-22"
+    ],
+    [
+      "Abner",
+      "appealed_to",
+      "Joab",
+      "2 Samuel 2:26"
     ]
   ],
   "scene_reviews": {
@@ -6028,6 +6042,7 @@
         "4": "age-5"
       },
       "David": {
+        "1": "young-adult",
         "2-4": "age-30"
       },
       "DavidJerusalem": {

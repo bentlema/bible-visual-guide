@@ -11,6 +11,20 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_david_at_ziklag_before_hebron(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = dict(review.CAST, **data["people"])
+        studies = {(row["id"], row["stage"]) for row in data["proposals"]}
+        holds = review.stage_holds(data, ids, studies)
+        self.assertEqual(ids["DavidFugitive"], ids["David"])
+        self.assertEqual(holds["1-samuel", 31, "DavidFugitive"], "young-adult")
+        self.assertEqual(holds["2-samuel", 1, "David"], "young-adult")
+        self.assertEqual(holds["2-samuel", 2, "David"], "age-30")
+        lines = (review.HERE / "2-samuel.txt").read_text(encoding="utf8").splitlines()
+        spans = [line.split()[0] for line in lines if line.startswith("1:")
+                 and "David" in line.split(" | ")[0].split()]
+        self.assertEqual(spans, ["1:1-4", "1:5-10", "1:11-12", "1:13-16", "1:17-18", "1:25-27"])
+
     def test_reference_poses_preserve_stage_constraints(self):
         studies = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))["proposals"]
         sight = {
