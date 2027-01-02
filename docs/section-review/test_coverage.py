@@ -11,6 +11,38 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_reference_poses_preserve_stage_constraints(self):
+        studies = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))["proposals"]
+        sight = {
+            ("judges/samson", "captivity"): "closed eyelids",
+            ("1-kings/ahijah-the-shilonite", "older-adult"): "unfocused gaze",
+            ("genesis/isaac", "older-adult"): "dim eyes",
+        }
+        for row in studies:
+            key = row["id"], row["stage"]
+            prompt = row["prompt"].lower()
+            with self.subTest(study=key):
+                if key == ("john/disciple-whom-jesus-loved", "identity-review"):
+                    self.assertIn("face remains obscured", prompt)
+                    self.assertNotIn("direct gaze", prompt)
+                    continue
+                self.assertIn("eye level", prompt.replace("eye-level", "eye level"))
+                if row["stage"] in ("infant", "newborn"):
+                    for cue in ("frontal", "head supported", "softly closed lips"):
+                        self.assertIn(cue, prompt)
+                    self.assertNotIn("direct gaze", prompt)
+                    continue
+                self.assertIn("closed mouth", prompt)
+                self.assertIn("no visible teeth", prompt)
+                self.assertRegex(prompt, r"gentle smile|slight smirk|subtle grin|focused intensity")
+                if key in sight:
+                    self.assertIn(sight[key], prompt)
+                    self.assertNotIn("direct gaze", prompt)
+                else:
+                    self.assertIn("direct gaze", prompt)
+                    self.assertIn("face the camera squarely", prompt)
+                    self.assertNotRegex(prompt, r"downcast lids|turned slightly upward|rear view|parted lips")
+
     def test_conditional_roster_expressions(self):
         guidance = json.loads((review.HERE / "portrait-guidance.json").read_text(encoding="utf8"))
         studies = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))["proposals"]
