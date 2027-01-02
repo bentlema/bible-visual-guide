@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Follow the Galatian visits and the Ephesian household and messenger passages · January 1, 2027
+
+Revised 55 descriptions. Keep the fourteen-year interval without equating the visit with a disputed Acts episode. Preserve the four uncertain James and John fellowship links in Galatians 2. Keep the covenant illustration in Galatians 4 distinct from parentage. In Ephesians keep the prison location unspecified, the armour figurative and the purpose of Tychicus’s mission separate from the bracketed subscription.
+
+All 57 local coverage tests passed. Checked the existing Galatians graph flags and the absence of parent assignments from the allegory. The 69 additional reading links bring the register to 3,108 pairs across 2,202 anchors. The historical audit covers 4,834 drafts and 31,102 verses. [Titus graph #259](https://github.com/bentlema/terraform/pull/259) remains pending after GitHub jobs failed without recorded steps. No deployment, rendering, asset or approval changes.
+
 ## Follow Titus from Troas to Macedonia and distinguish the Corinthian messengers · January 1, 2027
 
 Revised 51 of 55 descriptions in 2 Corinthians. Titus is absent at Troas and present in Macedonia. Keep the two companions in 8:18–22 distinct and leave the brother in 12:18 unidentified. Do not merge the hardship catalogue with the voyage to Rome or assign the thorn a diagnosis.
