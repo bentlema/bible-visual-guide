@@ -4797,7 +4797,16 @@
     "KingsJeremiah2Kings2331": "2-kings/jeremiah-2-kings-23-31",
     "KingsHamutal": "2-kings/hamutal",
     "KingsPedaiah2Kings2336": "2-kings/pedaiah-2-kings-23-36",
-    "KingsZebudah": "2-kings/zebudah"
+    "KingsZebudah": "2-kings/zebudah",
+    "KingsElnathan2Kings248": "2-kings/elnathan-2-kings-24-8",
+    "KingsTheCapturedOfficerOverJerusalemsMenOfWar": "2-kings/the-captured-officer-over-jerusalems-men-of-war",
+    "KingsThePrincipalScribeWhoMusteredThePeopleOfTheLand": "2-kings/the-principal-scribe-who-mustered-the-people-of-the-land",
+    "KingsNethaniah2Kings2523": "2-kings/nethaniah-2-kings-25-23",
+    "KingsCareah": "2-kings/careah",
+    "KingsTanhumeth": "2-kings/tanhumeth",
+    "KingsSeraiah2Kings2523": "2-kings/seraiah-2-kings-25-23",
+    "KingsJaazaniah2Kings2523": "2-kings/jaazaniah-2-kings-25-23",
+    "KingsElishama2Kings2525": "2-kings/elishama-2-kings-25-25"
   },
   "columns": [
     "subject",
@@ -10667,6 +10676,198 @@
       "parent_of",
       "Jehoiakim",
       "2 Kings 23:36"
+    ],
+    [
+      "Jehoiakim",
+      "served",
+      "Nebuchadnezzar",
+      "2 Kings 24:1"
+    ],
+    [
+      "Jehoiakim",
+      "parent_of",
+      "JehoiachinYoung",
+      "2 Kings 24:6"
+    ],
+    [
+      "JehoiachinYoung",
+      "succeeded",
+      "Jehoiakim",
+      "2 Kings 24:6"
+    ],
+    [
+      "KingsElnathan2Kings248",
+      "parent_of",
+      "Nehushta",
+      "2 Kings 24:8"
+    ],
+    [
+      "Nehushta",
+      "parent_of",
+      "JehoiachinYoung",
+      "2 Kings 24:8"
+    ],
+    [
+      "Nebuchadnezzar",
+      "captured",
+      "JehoiachinYoung",
+      "2 Kings 24:12"
+    ],
+    [
+      "Jehoiakim",
+      "sibling_of",
+      "ZedekiahKing",
+      "1 Chronicles 3:15"
+    ],
+    [
+      "Nebuchadnezzar",
+      "installed_as_king",
+      "ZedekiahKing",
+      "2 Kings 24:17"
+    ],
+    [
+      "ZedekiahKing",
+      "succeeded",
+      "JehoiachinYoung",
+      "2 Kings 24:17"
+    ],
+    [
+      "JosiahAdult",
+      "parent_of",
+      "ZedekiahKing",
+      "1 Chronicles 3:15"
+    ],
+    [
+      "KingsHamutal",
+      "parent_of",
+      "ZedekiahKing",
+      "2 Kings 24:18"
+    ],
+    [
+      "Nebuchadnezzar",
+      "received_captive",
+      "ZedekiahKing",
+      "2 Kings 25:5-7"
+    ],
+    [
+      "Nebuzaradan",
+      "served",
+      "Nebuchadnezzar",
+      "2 Kings 25:8"
+    ],
+    [
+      "Nebuzaradan",
+      "captured",
+      "SeraiahPriest",
+      "2 Kings 25:18-20"
+    ],
+    [
+      "Nebuzaradan",
+      "captured",
+      "ZephaniahPriest",
+      "2 Kings 25:18-20"
+    ],
+    [
+      "Nebuzaradan",
+      "captured",
+      "KingsTheCapturedOfficerOverJerusalemsMenOfWar",
+      "2 Kings 25:18-20"
+    ],
+    [
+      "Nebuzaradan",
+      "captured",
+      "KingsThePrincipalScribeWhoMusteredThePeopleOfTheLand",
+      "2 Kings 25:18-20"
+    ],
+    [
+      "Ahikam",
+      "parent_of",
+      "Gedaliah",
+      "2 Kings 25:22"
+    ],
+    [
+      "Nebuchadnezzar",
+      "appointed",
+      "Gedaliah",
+      "2 Kings 25:22"
+    ],
+    [
+      "KingsNethaniah2Kings2523",
+      "parent_of",
+      "IshmaelCaptain",
+      "2 Kings 25:23"
+    ],
+    [
+      "KingsCareah",
+      "parent_of",
+      "JohananCaptain",
+      "2 Kings 25:23"
+    ],
+    [
+      "KingsTanhumeth",
+      "parent_of",
+      "KingsSeraiah2Kings2523",
+      "2 Kings 25:23"
+    ],
+    [
+      "IshmaelCaptain",
+      "encountered",
+      "Gedaliah",
+      "2 Kings 25:23"
+    ],
+    [
+      "JohananCaptain",
+      "encountered",
+      "Gedaliah",
+      "2 Kings 25:23"
+    ],
+    [
+      "KingsSeraiah2Kings2523",
+      "encountered",
+      "Gedaliah",
+      "2 Kings 25:23"
+    ],
+    [
+      "KingsJaazaniah2Kings2523",
+      "encountered",
+      "Gedaliah",
+      "2 Kings 25:23"
+    ],
+    [
+      "KingsElishama2Kings2525",
+      "parent_of",
+      "KingsNethaniah2Kings2523",
+      "2 Kings 25:25"
+    ],
+    [
+      "IshmaelCaptain",
+      "killed",
+      "Gedaliah",
+      "2 Kings 25:25"
+    ],
+    [
+      "Evilmerodach",
+      "released",
+      "JehoiachinOld",
+      "2 Kings 25:27-30"
+    ],
+    [
+      "ZedekiahKing",
+      "uncle_of",
+      "JehoiachinYoung",
+      "2 Kings 24:17"
+    ],
+    [
+      "ZedekiahKing",
+      "rebelled_against",
+      "Nebuchadnezzar",
+      "2 Chronicles 36:13"
+    ],
+    [
+      "Jehoiakim",
+      "rebelled_against",
+      "Nebuchadnezzar",
+      "2 Kings 24:1"
     ]
   ],
   "scene_reviews": {

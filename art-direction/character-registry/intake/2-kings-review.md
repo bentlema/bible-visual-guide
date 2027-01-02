@@ -279,4 +279,27 @@ Read all 37 verses.
 | 31–35 | Compare 2 Chronicles 36:1–4. Jehoahaz reigns three months at twenty-three. Retain Riblah in Kings and deposition at Jerusalem in Chronicles. His mother is Hamutal daughter of Jeremiah of Libnah. Keep this Jeremiah separate from the prophet. Eliakim is renamed Jehoiakim. |
 | 36–37 | Jehoiakim reigns eleven years from age twenty-five. Zebudah daughter of Pedaiah of Rumah is his mother. Compare 2 Chronicles 36:5. The brothers share Josiah as father. Defer the comparison with Zedekiah to 24:17–18 and 1 Chronicles 3:15–16. |
 
-Next review 2 Kings 24, including the age of Jehoiachin and the two Zedekiah references.
+## Chapter 24 · The first surrender and Mattaniah’s new name
+
+Read all 20 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Mark three years of service before rebellion. Recall Manasseh’s innocent blood from 21:16. Compare 2 Chronicles 36:6–8 for the fetters and the purpose of removal. Do not invent a burial location or depict a completed journey on the strength of the stated purpose. |
+| 8–17 | Hold eighteen years and three months here beside eight years and three months ten days in 2 Chronicles 36:9. Nehushta daughter of Elnathan goes out with Jehoiachin. Preserve the ten thousand and the descriptions of seven thousand and one thousand without adding these figures into a new total. Mattaniah is renamed Zedekiah. Kings calls him the captive’s father’s brother. Compare the sons of Josiah in 1 Chronicles 3:15. Preserve “his brother” in 2 Chronicles 36:10 without adding a competing sibling edge. Leave the Zedekiah in 1 Chronicles 3:16 unresolved. |
+| 18–20 | Compare Jeremiah 52:1 on age twenty-one, eleven years reigning and Hamutal daughter of Jeremiah of Libnah. The same mother is named in 23:31. Compare Shallum in Jeremiah 22:11 with Jehoahaz’s succession and removal. Do not infer an additional son or assign the name Johanan on birth order alone. Compare 2 Chronicles 36:13 for rebellion against Nebuchadnezzar. |
+
+## Chapter 25 · Jerusalem, Mizpah and the release in Babylon
+
+Read all 30 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Siege begins on day ten of month ten in year nine. Compare Jeremiah 52:4,6 for the famine on day nine of month four in year eleven. Preserve the supplied month in Kings. Distinguish capture near Jericho from judgment at Riblah. The sons remain unnamed. |
+| 8–12 | Keep day seven of month five here and day ten in Jeremiah 52:12, both in year nineteen. Do not assign separate arrival and burning dates as a proposed reconciliation. Leave the vinedressers and husbandmen in the land. |
+| 13–17 | Preserve three cubits for the chapiter here and five in Jeremiah 52:22 and 1 Kings 7:16. Do not force one dimension into all three reconstructions. Keep the metal inventory distinct from the earlier surrender. |
+| 18–21 | Seraiah the chief priest and Zephaniah the second priest are separate from the three door keepers. Keep five men from the king’s presence here and seven in Jeremiah 52:25. Do not equate the mustering scribe with an earlier royal scribe. |
+| 22–26 | Shaphan to Ahikam to Gedaliah connects to 22:12. Keep Seraiah son of Tanhumeth distinct from the chief priest. Compare Careah and Kareah, Jaazaniah and Jezaniah in Jeremiah 40:8. Preserve the designation Maachathite without a personal name. Jeremiah 41:1 confirms Ishmael’s descent through Nethaniah from Elishama and his ten companions. Royal seed does not identify a specific royal parent. |
+| 27–30 | Keep day twenty-seven of month twelve here and day twenty-five in Jeremiah 52:31. Both accounts give the thirty-seventh year of captivity. Preserve the older stage for release and the daily provision in Babylon. Do not stage a return to Jerusalem. |
+
+The supplemental reading covers all 25 chapters. Next review 1 Chronicles 1, comparing its lines of descent with Genesis before adding identities.

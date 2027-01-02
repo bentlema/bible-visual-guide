@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Complete the supplemental reading of 2 Kings through the exile · January 1, 2027
+
+Reviewed the final 50 verses and revised nine scene drafts. All 124 review ranges match the 2 Kings scene register across 25 chapters and 719 verses. Added 32 proposed relationships (1,009 total) and 16 reader links (3,802 across 2,634 anchors). Keep the accession ages, kinship readings and exile dates source-specific. All 171 local tests passed. The historical snapshot matches 637 drafts. Continue at 1 Chronicles 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Manasseh, Huldah and Josiah’s household in 2 Kings 21–23 · January 1, 2027
 
 Reviewed 83 verses and revised 15 drafts. Added 41 proposed relationships (977 total), one portrait study for Michaiah father of Achbor (230 total), and 27 reader links (3,786 across 2,630 anchors). Preserve the Achbor and Abdon hold and both accounts of Megiddo. All 170 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 24. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
