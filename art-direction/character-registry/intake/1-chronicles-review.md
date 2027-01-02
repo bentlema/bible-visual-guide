@@ -42,4 +42,30 @@ Read all 24 verses.
 | 17–20 | Preserve Assir and Salathiel in order. Keep Pedaiah named here and Shealtiel in Ezra 3:2 and Haggai 1:1 as source-specific father references for Zerubbabel. Compare Matthew 1:12. No inferred adoption, levirate marriage or automatic ancestry. Keep Shelomith with her brothers and the five of verse 20 on a separate line. |
 | 21–24 | Treat the repeated headings as groups without chaining them as fathers. Preserve the five named sons following Shemaiah and the stated six. No invented sixth portrait. Distinguish Neariah’s Hezekiah from the king of Judah. |
 
-Next review 1 Chronicles 4, comparing the Judah and Simeon registers.
+## Chapter 4 · Judah and Simeon
+
+Read all 43 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Compare 2:4–5 before reading the opening heading as immediate sons. Reaiah’s father is named Shobal. Hold the identification with 2:50 pending review. Keep the four children of Naarah and three of Helah distinct. |
+| 9–10 | Retain the unnamed mother and the explanation of sorrow. No named father or mapped boundary is supplied. Do not assign Jabez to Coz from adjacency or identify the man with the place of 2:55. |
+| 11–15 | Keep Joab son of Seraiah apart from David’s commander. Compare Joshua 15:16–17 for Othniel and Caleb. Distinguish Kenaz son of Elah from the earlier Kenaz. |
+| 16–20 | Keep Ezra’s four sons apart from the question of maternity in verses 17–19. Preserve Mered’s marriage to Bithiah daughter of Pharaoh without naming Pharaoh or transferring the identity of the woman in Exodus 2. Keep Shimon and Ishi separate. |
+| 21–23 | Distinguish Er son of Shelah from Er son of Judah. Preserve fine linen, potters and service to the unnamed king as collective work. |
+| 24–33 | Compare Jemuel, Jamin, Ohad, Jachin, Zohar and Shaul in Genesis 46:10 and Exodus 6:15 with the five names in Numbers 26:12–13. Keep Jarib here beside Jachin in Numbers. Do not invent a sixth name or merge spelling variants by position alone. |
+| 34–43 | Keep Jehu son of Josibiah distinct from the king. Separate the Gedor account in Hezekiah’s days from the five hundred at Seir. The four captains share their father Ishi. Keep his proposed study separate from Ishi in 4:20 and 5:24. |
+
+## Chapter 5 · The eastern tribes
+
+Read all 26 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Reuben remains firstborn. Joseph’s sons receive the birthright and Judah has the chief ruler. Compare Genesis 35:22, 48:5 and 49:3–10. Keep the order of ancestry independent of rank. |
+| 4–10 | Trace Joel to Beerah. Preserve Tilgathpilneser here. Do not join the Joel of verse 8 to the earlier line by name alone. Saul’s reign marks a retrospective episode. |
+| 11–17 | Distinguish the Gadite chief Joel. Michael son of Jeshishai stands above Gilead, Jaroah, Huri and Abihail. Michael among Abihail’s seven children is a later generation. The two reigns in verse 17 date the register. |
+| 18–22 | Preserve 44,760 men of war. The account distinguishes 50,000 camels, 250,000 sheep, 2,000 asses and 100,000 people. Leave the named opponents collective and keep the appeal to God central. |
+| 23–26 | Keep the seven heads of the half tribe separate from the earlier Gadite household. Retain Pul and Tilgathpilneser as written without resolving the identity question from the singular verb. Keep Hara in this destination list. |
+
+Next review 1 Chronicles 6, beginning with the Levites and priestly line.

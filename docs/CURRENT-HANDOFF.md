@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Distinguish the Simeonite captains and the two Gadite Michaels in 1 Chronicles 4–5 · January 1, 2027
+
+Reviewed 69 verses in twelve sections and revised nine drafts. Added 215 proposed links (1,522 total), two portrait studies (232 total) and 16 reader links (3,844 across 2,663 anchors). Checked link uniqueness, parent cycles, identity references and new section endpoints. The executor went offline before the Python suite could run. Continue at 1 Chronicles 6. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review the opening genealogies in 1 Chronicles 1–3 · January 1, 2027
 
 Reviewed 133 verses across 19 sections and revised 11 drafts. Added 298 proposed relationships (1,307 total) and 26 reader links (3,828 across 2,648 anchors). Preserve the two Gazez positions and both named fathers of Zerubbabel without automatic ancestry. All 174 local tests passed. The historical snapshot matches 637 drafts. Continue at 1 Chronicles 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
