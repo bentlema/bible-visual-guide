@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Separate Judges family dependencies and trace 40 affected sections · January 1, 2027
+
+The working compiler reports 21 independent corrections, three requiring family verification and five awaiting replacement parents. Its serialized output remains unchanged. The portrait-matches register now maps all 40 affected sections. Eleven would retain another dependency even after all 29 corrections pass.
+
+Judges 07 reconciliation found an owner-approved v001 still escalated in the older snapshot. The exact version of the final image for the concubine from Bethlehemjudah matched the recorded length and both decision and final digests. Preserve the original and verify the review packet before dashboard reconciliation. No new decision, render or deployment. Added regression checks for CI. The local executor remains offline.
+
 ## Remove conflicting speech and smile cues from new reference drafts · January 1, 2027
 
 The shared intake and inventory compiler now handles “lips just parted”, the Midianite dreamer’s mid-sentence pose, the arrow gatherer’s visible teeth, the treasure finder’s grin and Joash’s speaking cue. Keep the existing global frontal instruction. Preserve historical source text, sealed replays, approval history and narrative expression. Rebuild prospective requests and their digests before use.

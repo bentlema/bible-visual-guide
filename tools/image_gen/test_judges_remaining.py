@@ -167,6 +167,21 @@ class RemainingJudges(unittest.TestCase):
         self.assertEqual(len({v["prompt_sha256"] for v in rows}), 41)
         self.assertEqual(sum(bool(v["held_parents"]) for v in rows), 5)
         self.assertEqual(sum(v["disposition"] == "correction-study" for v in rows), 29)
+        paths = w.review_paths(rows)
+        self.assertEqual({k: len(v) for k, v in paths.items()},
+                         {"independent": 21, "verify-family": 3, "replace-parent": 5})
+        self.assertEqual({v.split("/")[1] for v in paths["verify-family"]},
+                         {"micah-of-mount-ephraim", "sisera", "gaal-son-of-ebed"})
+        self.assertEqual({v.split("/")[1] for v in paths["replace-parent"]},
+                         {"gideon-son-of-joash", "mother-of-abimelech-at-shechem",
+                          "puah-son-of-dodo", "timnite-wife-of-samson",
+                          "son-of-micah-consecrated-as-priest"})
+        self.assertEqual(set().union(*paths.values()),
+                         {v["original"] for v in rows if v["disposition"] == "correction-study"})
+        damaged = deepcopy(rows)
+        next(v for v in damaged if v["held_parents"])["held_parents"] = []
+        with self.assertRaises(ValueError):
+            w.review_paths(damaged)
         for row in rows:
             self.assertNotIn("job", row)
             self.assertNotIn("references", row)

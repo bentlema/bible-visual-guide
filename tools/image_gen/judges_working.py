@@ -103,12 +103,31 @@ def working(root):
     return rows
 
 
+def review_paths(rows):
+    """Group dependencies for human review only. Never infer permission to send."""
+    paths = {"independent": [], "verify-family": [], "replace-parent": []}
+    corrections = {row["original"].split("/portraits/")[0] for row in rows
+                   if row["disposition"] == "correction-study"}
+    for row in rows:
+        if row["disposition"] != "correction-study":
+            continue
+        parents = set(row["parents"].values())
+        waiting = set(row["held_parents"])
+        check(waiting == parents & corrections, "Reconcile held parent references")
+        path = "replace-parent" if waiting else "verify-family" if parents else "independent"
+        paths[path].append(row["original"])
+    return paths
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     os.umask(0o077)
     records = working(r.j.ROOT)
+    paths = review_paths(records)
     with args.output.open("xb") as out:
         out.write(r.j.guide.encode(records))
     print("Working copies only", len(records), r.j.digest(records))
+
+    print("Review paths only", {key: len(values) for key, values in paths.items()})
