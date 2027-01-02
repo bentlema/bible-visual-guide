@@ -5172,7 +5172,202 @@
     "ChrHashabiah1Chronicles645": "1-chronicles/hashabiah-1-chronicles-6-45",
     "ChrMalluch1Chronicles644": "1-chronicles/malluch-1-chronicles-6-44",
     "ChrAbdi1Chronicles644": "1-chronicles/abdi-1-chronicles-6-44",
-    "ChrKishi": "1-chronicles/kishi"
+    "ChrKishi": "1-chronicles/kishi",
+    "ChrUzzi1Chronicles72": "1-chronicles/uzzi-1-chronicles-7-2",
+    "ChrRephaiah1Chronicles72": "1-chronicles/rephaiah-1-chronicles-7-2",
+    "ChrJeriel": "1-chronicles/jeriel",
+    "ChrJahmai": "1-chronicles/jahmai",
+    "ChrJibsam": "1-chronicles/jibsam",
+    "ChrShemuel1Chronicles72": "1-chronicles/shemuel-1-chronicles-7-2",
+    "ChrIzrahiah": "1-chronicles/izrahiah",
+    "ChrMichael1Chronicles73": "1-chronicles/michael-1-chronicles-7-3",
+    "ChrObadiah1Chronicles73": "1-chronicles/obadiah-1-chronicles-7-3",
+    "ChrJoel1Chronicles73": "1-chronicles/joel-1-chronicles-7-3",
+    "ChrIshiah": "1-chronicles/ishiah",
+    "ChrEzbon1Chronicles77": "1-chronicles/ezbon-1-chronicles-7-7",
+    "ChrUzzi1Chronicles77": "1-chronicles/uzzi-1-chronicles-7-7",
+    "ChrUzziel1Chronicles77": "1-chronicles/uzziel-1-chronicles-7-7",
+    "ChrJerimoth1Chronicles77": "1-chronicles/jerimoth-1-chronicles-7-7",
+    "ChrIri": "1-chronicles/iri",
+    "ChrZemira": "1-chronicles/zemira",
+    "ChrJoash1Chronicles78": "1-chronicles/joash-1-chronicles-7-8",
+    "ChrEliezer1Chronicles78": "1-chronicles/eliezer-1-chronicles-7-8",
+    "ChrElioenai1Chronicles78": "1-chronicles/elioenai-1-chronicles-7-8",
+    "ChrOmri1Chronicles78": "1-chronicles/omri-1-chronicles-7-8",
+    "ChrJerimoth1Chronicles78": "1-chronicles/jerimoth-1-chronicles-7-8",
+    "ChrAbiah1Chronicles78": "1-chronicles/abiah-1-chronicles-7-8",
+    "ChrAnathoth1Chronicles78": "1-chronicles/anathoth-1-chronicles-7-8",
+    "ChrAlameth": "1-chronicles/alameth",
+    "ChrBilhan1Chronicles710": "1-chronicles/bilhan-1-chronicles-7-10",
+    "ChrJeush1Chronicles710": "1-chronicles/jeush-1-chronicles-7-10",
+    "ChrBenjamin1Chronicles710": "1-chronicles/benjamin-1-chronicles-7-10",
+    "ChrEhud": "1-chronicles/ehud",
+    "ChrChenaanah1Chronicles710": "1-chronicles/chenaanah-1-chronicles-7-10",
+    "ChrZethan": "1-chronicles/zethan",
+    "ChrTharshish": "1-chronicles/tharshish",
+    "ChrAhishahar": "1-chronicles/ahishahar",
+    "ChrAshriel": "1-chronicles/ashriel",
+    "ChrTheAramitessWhoBoreMachir": "1-chronicles/the-aramitess-who-bore-machir",
+    "ChrMaachah1Chronicles716": "1-chronicles/maachah-1-chronicles-7-16",
+    "ChrPeresh": "1-chronicles/peresh",
+    "ChrSheresh": "1-chronicles/sheresh",
+    "ChrUlam1Chronicles716": "1-chronicles/ulam-1-chronicles-7-16",
+    "ChrRakem": "1-chronicles/rakem",
+    "ChrBedan": "1-chronicles/bedan",
+    "ChrHammoleketh": "1-chronicles/hammoleketh",
+    "ChrIshod": "1-chronicles/ishod",
+    "ChrAbiezer1Chronicles718": "1-chronicles/abiezer-1-chronicles-7-18",
+    "ChrMahalah": "1-chronicles/mahalah",
+    "ChrAhian": "1-chronicles/ahian",
+    "ChrShechem1Chronicles719": "1-chronicles/shechem-1-chronicles-7-19",
+    "ChrLikhi": "1-chronicles/likhi",
+    "ChrAniam": "1-chronicles/aniam",
+    "ChrTahath1Chronicles720Mention1": "1-chronicles/tahath-1-chronicles-7-20-mention-1",
+    "ChrEladah": "1-chronicles/eladah",
+    "ChrTahath1Chronicles720Mention2": "1-chronicles/tahath-1-chronicles-7-20-mention-2",
+    "ChrZabad1Chronicles721": "1-chronicles/zabad-1-chronicles-7-21",
+    "ChrShuthelah1Chronicles721": "1-chronicles/shuthelah-1-chronicles-7-21",
+    "ChrEzer1Chronicles721": "1-chronicles/ezer-1-chronicles-7-21",
+    "ChrElead": "1-chronicles/elead",
+    "ChrEphraimsWifeWhoBoreBeriah": "1-chronicles/ephraims-wife-who-bore-beriah",
+    "ChrBeriah1Chronicles723": "1-chronicles/beriah-1-chronicles-7-23",
+    "ChrRephah": "1-chronicles/rephah",
+    "ChrResheph": "1-chronicles/resheph",
+    "ChrTelah": "1-chronicles/telah",
+    "ChrLaadan": "1-chronicles/laadan",
+    "ChrBirzavith": "1-chronicles/birzavith",
+    "ChrJaphlet": "1-chronicles/japhlet",
+    "ChrShomer1Chronicles732": "1-chronicles/shomer-1-chronicles-7-32",
+    "ChrHotham": "1-chronicles/hotham",
+    "ChrShua": "1-chronicles/shua",
+    "ChrPasach": "1-chronicles/pasach",
+    "ChrBimhal": "1-chronicles/bimhal",
+    "ChrAshvath": "1-chronicles/ashvath",
+    "ChrAhi1Chronicles734": "1-chronicles/ahi-1-chronicles-7-34",
+    "ChrRohgah": "1-chronicles/rohgah",
+    "ChrJehubbah": "1-chronicles/jehubbah",
+    "ChrAram1Chronicles734": "1-chronicles/aram-1-chronicles-7-34",
+    "ChrZophah": "1-chronicles/zophah",
+    "ChrImna": "1-chronicles/imna",
+    "ChrShelesh": "1-chronicles/shelesh",
+    "ChrAmal": "1-chronicles/amal",
+    "ChrSuah": "1-chronicles/suah",
+    "ChrHarnepher": "1-chronicles/harnepher",
+    "ChrShual": "1-chronicles/shual",
+    "ChrBeri": "1-chronicles/beri",
+    "ChrImrah": "1-chronicles/imrah",
+    "ChrBezer": "1-chronicles/bezer",
+    "ChrHod": "1-chronicles/hod",
+    "ChrShamma": "1-chronicles/shamma",
+    "ChrShilshah": "1-chronicles/shilshah",
+    "ChrIthran1Chronicles737": "1-chronicles/ithran-1-chronicles-7-37",
+    "ChrBeera": "1-chronicles/beera",
+    "ChrJephunneh1Chronicles738": "1-chronicles/jephunneh-1-chronicles-7-38",
+    "ChrPispah": "1-chronicles/pispah",
+    "ChrAra": "1-chronicles/ara",
+    "ChrArah1Chronicles739": "1-chronicles/arah-1-chronicles-7-39",
+    "ChrHaniel": "1-chronicles/haniel",
+    "ChrRezia": "1-chronicles/rezia",
+    "ChrNohah": "1-chronicles/nohah",
+    "ChrAbihud": "1-chronicles/abihud",
+    "ChrAbishua1Chronicles84": "1-chronicles/abishua-1-chronicles-8-4",
+    "ChrAhoah": "1-chronicles/ahoah",
+    "ChrNaaman1Chronicles87": "1-chronicles/naaman-1-chronicles-8-7",
+    "ChrAhiah1Chronicles87": "1-chronicles/ahiah-1-chronicles-8-7",
+    "ChrGera1Chronicles87": "1-chronicles/gera-1-chronicles-8-7",
+    "ChrUzza1Chronicles87": "1-chronicles/uzza-1-chronicles-8-7",
+    "ChrAhihud1Chronicles87": "1-chronicles/ahihud-1-chronicles-8-7",
+    "ChrShaharaim": "1-chronicles/shaharaim",
+    "ChrHushim1Chronicles88": "1-chronicles/hushim-1-chronicles-8-8",
+    "ChrBaara": "1-chronicles/baara",
+    "ChrHodesh": "1-chronicles/hodesh",
+    "ChrJobab1Chronicles89": "1-chronicles/jobab-1-chronicles-8-9",
+    "ChrZibia": "1-chronicles/zibia",
+    "ChrMesha1Chronicles89": "1-chronicles/mesha-1-chronicles-8-9",
+    "ChrMalcham": "1-chronicles/malcham",
+    "ChrJeuz": "1-chronicles/jeuz",
+    "ChrShachia": "1-chronicles/shachia",
+    "ChrMirma": "1-chronicles/mirma",
+    "ChrAbitub": "1-chronicles/abitub",
+    "ChrElpaal": "1-chronicles/elpaal",
+    "ChrEber1Chronicles812": "1-chronicles/eber-1-chronicles-8-12",
+    "ChrMisham": "1-chronicles/misham",
+    "ChrShamed": "1-chronicles/shamed",
+    "ChrBeriah1Chronicles813": "1-chronicles/beriah-1-chronicles-8-13",
+    "ChrShema1Chronicles813": "1-chronicles/shema-1-chronicles-8-13",
+    "ChrAhio1Chronicles814": "1-chronicles/ahio-1-chronicles-8-14",
+    "ChrShashak": "1-chronicles/shashak",
+    "ChrJeremoth1Chronicles814": "1-chronicles/jeremoth-1-chronicles-8-14",
+    "ChrZebadiah1Chronicles815": "1-chronicles/zebadiah-1-chronicles-8-15",
+    "ChrArad": "1-chronicles/arad",
+    "ChrAder": "1-chronicles/ader",
+    "ChrMichael1Chronicles816": "1-chronicles/michael-1-chronicles-8-16",
+    "ChrIspah": "1-chronicles/ispah",
+    "ChrJoha1Chronicles816": "1-chronicles/joha-1-chronicles-8-16",
+    "ChrZebadiah1Chronicles817": "1-chronicles/zebadiah-1-chronicles-8-17",
+    "ChrMeshullam1Chronicles817": "1-chronicles/meshullam-1-chronicles-8-17",
+    "ChrHezeki": "1-chronicles/hezeki",
+    "ChrHeber1Chronicles817": "1-chronicles/heber-1-chronicles-8-17",
+    "ChrIshmerai": "1-chronicles/ishmerai",
+    "ChrJezliah": "1-chronicles/jezliah",
+    "ChrJobab1Chronicles818": "1-chronicles/jobab-1-chronicles-8-18",
+    "ChrJakim1Chronicles819": "1-chronicles/jakim-1-chronicles-8-19",
+    "ChrZichri1Chronicles819": "1-chronicles/zichri-1-chronicles-8-19",
+    "ChrZabdi1Chronicles819": "1-chronicles/zabdi-1-chronicles-8-19",
+    "ChrElienai": "1-chronicles/elienai",
+    "ChrZilthai1Chronicles820": "1-chronicles/zilthai-1-chronicles-8-20",
+    "ChrEliel1Chronicles820": "1-chronicles/eliel-1-chronicles-8-20",
+    "ChrAdaiah1Chronicles821": "1-chronicles/adaiah-1-chronicles-8-21",
+    "ChrBeraiah": "1-chronicles/beraiah",
+    "ChrShimrath": "1-chronicles/shimrath",
+    "ChrIshpan": "1-chronicles/ishpan",
+    "ChrHeber1Chronicles822": "1-chronicles/heber-1-chronicles-8-22",
+    "ChrEliel1Chronicles822": "1-chronicles/eliel-1-chronicles-8-22",
+    "ChrAbdon1Chronicles823": "1-chronicles/abdon-1-chronicles-8-23",
+    "ChrZichri1Chronicles823": "1-chronicles/zichri-1-chronicles-8-23",
+    "ChrHanan1Chronicles823": "1-chronicles/hanan-1-chronicles-8-23",
+    "ChrHananiah1Chronicles824": "1-chronicles/hananiah-1-chronicles-8-24",
+    "ChrElam1Chronicles824": "1-chronicles/elam-1-chronicles-8-24",
+    "ChrAntothijah": "1-chronicles/antothijah",
+    "ChrIphedeiah": "1-chronicles/iphedeiah",
+    "ChrPenuel1Chronicles825": "1-chronicles/penuel-1-chronicles-8-25",
+    "ChrShamsherai": "1-chronicles/shamsherai",
+    "ChrShehariah": "1-chronicles/shehariah",
+    "ChrAthaliah1Chronicles826": "1-chronicles/athaliah-1-chronicles-8-26",
+    "ChrJaresiah": "1-chronicles/jaresiah",
+    "ChrEliah1Chronicles827": "1-chronicles/eliah-1-chronicles-8-27",
+    "ChrZichri1Chronicles827": "1-chronicles/zichri-1-chronicles-8-27",
+    "ChrMikloth1Chronicles832": "1-chronicles/mikloth-1-chronicles-8-32",
+    "ChrShimeah": "1-chronicles/shimeah",
+    "ChrPithon": "1-chronicles/pithon",
+    "ChrMelech": "1-chronicles/melech",
+    "ChrTarea": "1-chronicles/tarea",
+    "ChrAhaz1Chronicles835": "1-chronicles/ahaz-1-chronicles-8-35",
+    "ChrJehoadah": "1-chronicles/jehoadah",
+    "ChrAlemeth": "1-chronicles/alemeth",
+    "ChrAzmaveth1Chronicles836": "1-chronicles/azmaveth-1-chronicles-8-36",
+    "ChrZimri1Chronicles836": "1-chronicles/zimri-1-chronicles-8-36",
+    "ChrMoza1Chronicles836": "1-chronicles/moza-1-chronicles-8-36",
+    "ChrBinea": "1-chronicles/binea",
+    "ChrRephaiah1Chronicles943": "1-chronicles/rephaiah-1-chronicles-9-43",
+    "ChrEleasah1Chronicles837": "1-chronicles/eleasah-1-chronicles-8-37",
+    "ChrAzel": "1-chronicles/azel",
+    "ChrAzrikam1Chronicles838": "1-chronicles/azrikam-1-chronicles-8-38",
+    "ChrBocheru": "1-chronicles/bocheru",
+    "ChrIshmael1Chronicles838": "1-chronicles/ishmael-1-chronicles-8-38",
+    "ChrSheariah": "1-chronicles/sheariah",
+    "ChrObadiah1Chronicles838": "1-chronicles/obadiah-1-chronicles-8-38",
+    "ChrHanan1Chronicles838": "1-chronicles/hanan-1-chronicles-8-38",
+    "ChrEshek": "1-chronicles/eshek",
+    "ChrUlam1Chronicles839": "1-chronicles/ulam-1-chronicles-8-39",
+    "ChrJehush": "1-chronicles/jehush",
+    "ChrEliphelet1Chronicles839": "1-chronicles/eliphelet-1-chronicles-8-39",
+    "ChrZur1Chronicles830": "1-chronicles/zur-1-chronicles-8-30",
+    "ChrKish1Chronicles830": "1-chronicles/kish-1-chronicles-8-30",
+    "ChrBaal1Chronicles830": "1-chronicles/baal-1-chronicles-8-30",
+    "ChrNadab1Chronicles830": "1-chronicles/nadab-1-chronicles-8-30",
+    "ChrGedor1Chronicles831": "1-chronicles/gedor-1-chronicles-8-31",
+    "ChrAhio1Chronicles831": "1-chronicles/ahio-1-chronicles-8-31"
   },
   "columns": [
     "subject",
@@ -14756,6 +14951,3636 @@
       "appointed",
       "EthanSinger",
       "1 Chronicles 6:31-44"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrUzzi1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrRephaiah1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrJeriel",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrJahmai",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrJibsam",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "TolaGeRoll",
+      "parent_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "parent_of",
+      "ChrIzrahiah",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrIzrahiah",
+      "parent_of",
+      "ChrMichael1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrIzrahiah",
+      "parent_of",
+      "ChrObadiah1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrIzrahiah",
+      "parent_of",
+      "ChrJoel1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrIzrahiah",
+      "parent_of",
+      "ChrIshiah",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrEzbon1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrUzzi1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrUzziel1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrJerimoth1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrIri",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrZemira",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrJoash1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrEliezer1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrElioenai1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrOmri1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "BecherGeRoll",
+      "parent_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrJeush1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrBenjamin1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrEhud",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrChenaanah1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrZethan",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBilhan1Chronicles710",
+      "parent_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ManassehGe264",
+      "parent_of",
+      "ChrAshriel",
+      "1 Chronicles 7:14"
+    ],
+    [
+      "ChrTheAramitessWhoBoreMachir",
+      "concubine_of",
+      "ManassehGe264",
+      "1 Chronicles 7:14"
+    ],
+    [
+      "ChrTheAramitessWhoBoreMachir",
+      "parent_of",
+      "MachirC",
+      "1 Chronicles 7:14"
+    ],
+    [
+      "ChrMaachah1Chronicles716",
+      "spouse_of",
+      "MachirC",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "MachirC",
+      "parent_of",
+      "ChrPeresh",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrMaachah1Chronicles716",
+      "parent_of",
+      "ChrPeresh",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrPeresh",
+      "sibling_of",
+      "ChrSheresh",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrSheresh",
+      "listed_with",
+      "ChrUlam1Chronicles716",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrSheresh",
+      "listed_with",
+      "ChrRakem",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrUlam1Chronicles716",
+      "sibling_of",
+      "ChrRakem",
+      "1 Chronicles 7:16"
+    ],
+    [
+      "ChrUlam1Chronicles716",
+      "parent_of",
+      "ChrBedan",
+      "1 Chronicles 7:17"
+    ],
+    [
+      "ChrHammoleketh",
+      "parent_of",
+      "ChrIshod",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "ChrHammoleketh",
+      "parent_of",
+      "ChrAbiezer1Chronicles718",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "ChrHammoleketh",
+      "parent_of",
+      "ChrMahalah",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "NumbersShemidaRoster",
+      "parent_of",
+      "ChrAhian",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "NumbersShemidaRoster",
+      "parent_of",
+      "ChrShechem1Chronicles719",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "NumbersShemidaRoster",
+      "parent_of",
+      "ChrLikhi",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "NumbersShemidaRoster",
+      "parent_of",
+      "ChrAniam",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrTahath1Chronicles720Mention1",
+      "parent_of",
+      "ChrEladah",
+      "1 Chronicles 7:20-21"
+    ],
+    [
+      "ChrEladah",
+      "parent_of",
+      "ChrTahath1Chronicles720Mention2",
+      "1 Chronicles 7:20-21"
+    ],
+    [
+      "ChrTahath1Chronicles720Mention2",
+      "parent_of",
+      "ChrZabad1Chronicles721",
+      "1 Chronicles 7:20-21"
+    ],
+    [
+      "ChrZabad1Chronicles721",
+      "parent_of",
+      "ChrShuthelah1Chronicles721",
+      "1 Chronicles 7:20-21"
+    ],
+    [
+      "ChrEzer1Chronicles721",
+      "descended_from",
+      "EphraimC",
+      "1 Chronicles 7:21-22"
+    ],
+    [
+      "ChrElead",
+      "descended_from",
+      "EphraimC",
+      "1 Chronicles 7:21-22"
+    ],
+    [
+      "ChrEphraimsWifeWhoBoreBeriah",
+      "spouse_of",
+      "EphraimC",
+      "1 Chronicles 7:23"
+    ],
+    [
+      "EphraimC",
+      "parent_of",
+      "ChrBeriah1Chronicles723",
+      "1 Chronicles 7:23"
+    ],
+    [
+      "ChrEphraimsWifeWhoBoreBeriah",
+      "parent_of",
+      "ChrBeriah1Chronicles723",
+      "1 Chronicles 7:23"
+    ],
+    [
+      "SherahC",
+      "descended_from",
+      "EphraimC",
+      "1 Chronicles 7:20-24"
+    ],
+    [
+      "ChrRephah",
+      "listed_with",
+      "ChrResheph",
+      "1 Chronicles 7:20-26"
+    ],
+    [
+      "ChrRephah",
+      "listed_with",
+      "ChrTelah",
+      "1 Chronicles 7:20-26"
+    ],
+    [
+      "ChrLaadan",
+      "descended_from",
+      "EphraimC",
+      "1 Chronicles 7:20-26"
+    ],
+    [
+      "MalchielGeRoll",
+      "father_of_record",
+      "ChrBirzavith",
+      "1 Chronicles 7:31"
+    ],
+    [
+      "HeberSonOfBeriahGeRoll",
+      "parent_of",
+      "ChrJaphlet",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "HeberSonOfBeriahGeRoll",
+      "parent_of",
+      "ChrShomer1Chronicles732",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "HeberSonOfBeriahGeRoll",
+      "parent_of",
+      "ChrHotham",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "HeberSonOfBeriahGeRoll",
+      "parent_of",
+      "ChrShua",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrJaphlet",
+      "parent_of",
+      "ChrPasach",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrJaphlet",
+      "parent_of",
+      "ChrBimhal",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrJaphlet",
+      "parent_of",
+      "ChrAshvath",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrAhi1Chronicles734",
+      "sibling_of",
+      "ChrRohgah",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrAhi1Chronicles734",
+      "sibling_of",
+      "ChrJehubbah",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrAhi1Chronicles734",
+      "sibling_of",
+      "ChrAram1Chronicles734",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrZophah",
+      "sibling_of",
+      "ChrImna",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrZophah",
+      "sibling_of",
+      "ChrShelesh",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrZophah",
+      "sibling_of",
+      "ChrAmal",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrSuah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrHarnepher",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrShual",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrBeri",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrImrah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrZophah",
+      "parent_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrJephunneh1Chronicles738",
+      "sibling_of",
+      "ChrPispah",
+      "1 Chronicles 7:38"
+    ],
+    [
+      "ChrJephunneh1Chronicles738",
+      "sibling_of",
+      "ChrAra",
+      "1 Chronicles 7:38"
+    ],
+    [
+      "ChrArah1Chronicles739",
+      "sibling_of",
+      "ChrHaniel",
+      "1 Chronicles 7:39"
+    ],
+    [
+      "ChrArah1Chronicles739",
+      "sibling_of",
+      "ChrRezia",
+      "1 Chronicles 7:39"
+    ],
+    [
+      "BenjaminC",
+      "parent_of",
+      "ChrNohah",
+      "1 Chronicles 8:1-2"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrAbihud",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrAbishua1Chronicles84",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "BelahGeRoll",
+      "parent_of",
+      "ChrAhoah",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "ChrNaaman1Chronicles87",
+      "listed_with",
+      "ChrAhiah1Chronicles87",
+      "1 Chronicles 8:7"
+    ],
+    [
+      "ChrNaaman1Chronicles87",
+      "listed_with",
+      "ChrGera1Chronicles87",
+      "1 Chronicles 8:7"
+    ],
+    [
+      "ChrUzza1Chronicles87",
+      "sibling_of",
+      "ChrAhihud1Chronicles87",
+      "1 Chronicles 8:7"
+    ],
+    [
+      "ChrShaharaim",
+      "spouse_of",
+      "ChrHushim1Chronicles88",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "spouse_of",
+      "ChrBaara",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "spouse_of",
+      "ChrHodesh",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrJobab1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrJobab1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrZibia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrZibia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrMesha1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrMesha1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrMalcham",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrMalcham",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrHodesh",
+      "parent_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrAbitub",
+      "1 Chronicles 8:11"
+    ],
+    [
+      "ChrHushim1Chronicles88",
+      "parent_of",
+      "ChrAbitub",
+      "1 Chronicles 8:11"
+    ],
+    [
+      "ChrShaharaim",
+      "parent_of",
+      "ChrElpaal",
+      "1 Chronicles 8:11"
+    ],
+    [
+      "ChrHushim1Chronicles88",
+      "parent_of",
+      "ChrElpaal",
+      "1 Chronicles 8:11"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrEber1Chronicles812",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrMisham",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrShamed",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "worked_with",
+      "ChrShema1Chronicles813",
+      "1 Chronicles 8:13"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrAhio1Chronicles814",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrShashak",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrJeremoth1Chronicles814",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrZebadiah1Chronicles815",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrArad",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrBeriah1Chronicles813",
+      "parent_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrZebadiah1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrMeshullam1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrHezeki",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrElpaal",
+      "parent_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrZichri1Chronicles819",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrZabdi1Chronicles819",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrElienai",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrZilthai1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrEliel1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrJakim1Chronicles819",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrIshpan",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrHeber1Chronicles822",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrEliel1Chronicles822",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrAbdon1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrZichri1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShashak",
+      "parent_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShamsherai",
+      "sibling_of",
+      "ChrShehariah",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShamsherai",
+      "sibling_of",
+      "ChrAthaliah1Chronicles826",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShamsherai",
+      "sibling_of",
+      "ChrJaresiah",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShamsherai",
+      "sibling_of",
+      "ChrEliah1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShamsherai",
+      "sibling_of",
+      "ChrZichri1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrMikloth1Chronicles832",
+      "parent_of",
+      "ChrShimeah",
+      "1 Chronicles 8:32"
+    ],
+    [
+      "Micha",
+      "parent_of",
+      "ChrPithon",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "Micha",
+      "parent_of",
+      "ChrMelech",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "Micha",
+      "parent_of",
+      "ChrTarea",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "Micha",
+      "parent_of",
+      "ChrAhaz1Chronicles835",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "ChrAhaz1Chronicles835",
+      "parent_of",
+      "ChrJehoadah",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrJehoadah",
+      "parent_of",
+      "ChrAlemeth",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrJehoadah",
+      "parent_of",
+      "ChrAzmaveth1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrJehoadah",
+      "parent_of",
+      "ChrZimri1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrZimri1Chronicles836",
+      "parent_of",
+      "ChrMoza1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrMoza1Chronicles836",
+      "parent_of",
+      "ChrBinea",
+      "1 Chronicles 8:37"
+    ],
+    [
+      "ChrBinea",
+      "parent_of",
+      "ChrRephaiah1Chronicles943",
+      "1 Chronicles 8:37"
+    ],
+    [
+      "ChrRephaiah1Chronicles943",
+      "parent_of",
+      "ChrEleasah1Chronicles837",
+      "1 Chronicles 8:37"
+    ],
+    [
+      "ChrEleasah1Chronicles837",
+      "parent_of",
+      "ChrAzel",
+      "1 Chronicles 8:37"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrAzrikam1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrBocheru",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrIshmael1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrSheariah",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrObadiah1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzel",
+      "parent_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrEshek",
+      "sibling_of",
+      "ChrAzel",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrEshek",
+      "parent_of",
+      "ChrUlam1Chronicles839",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrEshek",
+      "parent_of",
+      "ChrJehush",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrEshek",
+      "parent_of",
+      "ChrEliphelet1Chronicles839",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "JehielGibeon",
+      "spouse_of",
+      "MaachahGibeon",
+      "1 Chronicles 8:29"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "AbdonGibeon",
+      "1 Chronicles 8:29-30"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrZur1Chronicles830",
+      "1 Chronicles 8:29-30"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrKish1Chronicles830",
+      "1 Chronicles 8:29-30"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrBaal1Chronicles830",
+      "1 Chronicles 8:29-30"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrNadab1Chronicles830",
+      "1 Chronicles 8:29-30"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrGedor1Chronicles831",
+      "1 Chronicles 8:29-31"
+    ],
+    [
+      "JehielGibeon",
+      "parent_of",
+      "ChrAhio1Chronicles831",
+      "1 Chronicles 8:29-31"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "sibling_of",
+      "ChrRephaiah1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "sibling_of",
+      "ChrJeriel",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "sibling_of",
+      "ChrJahmai",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "sibling_of",
+      "ChrJibsam",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrUzzi1Chronicles72",
+      "sibling_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrRephaiah1Chronicles72",
+      "sibling_of",
+      "ChrJeriel",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrRephaiah1Chronicles72",
+      "sibling_of",
+      "ChrJahmai",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrRephaiah1Chronicles72",
+      "sibling_of",
+      "ChrJibsam",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrRephaiah1Chronicles72",
+      "sibling_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJeriel",
+      "sibling_of",
+      "ChrJahmai",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJeriel",
+      "sibling_of",
+      "ChrJibsam",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJeriel",
+      "sibling_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJahmai",
+      "sibling_of",
+      "ChrJibsam",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJahmai",
+      "sibling_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrJibsam",
+      "sibling_of",
+      "ChrShemuel1Chronicles72",
+      "1 Chronicles 7:2"
+    ],
+    [
+      "ChrMichael1Chronicles73",
+      "sibling_of",
+      "ChrObadiah1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrMichael1Chronicles73",
+      "sibling_of",
+      "ChrJoel1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrMichael1Chronicles73",
+      "sibling_of",
+      "ChrIshiah",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrObadiah1Chronicles73",
+      "sibling_of",
+      "ChrJoel1Chronicles73",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrObadiah1Chronicles73",
+      "sibling_of",
+      "ChrIshiah",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrJoel1Chronicles73",
+      "sibling_of",
+      "ChrIshiah",
+      "1 Chronicles 7:3"
+    ],
+    [
+      "ChrEzbon1Chronicles77",
+      "sibling_of",
+      "ChrUzzi1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrEzbon1Chronicles77",
+      "sibling_of",
+      "ChrUzziel1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrEzbon1Chronicles77",
+      "sibling_of",
+      "ChrJerimoth1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrEzbon1Chronicles77",
+      "sibling_of",
+      "ChrIri",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrUzzi1Chronicles77",
+      "sibling_of",
+      "ChrUzziel1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrUzzi1Chronicles77",
+      "sibling_of",
+      "ChrJerimoth1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrUzzi1Chronicles77",
+      "sibling_of",
+      "ChrIri",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrUzziel1Chronicles77",
+      "sibling_of",
+      "ChrJerimoth1Chronicles77",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrUzziel1Chronicles77",
+      "sibling_of",
+      "ChrIri",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrJerimoth1Chronicles77",
+      "sibling_of",
+      "ChrIri",
+      "1 Chronicles 7:7"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrJoash1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrEliezer1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrElioenai1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrOmri1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrZemira",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrEliezer1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrElioenai1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrOmri1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJoash1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrElioenai1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrOmri1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrEliezer1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrElioenai1Chronicles78",
+      "sibling_of",
+      "ChrOmri1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrElioenai1Chronicles78",
+      "sibling_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrElioenai1Chronicles78",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrElioenai1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrElioenai1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrOmri1Chronicles78",
+      "sibling_of",
+      "ChrJerimoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrOmri1Chronicles78",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrOmri1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrOmri1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJerimoth1Chronicles78",
+      "sibling_of",
+      "ChrAbiah1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJerimoth1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJerimoth1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrAbiah1Chronicles78",
+      "sibling_of",
+      "ChrAnathoth1Chronicles78",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrAbiah1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrAnathoth1Chronicles78",
+      "sibling_of",
+      "ChrAlameth",
+      "1 Chronicles 7:8"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrBenjamin1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrEhud",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrChenaanah1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrZethan",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrJeush1Chronicles710",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBenjamin1Chronicles710",
+      "sibling_of",
+      "ChrEhud",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBenjamin1Chronicles710",
+      "sibling_of",
+      "ChrChenaanah1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBenjamin1Chronicles710",
+      "sibling_of",
+      "ChrZethan",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBenjamin1Chronicles710",
+      "sibling_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrBenjamin1Chronicles710",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrEhud",
+      "sibling_of",
+      "ChrChenaanah1Chronicles710",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrEhud",
+      "sibling_of",
+      "ChrZethan",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrEhud",
+      "sibling_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrEhud",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrChenaanah1Chronicles710",
+      "sibling_of",
+      "ChrZethan",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrChenaanah1Chronicles710",
+      "sibling_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrChenaanah1Chronicles710",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrZethan",
+      "sibling_of",
+      "ChrTharshish",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrZethan",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrTharshish",
+      "sibling_of",
+      "ChrAhishahar",
+      "1 Chronicles 7:10"
+    ],
+    [
+      "ChrAbihud",
+      "sibling_of",
+      "ChrAbishua1Chronicles84",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "ChrAbihud",
+      "sibling_of",
+      "ChrAhoah",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "ChrAbishua1Chronicles84",
+      "sibling_of",
+      "ChrAhoah",
+      "1 Chronicles 8:3-5"
+    ],
+    [
+      "ChrJaphlet",
+      "sibling_of",
+      "ChrShomer1Chronicles732",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrJaphlet",
+      "sibling_of",
+      "ChrHotham",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrJaphlet",
+      "sibling_of",
+      "ChrShua",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrShomer1Chronicles732",
+      "sibling_of",
+      "ChrHotham",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrShomer1Chronicles732",
+      "sibling_of",
+      "ChrShua",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrHotham",
+      "sibling_of",
+      "ChrShua",
+      "1 Chronicles 7:32"
+    ],
+    [
+      "ChrPasach",
+      "sibling_of",
+      "ChrBimhal",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrPasach",
+      "sibling_of",
+      "ChrAshvath",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrBimhal",
+      "sibling_of",
+      "ChrAshvath",
+      "1 Chronicles 7:33"
+    ],
+    [
+      "ChrRohgah",
+      "sibling_of",
+      "ChrJehubbah",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrRohgah",
+      "sibling_of",
+      "ChrAram1Chronicles734",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrJehubbah",
+      "sibling_of",
+      "ChrAram1Chronicles734",
+      "1 Chronicles 7:34"
+    ],
+    [
+      "ChrImna",
+      "sibling_of",
+      "ChrShelesh",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrImna",
+      "sibling_of",
+      "ChrAmal",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrShelesh",
+      "sibling_of",
+      "ChrAmal",
+      "1 Chronicles 7:35"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrHarnepher",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrShual",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrBeri",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrImrah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrSuah",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrShual",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrBeri",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrImrah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHarnepher",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrBeri",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrImrah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShual",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrImrah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBeri",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrBezer",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrImrah",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBezer",
+      "sibling_of",
+      "ChrHod",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBezer",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBezer",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBezer",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrBezer",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHod",
+      "sibling_of",
+      "ChrShamma",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHod",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHod",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrHod",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShamma",
+      "sibling_of",
+      "ChrShilshah",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShamma",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShamma",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShilshah",
+      "sibling_of",
+      "ChrIthran1Chronicles737",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrShilshah",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrIthran1Chronicles737",
+      "sibling_of",
+      "ChrBeera",
+      "1 Chronicles 7:36-37"
+    ],
+    [
+      "ChrPispah",
+      "sibling_of",
+      "ChrAra",
+      "1 Chronicles 7:38"
+    ],
+    [
+      "ChrHaniel",
+      "sibling_of",
+      "ChrRezia",
+      "1 Chronicles 7:39"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrShashak",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrJeremoth1Chronicles814",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrZebadiah1Chronicles815",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrArad",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAhio1Chronicles814",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrJeremoth1Chronicles814",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrZebadiah1Chronicles815",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrArad",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrShashak",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrZebadiah1Chronicles815",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrArad",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrJeremoth1Chronicles814",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles815",
+      "sibling_of",
+      "ChrArad",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles815",
+      "sibling_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles815",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles815",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles815",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrArad",
+      "sibling_of",
+      "ChrAder",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrArad",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrArad",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrArad",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAder",
+      "sibling_of",
+      "ChrMichael1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAder",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrAder",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrMichael1Chronicles816",
+      "sibling_of",
+      "ChrIspah",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrMichael1Chronicles816",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrIspah",
+      "sibling_of",
+      "ChrJoha1Chronicles816",
+      "1 Chronicles 8:14-16"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrMeshullam1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrHezeki",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZebadiah1Chronicles817",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrMeshullam1Chronicles817",
+      "sibling_of",
+      "ChrHezeki",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrMeshullam1Chronicles817",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrMeshullam1Chronicles817",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrMeshullam1Chronicles817",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrMeshullam1Chronicles817",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHezeki",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHezeki",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHezeki",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHezeki",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHeber1Chronicles817",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHeber1Chronicles817",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrHeber1Chronicles817",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrIshmerai",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrIshmerai",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrJezliah",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:17-18"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrZabdi1Chronicles819",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrElienai",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrZilthai1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrEliel1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZichri1Chronicles819",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrElienai",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrZilthai1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrEliel1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZabdi1Chronicles819",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrElienai",
+      "sibling_of",
+      "ChrZilthai1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrElienai",
+      "sibling_of",
+      "ChrEliel1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrElienai",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrElienai",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrElienai",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZilthai1Chronicles820",
+      "sibling_of",
+      "ChrEliel1Chronicles820",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZilthai1Chronicles820",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZilthai1Chronicles820",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrZilthai1Chronicles820",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrEliel1Chronicles820",
+      "sibling_of",
+      "ChrAdaiah1Chronicles821",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrEliel1Chronicles820",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrEliel1Chronicles820",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrAdaiah1Chronicles821",
+      "sibling_of",
+      "ChrBeraiah",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrAdaiah1Chronicles821",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrBeraiah",
+      "sibling_of",
+      "ChrShimrath",
+      "1 Chronicles 8:19-21"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrHeber1Chronicles822",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrEliel1Chronicles822",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrAbdon1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrZichri1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIshpan",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrEliel1Chronicles822",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrAbdon1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrZichri1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHeber1Chronicles822",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrAbdon1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrZichri1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrEliel1Chronicles822",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrZichri1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAbdon1Chronicles823",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrHanan1Chronicles823",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrZichri1Chronicles823",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHanan1Chronicles823",
+      "sibling_of",
+      "ChrHananiah1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHanan1Chronicles823",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHanan1Chronicles823",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHanan1Chronicles823",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHanan1Chronicles823",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHananiah1Chronicles824",
+      "sibling_of",
+      "ChrElam1Chronicles824",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHananiah1Chronicles824",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHananiah1Chronicles824",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrHananiah1Chronicles824",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrElam1Chronicles824",
+      "sibling_of",
+      "ChrAntothijah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrElam1Chronicles824",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrElam1Chronicles824",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAntothijah",
+      "sibling_of",
+      "ChrIphedeiah",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrAntothijah",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrIphedeiah",
+      "sibling_of",
+      "ChrPenuel1Chronicles825",
+      "1 Chronicles 8:22-25"
+    ],
+    [
+      "ChrShehariah",
+      "sibling_of",
+      "ChrAthaliah1Chronicles826",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShehariah",
+      "sibling_of",
+      "ChrJaresiah",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShehariah",
+      "sibling_of",
+      "ChrEliah1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrShehariah",
+      "sibling_of",
+      "ChrZichri1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrAthaliah1Chronicles826",
+      "sibling_of",
+      "ChrJaresiah",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrAthaliah1Chronicles826",
+      "sibling_of",
+      "ChrEliah1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrAthaliah1Chronicles826",
+      "sibling_of",
+      "ChrZichri1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrJaresiah",
+      "sibling_of",
+      "ChrEliah1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrJaresiah",
+      "sibling_of",
+      "ChrZichri1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrEliah1Chronicles827",
+      "sibling_of",
+      "ChrZichri1Chronicles827",
+      "1 Chronicles 8:26-27"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrZibia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrMesha1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrMalcham",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrMesha1Chronicles89",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrMalcham",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrMalcham",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMalcham",
+      "sibling_of",
+      "ChrJeuz",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMalcham",
+      "sibling_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrMalcham",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJeuz",
+      "sibling_of",
+      "ChrShachia",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrJeuz",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrShachia",
+      "sibling_of",
+      "ChrMirma",
+      "1 Chronicles 8:8-10"
+    ],
+    [
+      "ChrAzrikam1Chronicles838",
+      "sibling_of",
+      "ChrBocheru",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzrikam1Chronicles838",
+      "sibling_of",
+      "ChrIshmael1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzrikam1Chronicles838",
+      "sibling_of",
+      "ChrSheariah",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzrikam1Chronicles838",
+      "sibling_of",
+      "ChrObadiah1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAzrikam1Chronicles838",
+      "sibling_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrBocheru",
+      "sibling_of",
+      "ChrIshmael1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrBocheru",
+      "sibling_of",
+      "ChrSheariah",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrBocheru",
+      "sibling_of",
+      "ChrObadiah1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrBocheru",
+      "sibling_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrIshmael1Chronicles838",
+      "sibling_of",
+      "ChrSheariah",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrIshmael1Chronicles838",
+      "sibling_of",
+      "ChrObadiah1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrIshmael1Chronicles838",
+      "sibling_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrSheariah",
+      "sibling_of",
+      "ChrObadiah1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrSheariah",
+      "sibling_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrObadiah1Chronicles838",
+      "sibling_of",
+      "ChrHanan1Chronicles838",
+      "1 Chronicles 8:38"
+    ],
+    [
+      "ChrAhian",
+      "sibling_of",
+      "ChrShechem1Chronicles719",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrAhian",
+      "sibling_of",
+      "ChrLikhi",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrAhian",
+      "sibling_of",
+      "ChrAniam",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrShechem1Chronicles719",
+      "sibling_of",
+      "ChrLikhi",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrShechem1Chronicles719",
+      "sibling_of",
+      "ChrAniam",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrLikhi",
+      "sibling_of",
+      "ChrAniam",
+      "1 Chronicles 7:19"
+    ],
+    [
+      "ChrIshod",
+      "sibling_of",
+      "ChrAbiezer1Chronicles718",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "ChrIshod",
+      "sibling_of",
+      "ChrMahalah",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "ChrAbiezer1Chronicles718",
+      "sibling_of",
+      "ChrMahalah",
+      "1 Chronicles 7:18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrMisham",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrShamed",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrShamed",
+      "1 Chronicles 8:12"
+    ],
+    [
+      "ChrAlemeth",
+      "sibling_of",
+      "ChrAzmaveth1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrAlemeth",
+      "sibling_of",
+      "ChrZimri1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrAzmaveth1Chronicles836",
+      "sibling_of",
+      "ChrZimri1Chronicles836",
+      "1 Chronicles 8:36"
+    ],
+    [
+      "ChrUlam1Chronicles839",
+      "sibling_of",
+      "ChrJehush",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrUlam1Chronicles839",
+      "sibling_of",
+      "ChrEliphelet1Chronicles839",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrJehush",
+      "sibling_of",
+      "ChrEliphelet1Chronicles839",
+      "1 Chronicles 8:39"
+    ],
+    [
+      "ChrAbitub",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:11"
+    ],
+    [
+      "ChrPithon",
+      "sibling_of",
+      "ChrMelech",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "ChrTarea",
+      "sibling_of",
+      "ChrAhaz1Chronicles835",
+      "1 Chronicles 8:34-35"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrZebadiah1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrMeshullam1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrHezeki",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrEber1Chronicles812",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrZebadiah1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrMeshullam1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrHezeki",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrMisham",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrZebadiah1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrMeshullam1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrHezeki",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrHeber1Chronicles817",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrIshmerai",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrJezliah",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrShamed",
+      "sibling_of",
+      "ChrJobab1Chronicles818",
+      "1 Chronicles 8:12-18"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrJobab1Chronicles89",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrZibia",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMesha1Chronicles89",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMalcham",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMalcham",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrJeuz",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrJeuz",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrShachia",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrShachia",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMirma",
+      "sibling_of",
+      "ChrAbitub",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrMirma",
+      "sibling_of",
+      "ChrElpaal",
+      "1 Chronicles 8:8-11"
+    ],
+    [
+      "ChrPithon",
+      "sibling_of",
+      "ChrTarea",
+      "1 Chronicles 8:35"
+    ],
+    [
+      "ChrPithon",
+      "sibling_of",
+      "ChrAhaz1Chronicles835",
+      "1 Chronicles 8:35"
+    ],
+    [
+      "ChrMelech",
+      "sibling_of",
+      "ChrTarea",
+      "1 Chronicles 8:35"
+    ],
+    [
+      "ChrMelech",
+      "sibling_of",
+      "ChrAhaz1Chronicles835",
+      "1 Chronicles 8:35"
     ]
   ],
   "scene_reviews": {

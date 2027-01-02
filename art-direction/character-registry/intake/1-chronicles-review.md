@@ -83,4 +83,29 @@ Read all 81 verses.
 | 61–70 | Compare Joshua 21:5–7,26. Preserve the stated ten for the remaining Kohathites and eight names in verses 67–70. Do not import omitted map labels from the parallel. |
 | 71–81 | Distinguish the two Kedesh locations. Compare Joshua 21:33,40. Thirteen cities are named for Gershom. Ten are named here for Merari against twelve stated in verse 63. The names of ancestors label families rather than contemporary participants. |
 
-Next review 1 Chronicles 7, beginning with Issachar and the household counts.
+## Chapter 7 · Household registers and counts
+
+Read all 40 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Compare Phuvah and Job in Genesis 46:13 with Pua and Jashub in Numbers 26:23–24. Preserve Puah and Jashub here. Verse 3 gives four names after Izrahiah and says five. Do not supply an extra child. Keep 22,600 in David’s days, 36,000 in the bands and 87,000 across Issachar separate. |
+| 6–13 | Compare Genesis 46:21,24 and Numbers 26:38–39,48. Keep the three Benjaminite counts at 22,034, 20,200 and 17,200. Distinguish Jerimoth under Bela from Jerimoth under Becher and Bilhan’s son Benjamin from the patriarch. Do not identify Ir with Iri by spelling. Naphtali’s sons are descendants of Bilhah through him. |
+| 14–19 | Keep Ashriel here distinct pending comparison with Asriel under Gilead in Numbers 26:30–31. The Aramitess bears Machir. Maachah names Peresh. Sheresh is his brother. Keep Ulam and Rakem together without resolving the pronoun by assigning a father. Numbers 26:33 identifies Zelophehad’s father and daughters. Do not make him a second wife. |
+| 20–24 | Preserve both Tahath positions around Eladah. Leave the relationship between the two Shuthelah entries and the Numbers 26:35–36 register open. Retain the mourning, Beriah’s name and Sherah’s building work without assigning a disputed immediate father to Sherah. |
+| 25–29 | Keep Non and Jehoshua as written. Compare Numbers 13:8,16 for Oshea son of Nun and the name Jehoshua. Separate the genealogy from the later map of Joseph’s descendants. |
+| 30–40 | Compare Genesis 46:17 and Numbers 26:44–45. Distinguish Asher’s Beriah from the child in verse 23 and the Aijalon leader in 8:13. Preserve Shomer and Shamer separately pending review. Keep Ara and Arah under different headings. The 26,000 count belongs to those fit for battle. |
+
+## Chapter 8 · Benjamin, Gibeon and Saul’s household
+
+Read all 40 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Preserve five numbered positions here beside the three in 7:6 and the longer list in Genesis 46:21. Keep the Gera positions in verses 3 and 5 and the notice in verse 7 separate. Do not infer the identity of the agent of removal from the list alone. |
+| 8–13 | Keep Hodesh’s seven sons apart from Hushim’s two. No named children are assigned to Baara here. Distinguish Shamed’s building work from the action of Beriah and Shema at Aijalon. |
+| 14–28 | Read each group to its closing heading. Preserve the nine under Beriah, seven under Elpaal in verses 17–18, nine under Shimhi, eleven under Shashak and six under Jeroham. Compare Elpaal’s earlier three in verse 12. Keep the two Zebadiahs and three Zichris distinct by household. |
+| 29–34 | The father of Gibeon is unnamed here. Compare Jehiel, Maachah and firstborn Abdon in 9:35–36. Do not insert Ner into verse 30 or merge the two Kish positions. Retain the Ner hold alongside Abiel in 1 Samuel 9:1. Preserve Eshbaal, Meribbaal and Micah locally. Compare Micha in 2 Samuel 9:12. |
+| 35–40 | Compare Tarea, Jehoadah and Rapha with Tahrea, Jarah and Rephaiah in 9:41–43. Keep the local readings. Distinguish Azel’s six sons from his brother Eshek’s three. The 150 include sons and grandsons of Ulam. Do not assign 150 immediate children. |
+
+Next review 1 Chronicles 9, including the returned households, gatekeepers and parallel Gibeon register.

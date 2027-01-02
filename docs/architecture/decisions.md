@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review the tribal registers and Benjaminite households in 1 Chronicles 7–8 · January 1, 2027
+
+Reviewed 80 verses in eleven sections and revised seven drafts. Added 605 proposed relationships including 436 sibling pairs (2,201 links total) and 18 reader links (3,876 across 2,687 anchors). Kept the repeated Jerimoth, Tahath and Zebadiah positions distinct. Checked graph references, uniqueness, parent cycles and new reader endpoints. Local Python validation unavailable at submission. Continue at 1 Chronicles 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Distinguish priestly generations and the three singing houses in 1 Chronicles 6 · January 1, 2027
 
 Reviewed 81 verses and revised eight drafts. Added 74 proposed relationships (1,596 total) and 14 reader links (3,858 across 2,674 anchors). Preserve the two Zadoks and the competing Ebiasaph readings. Checked identity references, duplicate links, ancestry cycles and new reader endpoints. Local Python validation unavailable at submission. Continue at 1 Chronicles 7. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
