@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ezrahite_heading_reviews(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        for person, heading in (("HemanWiseC", "Psalms 88:1"), ("EthanWiseC", "Psalms 89:1")):
+            self.assertTrue(any(item["person"] == person and item["action"] == "hold"
+                                and heading in item["review"] for item in data["anchor_reviews"]))
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["John 10:31-42", "recalls", "Psalms 82:5-8"], links)
+
     def test_psalm_78_shepherd_and_meribah(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertIn(["Psalms 78:65-72", "recalls", "1 Samuel 16:6-13"], links)

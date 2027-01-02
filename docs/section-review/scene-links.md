@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,295 reviewed section anchors with 5,196 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,315 reviewed section anchors with 5,236 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -983,3 +983,7 @@ Trace the shift of slippery ground in Psalm 73 from the speaker’s near fall to
 ## Psalms 78–81
 
 Psalm 78 connects Shiloh with 1 Samuel 4 and David’s shepherding with 1 Samuel 16 and 2 Samuel 5 and 7. Preserve the order of the plagues in the song. Follow the flock from Psalm 79 into Psalm 80. The Meribah links from Psalm 81 retain both named accounts.
+
+## Psalms 82–89
+
+Compare the words quoted in John 10:34 with Psalm 82:6. The links from Psalms 88 and 89 to Kings and Chronicles are comparisons only. The family review holds both heading matches. Follow the Davidic covenant in Psalm 89 back to 2 Samuel 7 and forward to Luke 1.
