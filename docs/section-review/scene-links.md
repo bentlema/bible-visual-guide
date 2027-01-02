@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,016 reviewed section anchors with 4,629 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,048 reviewed section anchors with 4,692 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -919,3 +919,7 @@ Compare the counsel of the three friends with the closing rebuke. Follow Job’s
 ## Job 15–21
 
 Compare Bildad’s net and extinguished candle with Job’s descriptions in chapters 19 and 21. Read Zophar’s account of brief triumph alongside Job’s question about the wicked growing old. Follow the appeal for comfort from chapter 16 to the end of chapter 21.
+
+## Job 22–31
+
+Compare Eliphaz’s charges with Job’s account of service at the gate and his closing oath. Follow the three uses of gold in chapters 22, 23 and 28 through counsel, testing and the value of wisdom. The appeal for an answer leads to the later whirlwind speech.

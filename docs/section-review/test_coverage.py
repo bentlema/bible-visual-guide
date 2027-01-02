@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_job_third_round(self):
+        scenes = {line.split()[0]: line.split(" | ")[0].split()[1:]
+                  for line in (review.HERE / "job.txt").read_text(encoding="utf8").splitlines()}
+        for ref, cast in scenes.items():
+            chapter = int(ref.split(":")[0])
+            if 26 <= chapter <= 31:
+                self.assertNotIn("ZopharUz", cast)
+                self.assertEqual(["-" if chapter == 28 else "JobUz" if chapter == 29
+                                  else "JobAsh"], cast)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Job 31:16-23", "recalls", "Job 22:1-11"], links)
+        self.assertIn(["Job 28:20-28", "recalls", "Job 1:1-5"], links)
+
     def test_job_second_round(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["FatherUz", "parent_of", "JobUz", "Job 15:10"], data["links"])
