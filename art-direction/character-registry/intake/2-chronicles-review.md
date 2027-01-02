@@ -358,4 +358,40 @@ Read all 21 verses.
 | 11–15 | Ten overseers serve under both Cononiah and Shimei. Kore son of Imnah handles freewill offerings with six named distributors. Hold identity of Eden, Mahath, Jehiel and Shimei across the cleansing and distribution lists. |
 | 16–21 | Keep the three-year register distinct from the twenty-year Levite threshold. Do not depict toddlers serving in priestly office. Retain the household and outlying field distributions. |
 
-Next review 2 Chronicles 32, comparing Sennacherib’s campaign and Hezekiah’s illness with 2 Kings and Isaiah.
+## Chapter 32 · Jerusalem under threat
+
+Read all 33 verses against 2 Kings 18–20 and Isaiah 36–39.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep the stopping of water outside the city distinct from the later summary of the Gihon works. Kings dates the campaign to year fourteen. |
+| 9–19 | Sennacherib remains at Lachish. Compare the named delegation in 2 Kings 18:17 and Rabshakeh in Isaiah 36:2. The charge about removed altars comes from the besiegers. |
+| 20–23 | Both men pray. Their shared location is unspecified. Kings and Isaiah give 185,000 and name Adrammelech and Sharezer. Chronicles describes the leaders and soldiers lost and the king’s own offspring. Keep the return and death separate. |
+| 24–26 | Chronicles reports a sign without its form. Compare the fifteen years and ten-degree reversal in 2 Kings 20:6,11 and Isaiah 38:5,8. The narrative order does not determine an interval after the siege. |
+| 27–33 | Keep the inquiry about the wonder and the testing of the heart. Isaiah 39:1–3 adds the recovery, gifts and treasury tour. The Gihon notice specifies the west side of the city of David. |
+
+## Chapter 33 · Manasseh and Amon
+
+Read all 25 verses alongside 2 Kings 21.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Distinguish accession at twelve from the rest of the 55-year reign. Link the reversal of Hezekiah’s reforms to chapter 31. |
+| 10–13 | Assyrian captains take Manasseh to Babylon. Leave the Assyrian king unnamed. Retain the prayer and restoration without supplying a prayer text. |
+| 14–17 | Separate the fortification from removal of images. Keep the qualification that the high places remained in use for offerings to the LORD. |
+| 18–20 | Refer to the named records without identifying any surviving text as the prayer. Compare burial at home with the garden of Uzza in 2 Kings 21:18. |
+| 21–25 | Keep Amon’s two years and refusal to humble himself distinct from his father’s repentance. Separate the servants’ conspiracy from the people’s response. |
+
+## Chapter 34 · Josiah and the book
+
+Read all 33 verses alongside 2 Kings 22–23.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Distinguish accession age eight from regnal years eight and twelve. Compare the destruction of images with Kings without moving every action to the same year. |
+| 8–13 | In year eighteen three officials undertake repairs. Keep Joah son of Joahaz separate from the recorder under Hezekiah. The four overseers belong to two Levite lines. |
+| 14–21 | Shaphan reads to Josiah. In the inquiry party Abdon son of Micah occupies the position of Achbor son of Michaiah in 2 Kings 22:12. Retain the identity hold and the respective fathers. Both lists contain five delegates. |
+| 22–28 | Compare Tikvath and Hasrah with Tikvah and Harhas in 2 Kings 22:14. Keep Huldah’s answer to the king distinct from the public warning. Her assurance concerns the evil he will not see. Preserve the burial wording for comparison with chapter 35. |
+| 29–33 | Josiah now reads to the assembly. Keep the covenant and the people’s response distinct from the earlier private reading. |
+
+Next review 2 Chronicles 35, comparing Josiah’s Passover and death with 2 Kings 23.

@@ -6178,7 +6178,12 @@
     "JeshuaPortions": "2-chronicles/jeshua-2-chronicles-31-15",
     "ShemaiahPortions": "2-chronicles/shemaiah-2-chronicles-31-15",
     "AmariahPortions": "2-chronicles/amariah-2-chronicles-31-15",
-    "ShecaniahPortions": "2-chronicles/shecaniah-2-chronicles-31-15"
+    "ShecaniahPortions": "2-chronicles/shecaniah-2-chronicles-31-15",
+    "JoahazRecorderFather": "2-chronicles/joahaz",
+    "JahathRepairs": "2-chronicles/jahath-2-chronicles-34-12",
+    "ObadiahRepairs": "2-chronicles/obadiah-2-chronicles-34-12",
+    "ZechariahRepairs": "2-chronicles/zechariah-2-chronicles-34-12",
+    "MeshullamRepairs": "2-chronicles/meshullam-2-chronicles-34-12"
   },
   "columns": [
     "subject",
@@ -23940,6 +23945,84 @@
       "descended_from",
       "Zadok",
       "2 Chronicles 31:10"
+    ],
+    [
+      "JahathRepairs",
+      "descended_from",
+      "MerariGeRoll",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "ObadiahRepairs",
+      "descended_from",
+      "MerariGeRoll",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "ZechariahRepairs",
+      "descended_from",
+      "KohathGeRoll",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "MeshullamRepairs",
+      "descended_from",
+      "KohathGeRoll",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "Sennacherib",
+      "threatened",
+      "Hezekiah",
+      "2 Chronicles 32:9-19"
+    ],
+    [
+      "Hezekiah",
+      "listed_with",
+      "Isaiah",
+      "2 Chronicles 32:20"
+    ],
+    [
+      "Isaiah",
+      "recorded_acts_of",
+      "Hezekiah",
+      "2 Chronicles 32:32"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "MaaseiahCity",
+      "2 Chronicles 34:8"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "JoahRecorder",
+      "2 Chronicles 34:8"
+    ],
+    [
+      "JoahazRecorderFather",
+      "parent_of",
+      "JoahRecorder",
+      "2 Chronicles 34:8"
+    ],
+    [
+      "JahathRepairs",
+      "worked_with",
+      "ObadiahRepairs",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "ZechariahRepairs",
+      "worked_with",
+      "MeshullamRepairs",
+      "2 Chronicles 34:12"
+    ],
+    [
+      "Huldah",
+      "sent_word_to",
+      "JosiahAdult",
+      "2 Chronicles 34:22-28"
     ]
   ],
   "scene_reviews": {
@@ -24941,7 +25024,7 @@
         "2 Chronicles 34:20"
       ],
       "action": "hold",
-      "reason": "Compare parallel delegation slots and patronymics before sharing the face."
+      "reason": "Both lists place this delegate between Ahikam and Shaphan. Abdon son of Micah and Achbor son of Michaiah occupy corresponding roles, but neither account supplies an alias. Preserve the local names without merging the two fathers or counting a sixth delegate."
     },
     {
       "person": "ArtaxLetter",
