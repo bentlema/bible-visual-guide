@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Correct reference expressions in 24 conditional portrait studies · January 1, 2027
+
+All 35 missing frontal entries in the verified snapshot match the guidance register. Twelve remain lettering only. The 23 conditional studies and the Luke 11:14 comparison now specify direct frontal gaze, a closed mouth and a gentle smile or focused intensity. Removed parted lips from Abraham’s eldest servant, Joseph’s interpreter and the man who speaks after deliverance. Keep speech in the narrative scene. All identity and admission holds remain in force.
+
+Checked the 24 prompts against the expression rules and verified every other field and the other 205 proposals were unchanged. A regression test is included for CI. The offline executor prevented a local Python run. No rendering, approval, identity merge or infrastructure change.
+
 ## Reconcile 4,834 scene drafts with selected primary portraits · January 1, 2027
 
 The version-pinned Bible snapshot yields 637 sections with matching tracked cast, 2,221 with at least one recorded hold or unmatched identity, and 1,976 without individual cast tokens. The [review register](../section-review/portrait-matches.md) lists all 637 matches and separates missing primary portraits from age and stage holds. Start with Judges 13, 15 and 16. Keep the newborn hold distinct from Samson’s adult approval.

@@ -11,6 +11,21 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_conditional_roster_expressions(self):
+        guidance = json.loads((review.HERE / "portrait-guidance.json").read_text(encoding="utf8"))
+        studies = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))["proposals"]
+        targets = {row["id"] for row in guidance if row["treatment"] == "Identity review"}
+        targets.add("luke/man-speaking-after-deliverance")
+        prompts = {row["id"]: row["prompt"].lower() for row in studies
+                   if row["stage"] == "identity-review" and row["id"] in targets}
+        self.assertEqual(set(prompts), targets)
+        for key, prompt in prompts.items():
+            with self.subTest(person=key):
+                for cue in ("frontal", "direct gaze", "closed mouth", "no visible teeth"):
+                    self.assertIn(cue, prompt)
+                self.assertRegex(prompt, r"gentle smile|slight smirk|subtle grin|focused intensity")
+                self.assertNotRegex(prompt, r"parted lips|lips (?:are )?(?:just |slightly )?parted|mouth open|open mouth")
+
     def test_revelation_cast_and_sealed_tribes(self):
         rows = (review.HERE / "revelation.txt").read_text(encoding="utf8").splitlines()
         scenes = {row.split()[0]: row.split(" | ") for row in rows}
