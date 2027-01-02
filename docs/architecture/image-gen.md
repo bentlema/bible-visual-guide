@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the Samuel accounts behind Psalms 50–54 · January 1, 2027
+
+Reviewed 64 verses in 11 sections with 25 scene links and three relationships. Verified all 793 verses through Psalm 54. Reused David’s unnamed mother and distinguished Doeg’s report from the two reports by the Ziphites. All 223 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 55. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Psalms 42–49 and compare the sons of Korah headings · January 1, 2027
 
 Reviewed 113 verses in 18 sections and added 31 scene links. Verified all 729 verses through Psalm 49. Psalm 43 shares the refrain without a heading. Two provisional Psalm 45 portrait studies preserve the royal roles without assigning an earthly dynasty. All 222 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 50. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

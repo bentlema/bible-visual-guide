@@ -356,4 +356,31 @@ Read all 20 verses.
 | 5–12 | The brother illustrates the limits of a human ransom. Compare accumulated wealth in 39:6. No named sibling relationship. |
 | 13–20 | Verse 15 answers the inability to redeem in verse 7. Preserve the added qualification about understanding in verse 20 compared with verse 12. |
 
-Verified all 729 verses in 142 sections through Psalm 49. Next review Psalm 50. Formal inventory intake remains at 2 Samuel 1.
+Verified all 729 verses in 142 sections through Psalm 49.
+
+## Psalms 50–51 · Sacrifice and confession
+
+Read all 23 and 19 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 50:1–6 | Preserve the heading’s attribution to Asaph. The judge summoning the witnesses is God. |
+| 50:7–15 | Compare the ownership language of 24:1. The questions about hunger press the point that the owner of all calls for thanks and fulfilled vows. |
+| 50:16–23 | The rebuke includes slander against a brother. No named siblings are supplied. |
+| 51:1–6 | The heading places Nathan’s visit after David went in to Bathsheba. Compare 2 Samuel 11:4 and 12:1–13. Keep Bathsheba outside the confession scene. Verse 5 mentions David’s mother, already represented at 1 Samuel 22:3. Compare Romans 3:4 with verse 4. |
+| 51:7–12 | Hyssop and snow illustrate cleansing. Preserve the requests for renewal and restored joy. |
+| 51:13–19 | Read the broken spirit and contrite heart through to the closing expectation of acceptable offerings. Leave the wall petition undated. |
+
+## Psalms 52–54 · Reports to Saul and the search for understanding
+
+Read all 9, 6 and 7 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 52:1–4 | Compare Doeg’s presence in 1 Samuel 21:7 with his report in 22:9–10. Distinguish the heading’s account of the report from David’s rebuke. The razor describes speech. |
+| 52:5–9 | Uprooting is foretold. Distinguish David’s olive tree from the green bay tree of 37:35. |
+| 53:1–6 | Keep both links to Psalm 14. Verse 5 specifies scattered bones and fear where no fear was. Leave the besieger unnamed. |
+| 54:1–3 | The heading’s question includes “with us” as in 1 Samuel 23:19. The similar report at 26:1 names the hill but lacks that phrase. Prefer the first comparison while keeping the second available. Neither supplies an individual Ziphite name. |
+| 54:4–7 | Keep the anticipated offering separate from the deliverance recalled at the close. |
+
+Verified all 793 verses in 153 sections through Psalm 54. Next review Psalm 55. Formal inventory intake remains at 2 Samuel 1.
