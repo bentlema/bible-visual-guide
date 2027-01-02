@@ -4806,7 +4806,134 @@
     "KingsTanhumeth": "2-kings/tanhumeth",
     "KingsSeraiah2Kings2523": "2-kings/seraiah-2-kings-25-23",
     "KingsJaazaniah2Kings2523": "2-kings/jaazaniah-2-kings-25-23",
-    "KingsElishama2Kings2525": "2-kings/elishama-2-kings-25-25"
+    "KingsElishama2Kings2525": "2-kings/elishama-2-kings-25-25",
+    "ChrJerahmeel1Chronicles29": "1-chronicles/jerahmeel-1-chronicles-2-9",
+    "ChrChelubai": "1-chronicles/chelubai",
+    "ChrNethaneel1Chronicles214": "1-chronicles/nethaneel-1-chronicles-2-14",
+    "ChrRaddai": "1-chronicles/raddai",
+    "ChrOzem1Chronicles215": "1-chronicles/ozem-1-chronicles-2-15",
+    "ChrEphrath": "1-chronicles/ephrath",
+    "ChrExodusHurGrandfatherOfBezaleel": "exodus/hur-grandfather-of-bezaleel",
+    "ChrTheDaughterOfMachirWhoBoreSegub": "1-chronicles/the-daughter-of-machir-who-bore-segub",
+    "ChrSegub1Chronicles221": "1-chronicles/segub-1-chronicles-2-21",
+    "ChrAbiah1Chronicles224": "1-chronicles/abiah-1-chronicles-2-24",
+    "ChrAshur": "1-chronicles/ashur",
+    "ChrTekoa": "1-chronicles/tekoa",
+    "ChrRam1Chronicles225": "1-chronicles/ram-1-chronicles-2-25",
+    "ChrBunah": "1-chronicles/bunah",
+    "ChrOren": "1-chronicles/oren",
+    "ChrOzem1Chronicles225": "1-chronicles/ozem-1-chronicles-2-25",
+    "ChrAhijah1Chronicles225": "1-chronicles/ahijah-1-chronicles-2-25",
+    "ChrAtarah": "1-chronicles/atarah",
+    "ChrOnam1Chronicles226": "1-chronicles/onam-1-chronicles-2-26",
+    "ChrMaaz": "1-chronicles/maaz",
+    "ChrJamin1Chronicles227": "1-chronicles/jamin-1-chronicles-2-27",
+    "ChrEker": "1-chronicles/eker",
+    "ChrShammai1Chronicles228": "1-chronicles/shammai-1-chronicles-2-28",
+    "ChrJada": "1-chronicles/jada",
+    "ChrNadab1Chronicles228": "1-chronicles/nadab-1-chronicles-2-28",
+    "ChrAbishur": "1-chronicles/abishur",
+    "ChrAbihail1Chronicles229": "1-chronicles/abihail-1-chronicles-2-29",
+    "ChrAhban": "1-chronicles/ahban",
+    "ChrMolid": "1-chronicles/molid",
+    "ChrSeled": "1-chronicles/seled",
+    "ChrAppaim": "1-chronicles/appaim",
+    "ChrIshi1Chronicles231": "1-chronicles/ishi-1-chronicles-2-31",
+    "ChrJether1Chronicles232": "1-chronicles/jether-1-chronicles-2-32",
+    "ChrJonathan1Chronicles232": "1-chronicles/jonathan-1-chronicles-2-32",
+    "ChrPeleth1Chronicles233": "1-chronicles/peleth-1-chronicles-2-33",
+    "ChrZaza": "1-chronicles/zaza",
+    "ChrNathan1Chronicles236": "1-chronicles/nathan-1-chronicles-2-36",
+    "ChrZabad1Chronicles236": "1-chronicles/zabad-1-chronicles-2-36",
+    "ChrEphlal": "1-chronicles/ephlal",
+    "ChrObed1Chronicles237": "1-chronicles/obed-1-chronicles-2-37",
+    "ChrJehu1Chronicles238": "1-chronicles/jehu-1-chronicles-2-38",
+    "ChrAzariah1Chronicles238": "1-chronicles/azariah-1-chronicles-2-38",
+    "ChrHelez1Chronicles239": "1-chronicles/helez-1-chronicles-2-39",
+    "ChrEleasah1Chronicles239": "1-chronicles/eleasah-1-chronicles-2-39",
+    "ChrSisamai": "1-chronicles/sisamai",
+    "ChrShallum1Chronicles240": "1-chronicles/shallum-1-chronicles-2-40",
+    "ChrJekamiah": "1-chronicles/jekamiah",
+    "ChrElishama1Chronicles241": "1-chronicles/elishama-1-chronicles-2-41",
+    "ChrMesha1Chronicles242": "1-chronicles/mesha-1-chronicles-2-42",
+    "ChrZiph1Chronicles242": "1-chronicles/ziph-1-chronicles-2-42",
+    "ChrMareshah1Chronicles242": "1-chronicles/mareshah-1-chronicles-2-42",
+    "ChrHebron": "1-chronicles/hebron",
+    "ChrKorah1Chronicles243": "1-chronicles/korah-1-chronicles-2-43",
+    "ChrTappuah": "1-chronicles/tappuah",
+    "ChrRekem1Chronicles243": "1-chronicles/rekem-1-chronicles-2-43",
+    "ChrShema1Chronicles243": "1-chronicles/shema-1-chronicles-2-43",
+    "ChrRaham": "1-chronicles/raham",
+    "ChrJorkoam": "1-chronicles/jorkoam",
+    "ChrShammai1Chronicles244": "1-chronicles/shammai-1-chronicles-2-44",
+    "ChrMaon": "1-chronicles/maon",
+    "ChrBethzur": "1-chronicles/bethzur",
+    "ChrEphah1Chronicles246": "1-chronicles/ephah-1-chronicles-2-46",
+    "ChrHaran1Chronicles246": "1-chronicles/haran-1-chronicles-2-46",
+    "ChrMoza1Chronicles246": "1-chronicles/moza-1-chronicles-2-46",
+    "ChrJahdai": "1-chronicles/jahdai",
+    "ChrRegem": "1-chronicles/regem",
+    "ChrJotham1Chronicles247": "1-chronicles/jotham-1-chronicles-2-47",
+    "ChrGeshan": "1-chronicles/geshan",
+    "ChrPelet1Chronicles247": "1-chronicles/pelet-1-chronicles-2-47",
+    "ChrEphah1Chronicles247": "1-chronicles/ephah-1-chronicles-2-47",
+    "ChrShaaph1Chronicles247": "1-chronicles/shaaph-1-chronicles-2-47",
+    "ChrMaachah1Chronicles248": "1-chronicles/maachah-1-chronicles-2-48",
+    "ChrSheber": "1-chronicles/sheber",
+    "ChrTirhanah": "1-chronicles/tirhanah",
+    "ChrShaaph1Chronicles249": "1-chronicles/shaaph-1-chronicles-2-49",
+    "ChrSheva1Chronicles249": "1-chronicles/sheva-1-chronicles-2-49",
+    "ChrMadmannah": "1-chronicles/madmannah",
+    "ChrMachbenah": "1-chronicles/machbenah",
+    "ChrGibea": "1-chronicles/gibea",
+    "ChrShobal1Chronicles250": "1-chronicles/shobal-1-chronicles-2-50",
+    "ChrSalma": "1-chronicles/salma",
+    "ChrHareph": "1-chronicles/hareph",
+    "ChrHaroeh": "1-chronicles/haroeh",
+    "ChrAzubah1Chronicles218": "1-chronicles/azubah-1-chronicles-2-18",
+    "ChrJerioth": "1-chronicles/jerioth",
+    "ChrJesher": "1-chronicles/jesher",
+    "ChrShobab1Chronicles218": "1-chronicles/shobab-1-chronicles-2-18",
+    "ChrArdon": "1-chronicles/ardon",
+    "ChrNogah": "1-chronicles/nogah",
+    "ChrShallum1Chronicles315": "1-chronicles/shallum-1-chronicles-3-15",
+    "ChrShimei1Chronicles319": "1-chronicles/shimei-1-chronicles-3-19",
+    "ChrMeshullam1Chronicles319": "1-chronicles/meshullam-1-chronicles-3-19",
+    "ChrHananiah1Chronicles319": "1-chronicles/hananiah-1-chronicles-3-19",
+    "ChrShelomith1Chronicles319": "1-chronicles/shelomith-1-chronicles-3-19",
+    "ChrHashubah": "1-chronicles/hashubah",
+    "ChrOhel": "1-chronicles/ohel",
+    "ChrBerechiah1Chronicles320": "1-chronicles/berechiah-1-chronicles-3-20",
+    "ChrHasadiah": "1-chronicles/hasadiah",
+    "ChrJushabhesed": "1-chronicles/jushabhesed",
+    "ChrPelatiah1Chronicles321": "1-chronicles/pelatiah-1-chronicles-3-21",
+    "ChrJesaiah1Chronicles321": "1-chronicles/jesaiah-1-chronicles-3-21",
+    "ChrRephaiah1Chronicles321": "1-chronicles/rephaiah-1-chronicles-3-21",
+    "ChrArnan": "1-chronicles/arnan",
+    "ChrObadiah1Chronicles321": "1-chronicles/obadiah-1-chronicles-3-21",
+    "ChrShechaniah1Chronicles322": "1-chronicles/shechaniah-1-chronicles-3-22",
+    "ChrShemaiah1Chronicles322": "1-chronicles/shemaiah-1-chronicles-3-22",
+    "ChrHattush1Chronicles322": "1-chronicles/hattush-1-chronicles-3-22",
+    "ChrIgeal": "1-chronicles/igeal",
+    "ChrBariah": "1-chronicles/bariah",
+    "ChrNeariah1Chronicles322": "1-chronicles/neariah-1-chronicles-3-22",
+    "ChrShaphat1Chronicles322": "1-chronicles/shaphat-1-chronicles-3-22",
+    "ChrElioenai1Chronicles323": "1-chronicles/elioenai-1-chronicles-3-23",
+    "ChrHezekiah1Chronicles323": "1-chronicles/hezekiah-1-chronicles-3-23",
+    "ChrAzrikam1Chronicles323": "1-chronicles/azrikam-1-chronicles-3-23",
+    "ChrHodaiah": "1-chronicles/hodaiah",
+    "ChrEliashib1Chronicles324": "1-chronicles/eliashib-1-chronicles-3-24",
+    "ChrPelaiah1Chronicles324": "1-chronicles/pelaiah-1-chronicles-3-24",
+    "ChrAkkub1Chronicles324": "1-chronicles/akkub-1-chronicles-3-24",
+    "ChrJohanan1Chronicles324": "1-chronicles/johanan-1-chronicles-3-24",
+    "ChrDalaiah": "1-chronicles/dalaiah",
+    "ChrAnani": "1-chronicles/anani",
+    "ChrZedekiah1Chronicles316": "1-chronicles/zedekiah-1-chronicles-3-16",
+    "ChrMalchiram": "1-chronicles/malchiram",
+    "ChrShenazar": "1-chronicles/shenazar",
+    "ChrJecamiah": "1-chronicles/jecamiah",
+    "ChrHoshama": "1-chronicles/hoshama",
+    "ChrNedabiah": "1-chronicles/nedabiah"
   },
   "columns": [
     "subject",
@@ -10868,6 +10995,1794 @@
       "rebelled_against",
       "Nebuchadnezzar",
       "2 Kings 24:1"
+    ],
+    [
+      "KeturahC",
+      "concubine_of",
+      "AbrahamC",
+      "1 Chronicles 1:32"
+    ],
+    [
+      "JobabKingOfEdomGeList",
+      "succeeded",
+      "BelaKingOfEdomGeList",
+      "1 Chronicles 1:44"
+    ],
+    [
+      "HushamGe170",
+      "succeeded",
+      "JobabKingOfEdomGeList",
+      "1 Chronicles 1:45"
+    ],
+    [
+      "HadadSonOfBedadGeList",
+      "succeeded",
+      "HushamGe170",
+      "1 Chronicles 1:46"
+    ],
+    [
+      "SamlahGeList",
+      "succeeded",
+      "HadadSonOfBedadGeList",
+      "1 Chronicles 1:47"
+    ],
+    [
+      "SaulOfRehobothGeList",
+      "succeeded",
+      "SamlahGeList",
+      "1 Chronicles 1:48"
+    ],
+    [
+      "BaalhananGeList",
+      "succeeded",
+      "SaulOfRehobothGeList",
+      "1 Chronicles 1:49"
+    ],
+    [
+      "HadarKingOfEdomGeList",
+      "succeeded",
+      "BaalhananGeList",
+      "1 Chronicles 1:50"
+    ],
+    [
+      "MehetabelRoster",
+      "spouse_of",
+      "HadarKingOfEdomGeList",
+      "1 Chronicles 1:50"
+    ],
+    [
+      "MatredRoster",
+      "parent_of",
+      "MehetabelRoster",
+      "1 Chronicles 1:50"
+    ],
+    [
+      "BeorFatherOfBelaRoster",
+      "parent_of",
+      "BelaKingOfEdomGeList",
+      "1 Chronicles 1:43"
+    ],
+    [
+      "BedadRoster",
+      "parent_of",
+      "HadadSonOfBedadGeList",
+      "1 Chronicles 1:46"
+    ],
+    [
+      "AchborFatherOfBaalhananRoster",
+      "parent_of",
+      "BaalhananGeList",
+      "1 Chronicles 1:49"
+    ],
+    [
+      "PelegLu222",
+      "sibling_of",
+      "JoktanGe214",
+      "1 Chronicles 1:19"
+    ],
+    [
+      "ZerahJudahC",
+      "parent_of",
+      "CalcolC",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "parent_of",
+      "ChrJerahmeel1Chronicles29",
+      "1 Chronicles 2:9"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "parent_of",
+      "ChrChelubai",
+      "1 Chronicles 2:9"
+    ],
+    [
+      "Jesse",
+      "parent_of",
+      "ChrNethaneel1Chronicles214",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "Jesse",
+      "parent_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "Jesse",
+      "parent_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "ChrEphrath",
+      "parent_of",
+      "ChrExodusHurGrandfatherOfBezaleel",
+      "1 Chronicles 2:19-20"
+    ],
+    [
+      "MachirC",
+      "parent_of",
+      "ChrTheDaughterOfMachirWhoBoreSegub",
+      "1 Chronicles 2:21"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "spouse_of",
+      "ChrTheDaughterOfMachirWhoBoreSegub",
+      "1 Chronicles 2:21"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "parent_of",
+      "ChrSegub1Chronicles221",
+      "1 Chronicles 2:21"
+    ],
+    [
+      "ChrTheDaughterOfMachirWhoBoreSegub",
+      "parent_of",
+      "ChrSegub1Chronicles221",
+      "1 Chronicles 2:21"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "spouse_of",
+      "ChrAbiah1Chronicles224",
+      "1 Chronicles 2:24"
+    ],
+    [
+      "HezronSonOfPharezLu206",
+      "parent_of",
+      "ChrAshur",
+      "1 Chronicles 2:24"
+    ],
+    [
+      "ChrAbiah1Chronicles224",
+      "parent_of",
+      "ChrAshur",
+      "1 Chronicles 2:24"
+    ],
+    [
+      "ChrAshur",
+      "father_of_record",
+      "ChrTekoa",
+      "1 Chronicles 2:24"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrRam1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrBunah",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrOren",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrOzem1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrAhijah1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "spouse_of",
+      "ChrAtarah",
+      "1 Chronicles 2:26"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "parent_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:26"
+    ],
+    [
+      "ChrAtarah",
+      "parent_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:26"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "parent_of",
+      "ChrMaaz",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "parent_of",
+      "ChrJamin1Chronicles227",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "parent_of",
+      "ChrEker",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrOnam1Chronicles226",
+      "parent_of",
+      "ChrShammai1Chronicles228",
+      "1 Chronicles 2:28"
+    ],
+    [
+      "ChrOnam1Chronicles226",
+      "parent_of",
+      "ChrJada",
+      "1 Chronicles 2:28"
+    ],
+    [
+      "ChrShammai1Chronicles228",
+      "parent_of",
+      "ChrNadab1Chronicles228",
+      "1 Chronicles 2:28"
+    ],
+    [
+      "ChrShammai1Chronicles228",
+      "parent_of",
+      "ChrAbishur",
+      "1 Chronicles 2:28"
+    ],
+    [
+      "ChrAbishur",
+      "spouse_of",
+      "ChrAbihail1Chronicles229",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrAbishur",
+      "parent_of",
+      "ChrAhban",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrAbihail1Chronicles229",
+      "parent_of",
+      "ChrAhban",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrAbishur",
+      "parent_of",
+      "ChrMolid",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrAbihail1Chronicles229",
+      "parent_of",
+      "ChrMolid",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrNadab1Chronicles228",
+      "parent_of",
+      "ChrSeled",
+      "1 Chronicles 2:30"
+    ],
+    [
+      "ChrNadab1Chronicles228",
+      "parent_of",
+      "ChrAppaim",
+      "1 Chronicles 2:30"
+    ],
+    [
+      "ChrAppaim",
+      "parent_of",
+      "ChrIshi1Chronicles231",
+      "1 Chronicles 2:31"
+    ],
+    [
+      "ChrIshi1Chronicles231",
+      "parent_of",
+      "SheshanC",
+      "1 Chronicles 2:31"
+    ],
+    [
+      "ChrJada",
+      "sibling_of",
+      "ChrShammai1Chronicles228",
+      "1 Chronicles 2:32"
+    ],
+    [
+      "ChrJada",
+      "parent_of",
+      "ChrJether1Chronicles232",
+      "1 Chronicles 2:32"
+    ],
+    [
+      "ChrJada",
+      "parent_of",
+      "ChrJonathan1Chronicles232",
+      "1 Chronicles 2:32"
+    ],
+    [
+      "ChrJonathan1Chronicles232",
+      "parent_of",
+      "ChrPeleth1Chronicles233",
+      "1 Chronicles 2:33"
+    ],
+    [
+      "ChrJonathan1Chronicles232",
+      "parent_of",
+      "ChrZaza",
+      "1 Chronicles 2:33"
+    ],
+    [
+      "JarhaC",
+      "served",
+      "SheshanC",
+      "1 Chronicles 2:34-35"
+    ],
+    [
+      "JarhaC",
+      "parent_of",
+      "AttaiC",
+      "1 Chronicles 2:34-35"
+    ],
+    [
+      "AttaiC",
+      "parent_of",
+      "ChrNathan1Chronicles236",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrNathan1Chronicles236",
+      "parent_of",
+      "ChrZabad1Chronicles236",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrZabad1Chronicles236",
+      "parent_of",
+      "ChrEphlal",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrEphlal",
+      "parent_of",
+      "ChrObed1Chronicles237",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrObed1Chronicles237",
+      "parent_of",
+      "ChrJehu1Chronicles238",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrJehu1Chronicles238",
+      "parent_of",
+      "ChrAzariah1Chronicles238",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrAzariah1Chronicles238",
+      "parent_of",
+      "ChrHelez1Chronicles239",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrHelez1Chronicles239",
+      "parent_of",
+      "ChrEleasah1Chronicles239",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrEleasah1Chronicles239",
+      "parent_of",
+      "ChrSisamai",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrSisamai",
+      "parent_of",
+      "ChrShallum1Chronicles240",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrShallum1Chronicles240",
+      "parent_of",
+      "ChrJekamiah",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrJekamiah",
+      "parent_of",
+      "ChrElishama1Chronicles241",
+      "1 Chronicles 2:36-41"
+    ],
+    [
+      "ChrMesha1Chronicles242",
+      "father_of_record",
+      "ChrZiph1Chronicles242",
+      "1 Chronicles 2:42"
+    ],
+    [
+      "ChrMareshah1Chronicles242",
+      "father_of_record",
+      "ChrHebron",
+      "1 Chronicles 2:42"
+    ],
+    [
+      "ChrHebron",
+      "parent_of",
+      "ChrKorah1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrHebron",
+      "parent_of",
+      "ChrTappuah",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrHebron",
+      "parent_of",
+      "ChrRekem1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrHebron",
+      "parent_of",
+      "ChrShema1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrShema1Chronicles243",
+      "parent_of",
+      "ChrRaham",
+      "1 Chronicles 2:44"
+    ],
+    [
+      "ChrRaham",
+      "father_of_record",
+      "ChrJorkoam",
+      "1 Chronicles 2:44"
+    ],
+    [
+      "ChrRekem1Chronicles243",
+      "parent_of",
+      "ChrShammai1Chronicles244",
+      "1 Chronicles 2:44"
+    ],
+    [
+      "ChrShammai1Chronicles244",
+      "parent_of",
+      "ChrMaon",
+      "1 Chronicles 2:45"
+    ],
+    [
+      "ChrMaon",
+      "father_of_record",
+      "ChrBethzur",
+      "1 Chronicles 2:45"
+    ],
+    [
+      "ChrEphah1Chronicles246",
+      "parent_of",
+      "ChrHaran1Chronicles246",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrEphah1Chronicles246",
+      "parent_of",
+      "ChrMoza1Chronicles246",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrEphah1Chronicles246",
+      "parent_of",
+      "GazezFirst",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrHaran1Chronicles246",
+      "parent_of",
+      "GazezSecond",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrRegem",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrJotham1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrGeshan",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrPelet1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrEphah1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJahdai",
+      "parent_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrMaachah1Chronicles248",
+      "parent_of",
+      "ChrSheber",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrMaachah1Chronicles248",
+      "parent_of",
+      "ChrTirhanah",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrMaachah1Chronicles248",
+      "parent_of",
+      "ChrShaaph1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrMaachah1Chronicles248",
+      "parent_of",
+      "ChrSheva1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrShaaph1Chronicles249",
+      "father_of_record",
+      "ChrMadmannah",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrSheva1Chronicles249",
+      "father_of_record",
+      "ChrMachbenah",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrSheva1Chronicles249",
+      "father_of_record",
+      "ChrGibea",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrShobal1Chronicles250",
+      "listed_with",
+      "ChrSalma",
+      "1 Chronicles 2:50-51"
+    ],
+    [
+      "ChrShobal1Chronicles250",
+      "listed_with",
+      "ChrHareph",
+      "1 Chronicles 2:50-51"
+    ],
+    [
+      "ChrShobal1Chronicles250",
+      "parent_of",
+      "ChrHaroeh",
+      "1 Chronicles 2:52"
+    ],
+    [
+      "ChrAzubah1Chronicles218",
+      "listed_with",
+      "ChrJerioth",
+      "1 Chronicles 2:18"
+    ],
+    [
+      "ChrJesher",
+      "listed_with",
+      "ChrShobab1Chronicles218",
+      "1 Chronicles 2:18"
+    ],
+    [
+      "ChrJesher",
+      "listed_with",
+      "ChrArdon",
+      "1 Chronicles 2:18"
+    ],
+    [
+      "ChrRegem",
+      "sibling_of",
+      "ChrJotham1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrRegem",
+      "sibling_of",
+      "ChrGeshan",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrRegem",
+      "sibling_of",
+      "ChrPelet1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrRegem",
+      "sibling_of",
+      "ChrEphah1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrRegem",
+      "sibling_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJotham1Chronicles247",
+      "sibling_of",
+      "ChrGeshan",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJotham1Chronicles247",
+      "sibling_of",
+      "ChrPelet1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJotham1Chronicles247",
+      "sibling_of",
+      "ChrEphah1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrJotham1Chronicles247",
+      "sibling_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrGeshan",
+      "sibling_of",
+      "ChrPelet1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrGeshan",
+      "sibling_of",
+      "ChrEphah1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrGeshan",
+      "sibling_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrPelet1Chronicles247",
+      "sibling_of",
+      "ChrEphah1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrPelet1Chronicles247",
+      "sibling_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrEphah1Chronicles247",
+      "sibling_of",
+      "ChrShaaph1Chronicles247",
+      "1 Chronicles 2:47"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "sibling_of",
+      "ChrBunah",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "sibling_of",
+      "ChrOren",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "sibling_of",
+      "ChrOzem1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "sibling_of",
+      "ChrAhijah1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrBunah",
+      "sibling_of",
+      "ChrOren",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrBunah",
+      "sibling_of",
+      "ChrOzem1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrBunah",
+      "sibling_of",
+      "ChrAhijah1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrOren",
+      "sibling_of",
+      "ChrOzem1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrOren",
+      "sibling_of",
+      "ChrAhijah1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "ChrOzem1Chronicles225",
+      "sibling_of",
+      "ChrAhijah1Chronicles225",
+      "1 Chronicles 2:25"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "EliabJ",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "AbinadabJ",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "Shammah",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "ChrNethaneel1Chronicles214",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "David",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "EliabJ",
+      "sibling_of",
+      "AbinadabJ",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "EliabJ",
+      "sibling_of",
+      "Shammah",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "EliabJ",
+      "sibling_of",
+      "ChrNethaneel1Chronicles214",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "EliabJ",
+      "sibling_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "EliabJ",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "AbinadabJ",
+      "sibling_of",
+      "Shammah",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "AbinadabJ",
+      "sibling_of",
+      "ChrNethaneel1Chronicles214",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "AbinadabJ",
+      "sibling_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "AbinadabJ",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "Shammah",
+      "sibling_of",
+      "ChrNethaneel1Chronicles214",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "Shammah",
+      "sibling_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "Shammah",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "ChrNethaneel1Chronicles214",
+      "sibling_of",
+      "ChrRaddai",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "ChrNethaneel1Chronicles214",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "ChrRaddai",
+      "sibling_of",
+      "ChrOzem1Chronicles215",
+      "1 Chronicles 2:13-15"
+    ],
+    [
+      "ChrSheber",
+      "sibling_of",
+      "ChrTirhanah",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrSheber",
+      "sibling_of",
+      "ChrShaaph1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrSheber",
+      "sibling_of",
+      "ChrSheva1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrTirhanah",
+      "sibling_of",
+      "ChrShaaph1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrTirhanah",
+      "sibling_of",
+      "ChrSheva1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrShaaph1Chronicles249",
+      "sibling_of",
+      "ChrSheva1Chronicles249",
+      "1 Chronicles 2:48-49"
+    ],
+    [
+      "ChrMaaz",
+      "sibling_of",
+      "ChrJamin1Chronicles227",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrMaaz",
+      "sibling_of",
+      "ChrEker",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrJamin1Chronicles227",
+      "sibling_of",
+      "ChrEker",
+      "1 Chronicles 2:27"
+    ],
+    [
+      "ChrJerahmeel1Chronicles29",
+      "sibling_of",
+      "ChrChelubai",
+      "1 Chronicles 2:9"
+    ],
+    [
+      "ChrNadab1Chronicles228",
+      "sibling_of",
+      "ChrAbishur",
+      "1 Chronicles 2:28"
+    ],
+    [
+      "ChrAhban",
+      "sibling_of",
+      "ChrMolid",
+      "1 Chronicles 2:29"
+    ],
+    [
+      "ChrSeled",
+      "sibling_of",
+      "ChrAppaim",
+      "1 Chronicles 2:30"
+    ],
+    [
+      "ChrJether1Chronicles232",
+      "sibling_of",
+      "ChrJonathan1Chronicles232",
+      "1 Chronicles 2:32"
+    ],
+    [
+      "ChrPeleth1Chronicles233",
+      "sibling_of",
+      "ChrZaza",
+      "1 Chronicles 2:33"
+    ],
+    [
+      "ChrKorah1Chronicles243",
+      "sibling_of",
+      "ChrTappuah",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrKorah1Chronicles243",
+      "sibling_of",
+      "ChrRekem1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrKorah1Chronicles243",
+      "sibling_of",
+      "ChrShema1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrTappuah",
+      "sibling_of",
+      "ChrRekem1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrTappuah",
+      "sibling_of",
+      "ChrShema1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrRekem1Chronicles243",
+      "sibling_of",
+      "ChrShema1Chronicles243",
+      "1 Chronicles 2:43"
+    ],
+    [
+      "ChrHaran1Chronicles246",
+      "sibling_of",
+      "ChrMoza1Chronicles246",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrHaran1Chronicles246",
+      "sibling_of",
+      "GazezFirst",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrMoza1Chronicles246",
+      "sibling_of",
+      "GazezFirst",
+      "1 Chronicles 2:46"
+    ],
+    [
+      "ChrRam1Chronicles225",
+      "sibling_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:25-26"
+    ],
+    [
+      "ChrBunah",
+      "sibling_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:25-26"
+    ],
+    [
+      "ChrOren",
+      "sibling_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:25-26"
+    ],
+    [
+      "ChrOzem1Chronicles225",
+      "sibling_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:25-26"
+    ],
+    [
+      "ChrAhijah1Chronicles225",
+      "sibling_of",
+      "ChrOnam1Chronicles226",
+      "1 Chronicles 2:25-26"
+    ],
+    [
+      "ZimriJudah",
+      "sibling_of",
+      "EthanJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZimriJudah",
+      "sibling_of",
+      "HemanJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZimriJudah",
+      "sibling_of",
+      "CalcolC",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZimriJudah",
+      "sibling_of",
+      "DaraJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "EthanJudah",
+      "sibling_of",
+      "HemanJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "EthanJudah",
+      "sibling_of",
+      "CalcolC",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "EthanJudah",
+      "sibling_of",
+      "DaraJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "HemanJudah",
+      "sibling_of",
+      "CalcolC",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "HemanJudah",
+      "sibling_of",
+      "DaraJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "CalcolC",
+      "sibling_of",
+      "DaraJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ChrSegub1Chronicles221",
+      "parent_of",
+      "NumbersJairSonOfManassehRoster",
+      "1 Chronicles 2:22"
+    ],
+    [
+      "David",
+      "parent_of",
+      "ElipheletFirst",
+      "1 Chronicles 3:6-9"
+    ],
+    [
+      "David",
+      "parent_of",
+      "ChrNogah",
+      "1 Chronicles 3:6-9"
+    ],
+    [
+      "JosiahAdult",
+      "parent_of",
+      "ChrShallum1Chronicles315",
+      "1 Chronicles 3:15"
+    ],
+    [
+      "PedaiahC",
+      "parent_of",
+      "ChrShimei1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "PedaiahC",
+      "named_father_of",
+      "ZerubbabelC",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrMeshullam1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrHananiah1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrShelomith1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrHashubah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrOhel",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ZerubbabelC",
+      "parent_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "parent_of",
+      "ChrPelatiah1Chronicles321",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "parent_of",
+      "ChrJesaiah1Chronicles321",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrRephaiah1Chronicles321",
+      "listed_with",
+      "ChrArnan",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrRephaiah1Chronicles321",
+      "listed_with",
+      "ChrObadiah1Chronicles321",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrRephaiah1Chronicles321",
+      "listed_with",
+      "ChrShechaniah1Chronicles322",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrShechaniah1Chronicles322",
+      "parent_of",
+      "ChrShemaiah1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrShemaiah1Chronicles322",
+      "parent_of",
+      "ChrHattush1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrShemaiah1Chronicles322",
+      "parent_of",
+      "ChrIgeal",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrShemaiah1Chronicles322",
+      "parent_of",
+      "ChrBariah",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrShemaiah1Chronicles322",
+      "parent_of",
+      "ChrNeariah1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrShemaiah1Chronicles322",
+      "parent_of",
+      "ChrShaphat1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrNeariah1Chronicles322",
+      "parent_of",
+      "ChrElioenai1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrNeariah1Chronicles322",
+      "parent_of",
+      "ChrHezekiah1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrNeariah1Chronicles322",
+      "parent_of",
+      "ChrAzrikam1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrHodaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrEliashib1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrPelaiah1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrAkkub1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrJohanan1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "parent_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "Jehoiakim",
+      "listed_with",
+      "ChrZedekiah1Chronicles316",
+      "1 Chronicles 3:16"
+    ],
+    [
+      "ChrMalchiram",
+      "listed_with",
+      "PedaiahC",
+      "1 Chronicles 3:18"
+    ],
+    [
+      "ChrMalchiram",
+      "listed_with",
+      "ChrShenazar",
+      "1 Chronicles 3:18"
+    ],
+    [
+      "ChrMalchiram",
+      "listed_with",
+      "ChrJecamiah",
+      "1 Chronicles 3:18"
+    ],
+    [
+      "ChrMalchiram",
+      "listed_with",
+      "ChrHoshama",
+      "1 Chronicles 3:18"
+    ],
+    [
+      "ChrMalchiram",
+      "listed_with",
+      "ChrNedabiah",
+      "1 Chronicles 3:18"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrEliashib1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrPelaiah1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrAkkub1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrJohanan1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHodaiah",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrEliashib1Chronicles324",
+      "sibling_of",
+      "ChrPelaiah1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrEliashib1Chronicles324",
+      "sibling_of",
+      "ChrAkkub1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrEliashib1Chronicles324",
+      "sibling_of",
+      "ChrJohanan1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrEliashib1Chronicles324",
+      "sibling_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrEliashib1Chronicles324",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrPelaiah1Chronicles324",
+      "sibling_of",
+      "ChrAkkub1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrPelaiah1Chronicles324",
+      "sibling_of",
+      "ChrJohanan1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrPelaiah1Chronicles324",
+      "sibling_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrPelaiah1Chronicles324",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrAkkub1Chronicles324",
+      "sibling_of",
+      "ChrJohanan1Chronicles324",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrAkkub1Chronicles324",
+      "sibling_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrAkkub1Chronicles324",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrJohanan1Chronicles324",
+      "sibling_of",
+      "ChrDalaiah",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrJohanan1Chronicles324",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrDalaiah",
+      "sibling_of",
+      "ChrAnani",
+      "1 Chronicles 3:24"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "sibling_of",
+      "ChrIgeal",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "sibling_of",
+      "ChrBariah",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "sibling_of",
+      "ChrNeariah1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "sibling_of",
+      "ChrShaphat1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrIgeal",
+      "sibling_of",
+      "ChrBariah",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrIgeal",
+      "sibling_of",
+      "ChrNeariah1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrIgeal",
+      "sibling_of",
+      "ChrShaphat1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrBariah",
+      "sibling_of",
+      "ChrNeariah1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrBariah",
+      "sibling_of",
+      "ChrShaphat1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrNeariah1Chronicles322",
+      "sibling_of",
+      "ChrShaphat1Chronicles322",
+      "1 Chronicles 3:22"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrHananiah1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrShelomith1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrShelomith1Chronicles319",
+      "1 Chronicles 3:19"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "sibling_of",
+      "ChrHezekiah1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrElioenai1Chronicles323",
+      "sibling_of",
+      "ChrAzrikam1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrHezekiah1Chronicles323",
+      "sibling_of",
+      "ChrAzrikam1Chronicles323",
+      "1 Chronicles 3:23"
+    ],
+    [
+      "ChrPelatiah1Chronicles321",
+      "sibling_of",
+      "ChrJesaiah1Chronicles321",
+      "1 Chronicles 3:21"
+    ],
+    [
+      "ChrHashubah",
+      "sibling_of",
+      "ChrOhel",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHashubah",
+      "sibling_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHashubah",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHashubah",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrOhel",
+      "sibling_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrOhel",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrOhel",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrBerechiah1Chronicles320",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrBerechiah1Chronicles320",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHasadiah",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ElipheletFirst",
+      "sibling_of",
+      "ChrNogah",
+      "1 Chronicles 3:6-9"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrHashubah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrOhel",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrMeshullam1Chronicles319",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrHashubah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrOhel",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrHananiah1Chronicles319",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrShelomith1Chronicles319",
+      "sibling_of",
+      "ChrHashubah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrShelomith1Chronicles319",
+      "sibling_of",
+      "ChrOhel",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrShelomith1Chronicles319",
+      "sibling_of",
+      "ChrBerechiah1Chronicles320",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrShelomith1Chronicles319",
+      "sibling_of",
+      "ChrHasadiah",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "ChrShelomith1Chronicles319",
+      "sibling_of",
+      "ChrJushabhesed",
+      "1 Chronicles 3:19-20"
+    ],
+    [
+      "Jehoiakim",
+      "sibling_of",
+      "ChrShallum1Chronicles315",
+      "1 Chronicles 3:15"
+    ],
+    [
+      "ZedekiahKing",
+      "sibling_of",
+      "ChrShallum1Chronicles315",
+      "1 Chronicles 3:15"
     ]
   ],
   "scene_reviews": {

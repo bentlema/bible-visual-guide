@@ -11,6 +11,32 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_zerubbabel_preserves_both_patronymics(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        links = {(a, rel, ref) for a, rel, b, ref in data["links"] if b == "ZerubbabelC"}
+        self.assertIn(("PedaiahC", "named_father_of", "1 Chronicles 3:19"), links)
+        self.assertIn(("ShealtielC", "named_father_of", "Ezra 3:2"), links)
+        self.assertFalse(any(rel == "parent_of" for _, rel, _ in links))
+
+    def test_jerahmeel_and_caleb_branches(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertNotEqual(data["people"]["GazezFirst"], data["people"]["GazezSecond"])
+        self.assertIn(("ChrHaran1Chronicles246", "parent_of", "GazezSecond"), edges)
+        self.assertIn(("ChrEphah1Chronicles246", "parent_of", "GazezFirst"), edges)
+        for person in ("ChrSeled", "ChrJether1Chronicles232"):
+            self.assertFalse(any(a == person and rel == "parent_of" for a, rel, b in edges))
+
+    def test_edomite_succession_is_not_parentage(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        succession = [(a, b) for a, rel, b, ref in data["links"]
+                      if ref.startswith("1 Chronicles 1:") and rel == "succeeded"]
+        self.assertEqual(len(succession), 7)
+        self.assertEqual(len({data["people"][k] for pair in succession for k in pair}), 8)
+        for successor, predecessor in succession:
+            self.assertFalse(any(a == predecessor and b == successor and rel == "parent_of"
+                                 for a, rel, b, _ in data["links"]))
+
     def test_exile_generation_and_release(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

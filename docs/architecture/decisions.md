@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review the opening genealogies in 1 Chronicles 1–3 · January 1, 2027
+
+Reviewed 133 verses across 19 sections and revised 11 drafts. Added 298 proposed relationships (1,307 total) and 26 reader links (3,828 across 2,648 anchors). Preserve the two Gazez positions and both named fathers of Zerubbabel without automatic ancestry. All 174 local tests passed. The historical snapshot matches 637 drafts. Continue at 1 Chronicles 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the supplemental reading of 2 Kings through the exile · January 1, 2027
 
 Reviewed the final 50 verses and revised nine scene drafts. All 124 review ranges match the 2 Kings scene register across 25 chapters and 719 verses. Added 32 proposed relationships (1,009 total) and 16 reader links (3,802 across 2,634 anchors). Keep the accession ages, kinship readings and exile dates source-specific. All 171 local tests passed. The historical snapshot matches 637 drafts. Continue at 1 Chronicles 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
