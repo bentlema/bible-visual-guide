@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Reconcile 4,834 scene drafts with selected primary portraits · January 1, 2027
+
+The version-pinned Bible snapshot yields 637 sections with matching tracked cast, 2,221 with at least one recorded hold or unmatched identity, and 1,976 without individual cast tokens. The [review register](../section-review/portrait-matches.md) lists all 637 matches and separates missing primary portraits from age and stage holds. Start with Judges 13, 15 and 16. Keep the newborn hold distinct from Samson’s adult approval.
+
+Compared all 66 book headers with the verified private snapshot using the reader’s selection rules and owner exclusions. The independent historical comparison reproduced 634 matches. The offline executor prevented collecting a second Python run against current selections. No change to approval history, image generation, dashboard deployment or infrastructure.
+
+Diagram review — Existing readers and inventories only. No service or data-flow change.
+
 ## Trace Revelation’s witnesses and the order of the sealed tribes · January 1, 2027
 
 Revised ten descriptions in Revelation. Preserve the order of the twelve tribes in Revelation 7:4–8 and the distinct multitude that follows. Retain both unnamed witnesses across Revelation 11:3–14 and keep Thyatira’s teacher separate from the queen in Kings. Compare the two angelic corrections in 19:10 and 22:8–9.
