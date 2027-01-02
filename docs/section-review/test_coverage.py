@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_reading_links_and_closing_households(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        linked = {ref for a, _, b in links for ref in (a, b)}
+        for row in (review.HERE / "proverbs.txt").read_text(encoding="utf8").splitlines():
+            self.assertIn("Proverbs " + row.split()[0], linked)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["JakehPr", "parent_of", "AgurPr", "Proverbs 30:1"], data["links"])
+        for listener in ("IthielPr", "UcalPr"):
+            self.assertIn(["AgurPr", "addressed", listener, "Proverbs 30:1"], data["links"])
+        self.assertIn(["MotherPr", "instructed", "LemuelPr", "Proverbs 31:1-9"], data["links"])
+        self.assertNotEqual(data["people"]["MotherPr"], data["people"]["VirtuousPr"])
+        self.assertIn(["HusbandPr", "trusted", "VirtuousPr", "Proverbs 31:11"], data["links"])
+
     def test_proverbs_copyists_and_context(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["CopyistPr", "served", "Hezekiah", "Proverbs 25:1"], data["links"])
