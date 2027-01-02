@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Complete the 2 Chronicles section review and link Cyrus’s proclamation to Ezra · January 1, 2027
+
+Reviewed the final 50 verses in 12 sections. Checked all 36 chapters, 152 review rows and 822 verses in sequence. Added 23 scene links, 13 relationships and six portrait studies for 4,240 links across 2,847 sections, 2,985 relationships and 278 studies. Preserved local age and kinship readings and held the Hashabiah match. All 196 coverage and nine portrait tests passed locally using historical inventory. Continue at Ezra 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Hezekiah’s siege through Josiah’s covenant in 2 Chronicles 32–34 · January 1, 2027
 
 Reviewed 91 verses in 15 sections. Added 19 scene links and 13 relationships for 4,217 links across 2,841 sections and 2,972 relationships. Compared the Assyrian campaign with Kings and Isaiah and retained the Abdon and Achbor identity hold. All 195 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 35. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

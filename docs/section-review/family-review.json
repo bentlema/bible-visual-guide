@@ -3183,6 +3183,66 @@
       ],
       "decision": "Compare Eden son of Joah in 29:12. No father is supplied in the distribution list.",
       "prompt": "A man with deep-set eyes, a neat black beard and a clay red mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/zechariah-passover",
+      "name": "Zechariah of the temple rulers",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:8"
+      ],
+      "decision": "Retain this donor by office. No patronymic connects him to the earlier priest.",
+      "prompt": "A mature man with close black curls, a tapered beard and plain linen robes. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/jehiel-passover",
+      "name": "Jehiel of the temple rulers",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:8"
+      ],
+      "decision": "Distinguish the temple ruler from Jeiel among the Levite chiefs in verse 9.",
+      "prompt": "A man with an oval face, silver beard and ivory linen mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/shemaiah-passover",
+      "name": "Shemaiah with Conaniah",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:9"
+      ],
+      "decision": "Retain the brethren wording without inferring an unnamed parent.",
+      "prompt": "A man with a broad brow, brown eyes and an ochre mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/hashabiah-passover",
+      "name": "Hashabiah of the Levite chiefs",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:9"
+      ],
+      "decision": "Do not reuse the tribal ruler in David’s register for a donor under Josiah.",
+      "prompt": "A man with dark wavy hair, a short beard and a muted green cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/jeiel-passover",
+      "name": "Jeiel of the Levite chiefs",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:9"
+      ],
+      "decision": "Keep the donation to the Levites distinct from the earlier gift to priests.",
+      "prompt": "An older man with a narrow face, grey curls and a russet tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/jozabad-passover",
+      "name": "Jozabad of the Levite chiefs",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:9"
+      ],
+      "decision": "Compare the overseer under Hezekiah without assuming identity.",
+      "prompt": "A mature man with a rounded jaw, a dark beard and a slate blue wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -6183,7 +6243,13 @@
     "JahathRepairs": "2-chronicles/jahath-2-chronicles-34-12",
     "ObadiahRepairs": "2-chronicles/obadiah-2-chronicles-34-12",
     "ZechariahRepairs": "2-chronicles/zechariah-2-chronicles-34-12",
-    "MeshullamRepairs": "2-chronicles/meshullam-2-chronicles-34-12"
+    "MeshullamRepairs": "2-chronicles/meshullam-2-chronicles-34-12",
+    "ZechariahPassover": "2-chronicles/zechariah-passover",
+    "JehielPassover": "2-chronicles/jehiel-passover",
+    "ShemaiahPassover": "2-chronicles/shemaiah-passover",
+    "HashabiahPassover": "2-chronicles/hashabiah-passover",
+    "JeielPassover": "2-chronicles/jeiel-passover",
+    "JozabadPassover": "2-chronicles/jozabad-passover"
   },
   "columns": [
     "subject",
@@ -24023,6 +24089,84 @@
       "sent_word_to",
       "JosiahAdult",
       "2 Chronicles 34:22-28"
+    ],
+    [
+      "HilkiahPriest",
+      "listed_with",
+      "ZechariahPassover",
+      "2 Chronicles 35:8"
+    ],
+    [
+      "HilkiahPriest",
+      "listed_with",
+      "JehielPassover",
+      "2 Chronicles 35:8"
+    ],
+    [
+      "ConaniahGifts",
+      "listed_with",
+      "ShemaiahPassover",
+      "2 Chronicles 35:9"
+    ],
+    [
+      "ConaniahGifts",
+      "listed_with",
+      "NethaneelGifts",
+      "2 Chronicles 35:9"
+    ],
+    [
+      "ConaniahGifts",
+      "listed_with",
+      "HashabiahPassover",
+      "2 Chronicles 35:9"
+    ],
+    [
+      "ConaniahGifts",
+      "listed_with",
+      "JeielPassover",
+      "2 Chronicles 35:9"
+    ],
+    [
+      "ConaniahGifts",
+      "listed_with",
+      "JozabadPassover",
+      "2 Chronicles 35:9"
+    ],
+    [
+      "Necho",
+      "warned",
+      "JosiahAdult",
+      "2 Chronicles 35:21-22"
+    ],
+    [
+      "JeremiahMourning",
+      "lamented",
+      "JosiahAdult",
+      "2 Chronicles 35:25"
+    ],
+    [
+      "Necho",
+      "renamed",
+      "Jehoiakim",
+      "2 Chronicles 36:4"
+    ],
+    [
+      "Nebuchadnezzar",
+      "bound",
+      "Jehoiakim",
+      "2 Chronicles 36:6"
+    ],
+    [
+      "JeremiahLater",
+      "warned",
+      "ZedekiahKing",
+      "2 Chronicles 36:12"
+    ],
+    [
+      "Nebuchadnezzar",
+      "required_oath_of",
+      "ZedekiahKing",
+      "2 Chronicles 36:13"
     ]
   ],
   "scene_reviews": {
@@ -25253,6 +25397,18 @@
       "candidate": "ZimmahClean",
       "action": "hold",
       "reason": "The repeated pair in 1 Chronicles 6:20–21 does not prove a shared generation."
+    },
+    {
+      "person": "ChrHashabiah1Chronicles2717",
+      "candidate": "HashabiahPassover",
+      "action": "hold",
+      "keep": [
+        "1 Chronicles 27:17"
+      ],
+      "review": [
+        "2 Chronicles 35:9"
+      ],
+      "reason": "David’s tribal officer and Josiah’s donor belong to separate reigns many generations apart. No patronymic links the latter to Kemuel."
     }
   ]
 }
