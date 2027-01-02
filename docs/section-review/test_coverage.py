@@ -11,6 +11,24 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_solomon_claims_and_officers(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for speaker in ("ClaimOne", "ClaimTwo"):
+            self.assertIn((speaker, "claimed_as_child", "LivingBaby"), edges)
+            self.assertNotIn((speaker, "parent_of", "LivingBaby"), edges)
+        self.assertNotIn(("Adonijah", "spouse_of", "Abishag"), edges)
+        self.assertIn(("CourtAzariahSonOfZadok", "described_as_son_of", "Zadok"), edges)
+        self.assertNotIn(("Zadok", "parent_of", "CourtAzariahSonOfZadok"), edges)
+        districts = {a for a, rel, b, v in data["links"]
+                     if (rel, b, v) == ("served", "Solomon", "1 Kings 4:7-19")}
+        self.assertEqual(len(districts), 12)
+        for husband, daughter in (("CourtAhimaaz1Kings415", "CourtBasmath"),
+                                  ("CourtSolomonsOfficerInDorHusbandOfTaphath", "CourtTaphath")):
+            self.assertIn(husband, districts)
+            self.assertIn((husband, "spouse_of", daughter), edges)
+            self.assertIn(("Solomon", "parent_of", daughter), edges)
+
     def test_samuel_muster_and_oath(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

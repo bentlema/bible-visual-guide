@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review 1 Kings 1–5 from the succession to the timber agreement · January 1, 2027
+
+Reviewed 179 verses, revised 21 scene drafts and added 95 proposed links (540 total). Keep the two infant claims separate from the verdict. Flag direct paternity for Azariah in the dashboard source pending comparison with 1 Chronicles 6:8–10. All 71 local tests passed, including twelve district officers. The snapshot matches 637 drafts. Continue at 1 Kings 6. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Finish the 2 Samuel editorial reading through chapter 24 · January 1, 2027
 
 Reviewed the final 137 verses, revised 14 scene drafts and added 59 proposed links (445 total). Keep the two Mephibosheths distinct and preserve source-specific warrior and census readings. All 70 local tests passed. The snapshot matches 637 drafts. Continue the editorial reading at 1 Kings 1. The formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

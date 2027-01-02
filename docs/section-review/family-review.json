@@ -4676,7 +4676,41 @@
     "MusterGareb": "2-samuel/gareb",
     "Armoni": "2-samuel/armoni",
     "BarzillaiMeholathite": "2-samuel/barzillai-2-samuel-21-8",
-    "Jaareoregim": "2-samuel/jaareoregim"
+    "Jaareoregim": "2-samuel/jaareoregim",
+    "CourtRei": "1-kings/rei",
+    "CourtThePharaohWhoGaveGezerToSolomonsWife": "1-kings/the-pharaoh-who-gave-gezer-to-solomons-wife",
+    "CourtTheInfantWhoDiedInTheSharedHouse": "1-kings/the-infant-who-died-in-the-shared-house",
+    "CourtShisha": "1-kings/shisha",
+    "CourtElihoreph": "1-kings/elihoreph",
+    "CourtAhiah1Kings43": "1-kings/ahiah-1-kings-4-3",
+    "CourtAbda": "1-kings/abda",
+    "CourtAzariahSonOfZadok": "1-kings/azariah-son-of-zadok",
+    "CourtAzariah1Kings45": "1-kings/azariah-1-kings-4-5",
+    "CourtSolomonsOfficerInMountEphraimSonOfHur": "1-kings/solomons-officer-in-mount-ephraim-son-of-hur",
+    "CourtSolomonsOfficerInMakazSonOfDekar": "1-kings/solomons-officer-in-makaz-son-of-dekar",
+    "CourtSolomonsOfficerInArubothSonOfHesed": "1-kings/solomons-officer-in-aruboth-son-of-hesed",
+    "CourtSolomonsOfficerInDorHusbandOfTaphath": "1-kings/solomons-officer-in-dor-husband-of-taphath",
+    "CourtBaana1Kings412": "1-kings/baana-1-kings-4-12",
+    "CourtSolomonsOfficerInRamothgileadSonOfGeber": "1-kings/solomons-officer-in-ramothgilead-son-of-geber",
+    "CourtAhinadab": "1-kings/ahinadab",
+    "CourtAhimaaz1Kings415": "1-kings/ahimaaz-1-kings-4-15",
+    "CourtBaanah1Kings416": "1-kings/baanah-1-kings-4-16",
+    "CourtJehoshaphat1Kings417": "1-kings/jehoshaphat-1-kings-4-17",
+    "CourtShimei1Kings418": "1-kings/shimei-1-kings-4-18",
+    "CourtGeber1Kings419": "1-kings/geber-1-kings-4-19",
+    "CourtHur1Kings48": "1-kings/hur-1-kings-4-8",
+    "CourtDekar": "1-kings/dekar",
+    "CourtHesed": "1-kings/hesed",
+    "CourtAbinadab": "1-kings/abinadab",
+    "CourtTaphath": "1-kings/taphath",
+    "CourtAhilud1Kings412": "1-kings/ahilud-1-kings-4-12",
+    "CourtGeber1Kings413": "1-kings/geber-1-kings-4-13",
+    "CourtIddo1Kings414": "1-kings/iddo-1-kings-4-14",
+    "CourtBasmath": "1-kings/basmath",
+    "CourtHushai": "1-kings/hushai",
+    "CourtParuah": "1-kings/paruah",
+    "CourtElah1Kings418": "1-kings/elah-1-kings-4-18",
+    "CourtUri1Kings419": "1-kings/uri-1-kings-4-19"
   },
   "columns": [
     "subject",
@@ -7354,6 +7388,576 @@
       "purchased_from",
       "Araunah",
       "2 Samuel 24:24"
+    ],
+    [
+      "Abishag",
+      "served",
+      "David",
+      "1 Kings 1:3-4"
+    ],
+    [
+      "Joab",
+      "assisted",
+      "Adonijah",
+      "1 Kings 1:7"
+    ],
+    [
+      "Abiathar",
+      "assisted",
+      "Adonijah",
+      "1 Kings 1:7"
+    ],
+    [
+      "CourtRei",
+      "listed_with",
+      "Zadok",
+      "1 Kings 1:8"
+    ],
+    [
+      "CourtRei",
+      "listed_with",
+      "Benaiah",
+      "1 Kings 1:8"
+    ],
+    [
+      "CourtRei",
+      "listed_with",
+      "NathanProphet",
+      "1 Kings 1:8"
+    ],
+    [
+      "NathanProphet",
+      "advised",
+      "Bathsheba",
+      "1 Kings 1:11-14"
+    ],
+    [
+      "Bathsheba",
+      "petitioned",
+      "David",
+      "1 Kings 1:15-21"
+    ],
+    [
+      "NathanProphet",
+      "questioned",
+      "David",
+      "1 Kings 1:22-27"
+    ],
+    [
+      "David",
+      "instructed",
+      "NathanProphet",
+      "1 Kings 1:32-35"
+    ],
+    [
+      "David",
+      "instructed",
+      "Benaiah",
+      "1 Kings 1:32-35"
+    ],
+    [
+      "Zadok",
+      "anointed",
+      "Solomon",
+      "1 Kings 1:39"
+    ],
+    [
+      "Solomon",
+      "spared",
+      "Adonijah",
+      "1 Kings 1:50-53"
+    ],
+    [
+      "David",
+      "instructed",
+      "Solomon",
+      "1 Kings 2:1-9"
+    ],
+    [
+      "Solomon",
+      "succeeded",
+      "David",
+      "1 Kings 2:10-12"
+    ],
+    [
+      "Adonijah",
+      "petitioned",
+      "Bathsheba",
+      "1 Kings 2:13-18"
+    ],
+    [
+      "Bathsheba",
+      "petitioned",
+      "Solomon",
+      "1 Kings 2:19-22"
+    ],
+    [
+      "Benaiah",
+      "killed",
+      "Adonijah",
+      "1 Kings 2:25"
+    ],
+    [
+      "Solomon",
+      "removed_from_office",
+      "Abiathar",
+      "1 Kings 2:26-27"
+    ],
+    [
+      "Benaiah",
+      "killed",
+      "Joab",
+      "1 Kings 2:34"
+    ],
+    [
+      "Solomon",
+      "appointed",
+      "Benaiah",
+      "1 Kings 2:35"
+    ],
+    [
+      "Solomon",
+      "appointed",
+      "Zadok",
+      "1 Kings 2:35"
+    ],
+    [
+      "Benaiah",
+      "succeeded",
+      "Joab",
+      "1 Kings 2:35"
+    ],
+    [
+      "Zadok",
+      "succeeded",
+      "Abiathar",
+      "1 Kings 2:35"
+    ],
+    [
+      "Solomon",
+      "warned",
+      "Shimei",
+      "1 Kings 2:36-43"
+    ],
+    [
+      "Benaiah",
+      "killed",
+      "Shimei",
+      "1 Kings 2:46"
+    ],
+    [
+      "CourtThePharaohWhoGaveGezerToSolomonsWife",
+      "parent_of",
+      "EgyptBride",
+      "1 Kings 3:1"
+    ],
+    [
+      "Solomon",
+      "spouse_of",
+      "EgyptBride",
+      "1 Kings 3:1"
+    ],
+    [
+      "ClaimOne",
+      "petitioned",
+      "Solomon",
+      "1 Kings 3:16-23"
+    ],
+    [
+      "ClaimTwo",
+      "petitioned",
+      "Solomon",
+      "1 Kings 3:16-23"
+    ],
+    [
+      "ClaimOne",
+      "claimed_as_child",
+      "LivingBaby",
+      "1 Kings 3:17-23"
+    ],
+    [
+      "ClaimTwo",
+      "claimed_as_child",
+      "LivingBaby",
+      "1 Kings 3:17-23"
+    ],
+    [
+      "ClaimOne",
+      "attributed_child_to_other",
+      "CourtTheInfantWhoDiedInTheSharedHouse",
+      "1 Kings 3:19-23"
+    ],
+    [
+      "ClaimTwo",
+      "attributed_child_to_other",
+      "CourtTheInfantWhoDiedInTheSharedHouse",
+      "1 Kings 3:19-23"
+    ],
+    [
+      "CourtShisha",
+      "parent_of",
+      "CourtElihoreph",
+      "1 Kings 4:3"
+    ],
+    [
+      "CourtShisha",
+      "parent_of",
+      "CourtAhiah1Kings43",
+      "1 Kings 4:3"
+    ],
+    [
+      "Zabud",
+      "friend_of",
+      "Solomon",
+      "1 Kings 4:5"
+    ],
+    [
+      "CourtAbda",
+      "parent_of",
+      "Adoniram",
+      "1 Kings 4:6"
+    ],
+    [
+      "CourtAzariahSonOfZadok",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "CourtElihoreph",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "CourtAhiah1Kings43",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "CourtAzariah1Kings45",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "Zabud",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "Ahishar",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "Adoniram",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "Benaiah",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "Zadok",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "JehoshaphatRecorder",
+      "served",
+      "Solomon",
+      "1 Kings 4:2-6"
+    ],
+    [
+      "CourtSolomonsOfficerInMountEphraimSonOfHur",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtSolomonsOfficerInMakazSonOfDekar",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtSolomonsOfficerInArubothSonOfHesed",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtSolomonsOfficerInDorHusbandOfTaphath",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtBaana1Kings412",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtSolomonsOfficerInRamothgileadSonOfGeber",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtAhinadab",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtAhimaaz1Kings415",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtBaanah1Kings416",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtJehoshaphat1Kings417",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtShimei1Kings418",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtGeber1Kings419",
+      "served",
+      "Solomon",
+      "1 Kings 4:7-19"
+    ],
+    [
+      "CourtHur1Kings48",
+      "parent_of",
+      "CourtSolomonsOfficerInMountEphraimSonOfHur",
+      "1 Kings 4:8"
+    ],
+    [
+      "CourtDekar",
+      "parent_of",
+      "CourtSolomonsOfficerInMakazSonOfDekar",
+      "1 Kings 4:9"
+    ],
+    [
+      "CourtHesed",
+      "parent_of",
+      "CourtSolomonsOfficerInArubothSonOfHesed",
+      "1 Kings 4:10"
+    ],
+    [
+      "CourtAbinadab",
+      "parent_of",
+      "CourtSolomonsOfficerInDorHusbandOfTaphath",
+      "1 Kings 4:11"
+    ],
+    [
+      "Solomon",
+      "parent_of",
+      "CourtTaphath",
+      "1 Kings 4:11"
+    ],
+    [
+      "CourtSolomonsOfficerInDorHusbandOfTaphath",
+      "spouse_of",
+      "CourtTaphath",
+      "1 Kings 4:11"
+    ],
+    [
+      "CourtAhilud1Kings412",
+      "parent_of",
+      "CourtBaana1Kings412",
+      "1 Kings 4:12"
+    ],
+    [
+      "CourtGeber1Kings413",
+      "parent_of",
+      "CourtSolomonsOfficerInRamothgileadSonOfGeber",
+      "1 Kings 4:13"
+    ],
+    [
+      "CourtIddo1Kings414",
+      "parent_of",
+      "CourtAhinadab",
+      "1 Kings 4:14"
+    ],
+    [
+      "Solomon",
+      "parent_of",
+      "CourtBasmath",
+      "1 Kings 4:15"
+    ],
+    [
+      "CourtAhimaaz1Kings415",
+      "spouse_of",
+      "CourtBasmath",
+      "1 Kings 4:15"
+    ],
+    [
+      "CourtHushai",
+      "parent_of",
+      "CourtBaanah1Kings416",
+      "1 Kings 4:16"
+    ],
+    [
+      "CourtParuah",
+      "parent_of",
+      "CourtJehoshaphat1Kings417",
+      "1 Kings 4:17"
+    ],
+    [
+      "CourtElah1Kings418",
+      "parent_of",
+      "CourtShimei1Kings418",
+      "1 Kings 4:18"
+    ],
+    [
+      "CourtUri1Kings419",
+      "parent_of",
+      "CourtGeber1Kings419",
+      "1 Kings 4:19"
+    ],
+    [
+      "Solomon",
+      "compared_in_wisdom_to",
+      "EthanWiseC",
+      "1 Kings 4:31"
+    ],
+    [
+      "Solomon",
+      "compared_in_wisdom_to",
+      "HemanWiseC",
+      "1 Kings 4:31"
+    ],
+    [
+      "Solomon",
+      "compared_in_wisdom_to",
+      "DardaWise",
+      "1 Kings 4:31"
+    ],
+    [
+      "CourtElihoreph",
+      "sibling_of",
+      "CourtAhiah1Kings43",
+      "1 Kings 4:3"
+    ],
+    [
+      "RunnerJonathan",
+      "reported_to",
+      "Adonijah",
+      "1 Kings 1:42-48"
+    ],
+    [
+      "Adonijah",
+      "sibling_of",
+      "Solomon",
+      "1 Kings 1:10"
+    ],
+    [
+      "David",
+      "swore_to",
+      "Bathsheba",
+      "1 Kings 1:29-30"
+    ],
+    [
+      "David",
+      "appointed",
+      "Solomon",
+      "1 Kings 1:35"
+    ],
+    [
+      "Solomon",
+      "bowed_to",
+      "Bathsheba",
+      "1 Kings 2:19"
+    ],
+    [
+      "Benaiah",
+      "reported_to",
+      "Solomon",
+      "1 Kings 2:30"
+    ],
+    [
+      "Solomon",
+      "commanded",
+      "Benaiah",
+      "1 Kings 2:46"
+    ],
+    [
+      "Abiathar",
+      "listed_with",
+      "Zadok",
+      "1 Kings 4:4"
+    ],
+    [
+      "CourtAzariahSonOfZadok",
+      "described_as_son_of",
+      "Zadok",
+      "1 Kings 4:2"
+    ],
+    [
+      "Hiram",
+      "loved",
+      "David",
+      "1 Kings 5:1"
+    ],
+    [
+      "Hiram",
+      "sent_messengers_to",
+      "Solomon",
+      "1 Kings 5:1"
+    ],
+    [
+      "Solomon",
+      "requested_timber_from",
+      "Hiram",
+      "1 Kings 5:6"
+    ],
+    [
+      "Hiram",
+      "supplied",
+      "Solomon",
+      "1 Kings 5:10"
+    ],
+    [
+      "Solomon",
+      "supplied",
+      "Hiram",
+      "1 Kings 5:11"
+    ],
+    [
+      "Hiram",
+      "allied_with",
+      "Solomon",
+      "1 Kings 5:12"
+    ],
+    [
+      "Solomon",
+      "appointed",
+      "Adoniram",
+      "1 Kings 5:13-14"
     ]
   ],
   "scene_reviews": {
