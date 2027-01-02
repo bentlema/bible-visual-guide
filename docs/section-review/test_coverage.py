@@ -11,6 +11,27 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_pastoral_letters_cast(self):
+        def cast(book, span):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(span + " ")]
+            return set(row.split(" | ")[0].split()[1:])
+        def description(book, span):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(span + " ")]
+            return row.split(" | ")[1]
+        self.assertIn("alternatives", description("titus", "3:12-15"))
+        self.assertIn("grandmother", description("2-timothy", "1:3-7"))
+        self.assertIn("mother", description("2-timothy", "1:3-7"))
+        self.assertEqual(cast("2-timothy", "1:3-7"), {
+            "LoisTimothysGrandmotherTiTwo0", "EuniceTimothysMotherTiTwo1",
+            "TimothyOfLystraAc53", "PaulOfTarsusAc21"})
+        self.assertTrue({"ArtemasNamedWithTit1", "TychicusOfAsiaAc87"} <= cast("titus", "3:12-15"))
+        self.assertNotIn("AlexanderTheCoppersmithTiTwo10", cast("1-timothy", "1:18-20"))
+        self.assertEqual(cast("philemon", "1:12-16"), {
+            "PaulOfTarsusAc21", "OnesimusCommendedToCol1", "PhilemonFellowLabourerPhm0"})
+
+
     def test_letter_messengers_and_uncertain_names(self):
         def cast(book, span):
             rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -2200,6 +2221,50 @@ class CanonTests(unittest.TestCase):
             ["2 Thessalonians 3:16-18","parallel","Colossians 4:17-18"],
             ["Colossians 4:12-14","recalls","Colossians 1:3-8"],
             ["1 Thessalonians 3:1-5","route","Acts 17:10-15"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["1 Timothy 1:3-7","continues","1 Timothy 1:1-2"],
+            ["1 Timothy 1:8-11","continues","1 Timothy 1:3-7"],
+            ["1 Timothy 1:12-17","continues","1 Timothy 1:8-11"],
+            ["1 Timothy 1:18-20","continues","1 Timothy 1:12-17"],
+            ["1 Timothy 2:8-10","continues","1 Timothy 2:1-7"],
+            ["1 Timothy 2:11-15","continues","1 Timothy 2:8-10"],
+            ["1 Timothy 3:8-13","continues","1 Timothy 3:1-7"],
+            ["1 Timothy 3:14-16","continues","1 Timothy 3:8-13"],
+            ["1 Timothy 4:6-10","continues","1 Timothy 4:1-5"],
+            ["1 Timothy 4:11-16","continues","1 Timothy 4:6-10"],
+            ["1 Timothy 5:3-8","continues","1 Timothy 5:1-2"],
+            ["1 Timothy 5:9-10","continues","1 Timothy 5:3-8"],
+            ["1 Timothy 5:11-16","continues","1 Timothy 5:9-10"],
+            ["1 Timothy 5:21-25","continues","1 Timothy 5:17-20"],
+            ["1 Timothy 6:6-10","continues","1 Timothy 6:3-5"],
+            ["1 Timothy 6:11-16","continues","1 Timothy 6:6-10"],
+            ["1 Timothy 6:17-19","continues","1 Timothy 6:11-16"],
+            ["1 Timothy 6:20-21","continues","1 Timothy 6:17-19"],
+            ["2 Timothy 1:3-7","continues","2 Timothy 1:1-2"],
+            ["2 Timothy 1:8-12","continues","2 Timothy 1:3-7"],
+            ["2 Timothy 1:13-14","continues","2 Timothy 1:8-12"],
+            ["2 Timothy 1:15-18","continues","2 Timothy 1:13-14"],
+            ["2 Timothy 2:1-2","continues","2 Timothy 1:15-18"],
+            ["2 Timothy 2:8-13","continues","2 Timothy 2:3-7"],
+            ["2 Timothy 2:14-19","continues","2 Timothy 2:8-13"],
+            ["2 Timothy 2:20-22","continues","2 Timothy 2:14-19"],
+            ["2 Timothy 2:23-26","continues","2 Timothy 2:20-22"],
+            ["2 Timothy 3:6-9","continues","2 Timothy 3:1-5"],
+            ["2 Timothy 3:10-13","continues","2 Timothy 3:6-9"],
+            ["2 Timothy 3:14-17","continues","2 Timothy 3:10-13"],
+            ["2 Timothy 4:1-5","continues","2 Timothy 3:14-17"],
+            ["2 Timothy 4:6-8","continues","2 Timothy 4:1-5"],
+            ["Titus 1:5-9","continues","Titus 1:1-4"],
+            ["Titus 1:10-16","continues","Titus 1:5-9"],
+            ["Titus 2:1-5","continues","Titus 1:10-16"],
+            ["Titus 2:6-10","continues","Titus 2:1-5"],
+            ["Titus 2:11-15","continues","Titus 2:6-10"],
+            ["Titus 3:4-8","continues","Titus 3:1-3"],
+            ["Titus 3:9-11","continues","Titus 3:4-8"],
+            ["2 Timothy 1:3-7","parallel","1 Timothy 4:11-16"],
+            ["Titus 3:9-11","parallel","1 Timothy 1:3-7"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
