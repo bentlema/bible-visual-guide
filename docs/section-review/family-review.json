@@ -4739,7 +4739,12 @@
     "CourtAmon1Kings2226": "1-kings/amon-1-kings-22-26",
     "CourtJoash1Kings2226": "1-kings/joash-1-kings-22-26",
     "CourtShilhi": "1-kings/shilhi",
-    "CourtAzubah1Kings2242": "1-kings/azubah-1-kings-22-42"
+    "CourtAzubah1Kings2242": "1-kings/azubah-1-kings-22-42",
+    "KingsTheEldestSonOfTheKingOfMoabAtTheSiege": "2-kings/the-eldest-son-of-the-king-of-moab-at-the-siege",
+    "KingsTheHusbandOfTheWidowWithTheOil": "2-kings/the-husband-of-the-widow-with-the-oil",
+    "KingsTheFirstMothersSonInTheSiegeAccount": "2-kings/the-first-mothers-son-in-the-siege-account",
+    "KingsTheMotherWhoHidHerSonDuringTheSiegeOfSamaria": "2-kings/the-mother-who-hid-her-son-during-the-siege-of-samaria",
+    "KingsTheSecondMothersSonInTheSiegeAccount": "2-kings/the-second-mothers-son-in-the-siege-account"
   },
   "columns": [
     "subject",
@@ -9019,6 +9024,378 @@
       "answered",
       "Elisha",
       "2 Kings 2:10"
+    ],
+    [
+      "Ahab",
+      "parent_of",
+      "JoramNorth",
+      "2 Kings 3:1"
+    ],
+    [
+      "Mesha",
+      "opposed",
+      "JoramNorth",
+      "2 Kings 3:5-7"
+    ],
+    [
+      "JoramNorth",
+      "allied_with",
+      "JehoshaphatKing",
+      "2 Kings 3:7-9"
+    ],
+    [
+      "JoramNorth",
+      "allied_with",
+      "EdomKing",
+      "2 Kings 3:7-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "allied_with",
+      "EdomKing",
+      "2 Kings 3:9"
+    ],
+    [
+      "KingsServant",
+      "served",
+      "JoramNorth",
+      "2 Kings 3:11"
+    ],
+    [
+      "KingsServant",
+      "recommended",
+      "Elisha",
+      "2 Kings 3:11"
+    ],
+    [
+      "JoramNorth",
+      "consulted",
+      "Elisha",
+      "2 Kings 3:12-14"
+    ],
+    [
+      "JehoshaphatKing",
+      "consulted",
+      "Elisha",
+      "2 Kings 3:12-14"
+    ],
+    [
+      "EdomKing",
+      "consulted",
+      "Elisha",
+      "2 Kings 3:12-14"
+    ],
+    [
+      "Elisha",
+      "summoned",
+      "Minstrel",
+      "2 Kings 3:15"
+    ],
+    [
+      "Mesha",
+      "fought_against",
+      "EdomKing",
+      "2 Kings 3:26"
+    ],
+    [
+      "Mesha",
+      "parent_of",
+      "KingsTheEldestSonOfTheKingOfMoabAtTheSiege",
+      "2 Kings 3:27"
+    ],
+    [
+      "OilWidow",
+      "spouse_of",
+      "KingsTheHusbandOfTheWidowWithTheOil",
+      "2 Kings 4:1"
+    ],
+    [
+      "OilWidow",
+      "petitioned",
+      "Elisha",
+      "2 Kings 4:1"
+    ],
+    [
+      "OilWidow",
+      "parent_of",
+      "OilSon",
+      "2 Kings 4:1-6"
+    ],
+    [
+      "Elisha",
+      "instructed",
+      "OilWidow",
+      "2 Kings 4:2-7"
+    ],
+    [
+      "OilSon",
+      "reported_to",
+      "OilWidow",
+      "2 Kings 4:6"
+    ],
+    [
+      "ShunemWoman",
+      "hosted",
+      "Elisha",
+      "2 Kings 4:8-11"
+    ],
+    [
+      "ShunemHusband",
+      "hosted",
+      "Elisha",
+      "2 Kings 4:8-11"
+    ],
+    [
+      "ShunemWoman",
+      "spouse_of",
+      "ShunemHusband",
+      "2 Kings 4:9"
+    ],
+    [
+      "Gehazi",
+      "served",
+      "Elisha",
+      "2 Kings 4:12"
+    ],
+    [
+      "Gehazi",
+      "advised",
+      "Elisha",
+      "2 Kings 4:14"
+    ],
+    [
+      "ShunemWoman",
+      "parent_of",
+      "ShunemBoy",
+      "2 Kings 4:17-19"
+    ],
+    [
+      "ShunemHusband",
+      "parent_of",
+      "ShunemBoy",
+      "2 Kings 4:17-19"
+    ],
+    [
+      "ShunemHusband",
+      "instructed",
+      "Carrier",
+      "2 Kings 4:19"
+    ],
+    [
+      "Carrier",
+      "carried_to_mother",
+      "ShunemBoy",
+      "2 Kings 4:19-20"
+    ],
+    [
+      "ShunemWoman",
+      "petitioned",
+      "Elisha",
+      "2 Kings 4:25-28"
+    ],
+    [
+      "Elisha",
+      "instructed",
+      "Gehazi",
+      "2 Kings 4:29"
+    ],
+    [
+      "Elisha",
+      "restored_to_life",
+      "ShunemBoy",
+      "2 Kings 4:32-36"
+    ],
+    [
+      "GourdGatherer",
+      "gathered_for_company_of",
+      "Elisha",
+      "2 Kings 4:38-40"
+    ],
+    [
+      "BreadBearer",
+      "supplied",
+      "Elisha",
+      "2 Kings 4:42"
+    ],
+    [
+      "CaptiveGirl",
+      "maid_of",
+      "NaamanWife",
+      "2 Kings 5:2-3"
+    ],
+    [
+      "Naaman",
+      "spouse_of",
+      "NaamanWife",
+      "2 Kings 5:2"
+    ],
+    [
+      "Naaman",
+      "consulted",
+      "Elisha",
+      "2 Kings 5:9-14"
+    ],
+    [
+      "Elisha",
+      "encountered",
+      "Naaman",
+      "2 Kings 5:15-19"
+    ],
+    [
+      "Gehazi",
+      "deceived",
+      "Naaman",
+      "2 Kings 5:20-24"
+    ],
+    [
+      "Gehazi",
+      "lied_to",
+      "Elisha",
+      "2 Kings 5:25"
+    ],
+    [
+      "OilSon",
+      "assisted",
+      "OilWidow",
+      "2 Kings 4:5"
+    ],
+    [
+      "OilOther",
+      "assisted",
+      "OilWidow",
+      "2 Kings 4:5"
+    ],
+    [
+      "Elisha",
+      "assisted",
+      "AxeBorrower",
+      "2 Kings 6:5-7"
+    ],
+    [
+      "SyrianInformant",
+      "spoke_about",
+      "Elisha",
+      "2 Kings 6:12"
+    ],
+    [
+      "DothanServant",
+      "served",
+      "Elisha",
+      "2 Kings 6:15-17"
+    ],
+    [
+      "Elisha",
+      "prayed_for",
+      "DothanServant",
+      "2 Kings 6:17"
+    ],
+    [
+      "SiegeMother",
+      "reported_parent_of",
+      "KingsTheFirstMothersSonInTheSiegeAccount",
+      "2 Kings 6:28-29"
+    ],
+    [
+      "KingsTheMotherWhoHidHerSonDuringTheSiegeOfSamaria",
+      "reported_parent_of",
+      "KingsTheSecondMothersSonInTheSiegeAccount",
+      "2 Kings 6:28-29"
+    ],
+    [
+      "SiegeMother",
+      "accused",
+      "KingsTheMotherWhoHidHerSonDuringTheSiegeOfSamaria",
+      "2 Kings 6:28-29"
+    ],
+    [
+      "SiegeMessenger",
+      "dispatched_to",
+      "Elisha",
+      "2 Kings 6:32-33"
+    ],
+    [
+      "GateLord",
+      "questioned",
+      "Elisha",
+      "2 Kings 7:2"
+    ],
+    [
+      "JoramNorth",
+      "invited",
+      "JehoshaphatKing",
+      "2 Kings 3:7"
+    ],
+    [
+      "Elisha",
+      "respected",
+      "JehoshaphatKing",
+      "2 Kings 3:14"
+    ],
+    [
+      "Elisha",
+      "prophesied_to",
+      "ShunemWoman",
+      "2 Kings 4:16"
+    ],
+    [
+      "ShunemWoman",
+      "requested_help_from",
+      "ShunemHusband",
+      "2 Kings 4:22"
+    ],
+    [
+      "Gehazi",
+      "reported_to",
+      "Elisha",
+      "2 Kings 4:31"
+    ],
+    [
+      "Elisha",
+      "prayed_for",
+      "ShunemBoy",
+      "2 Kings 4:33"
+    ],
+    [
+      "CaptiveGirl",
+      "spoke_to",
+      "NaamanWife",
+      "2 Kings 5:3"
+    ],
+    [
+      "Naaman",
+      "offered_gift_to",
+      "Elisha",
+      "2 Kings 5:15"
+    ],
+    [
+      "Elisha",
+      "refused_gift_from",
+      "Naaman",
+      "2 Kings 5:16"
+    ],
+    [
+      "Naaman",
+      "gave_gifts_to",
+      "Gehazi",
+      "2 Kings 5:23"
+    ],
+    [
+      "Elisha",
+      "questioned",
+      "Gehazi",
+      "2 Kings 5:25"
+    ],
+    [
+      "DothanServant",
+      "questioned",
+      "Elisha",
+      "2 Kings 6:15"
+    ],
+    [
+      "Elisha",
+      "warned",
+      "GateLord",
+      "2 Kings 7:2"
     ]
   ],
   "scene_reviews": {
