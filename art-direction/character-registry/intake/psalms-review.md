@@ -837,4 +837,37 @@ Read all 176 verses. Preserve the KJV headings and eight verses per stanza. Keep
 | 119:161–168 SCHIN | Awe belongs to the word. The spoil is a comparison. |
 | 119:169–176 TAU | Leave the request to be sought open at the final verse. |
 
-Verified all 2,135 verses in 346 sections through Psalm 119. Next review Psalm 120. Formal inventory intake remains at 2 Samuel 1.
+Verified all 2,135 verses in 346 sections through Psalm 119.
+
+## Psalms 120–134 · Songs of degrees
+
+Read 101 verses in all fifteen songs, including each heading. Four name David and one reads “for Solomon.” Preserve the collective voices and keep the songs independent of any proposed festival itinerary.
+
+| Section | Decision |
+|---|---|
+| 120:1–7 | Keep the KJV spelling Mesech. The two names supply no travel itinerary. |
+| 121:1–4 | Mark the shift from my to thy without assigning speakers. |
+| 121:5–8 | Use daylight and moonlight to span the promise. |
+| 122:1–5 | David heading. Keep the anticipated arrival and the dynastic seats distinct. |
+| 122:6–9 | Give both reasons for seeking the city’s good. |
+| 123:1–4 | Keep both household comparisons and leave their participants unnamed. |
+| 124:1–5 | David heading. The inundation is conditional. |
+| 124:6–8 | Retain the change of image and the confession shared with Psalm 121. |
+| 125:1–5 | Distinguish the mountain’s stability from the surrounding range. |
+| 126:1–3 | No ruler or date is supplied. |
+| 126:4–6 | Separate remembered joy from renewed petition. |
+| 127:1–2 | For Solomon supplies no occupation or authorship claim. Record the watchman as a provisional study. |
+| 127:3–5 | Keep the encounter verbal. |
+| 128:1–6 | A representative household gives no named family edges. |
+| 129:1–4 | Israel speaks collectively. |
+| 129:5–8 | Keep the final greeting unspoken. |
+| 130:1–4 | The depths have no specified location. |
+| 130:5–8 | Leave the watchers’ duties open. |
+| 131:1–3 | David heading. The child supplies a simile, with no maternal identification. |
+| 132:1–5 | David is remembered here. The heading names no author. |
+| 132:6–10 | Preserve the two place descriptions without adding a route or naming the anointed. |
+| 132:11–18 | Distinguish the oath from the conditional succession clause. Retain the Acts 2 connection. |
+| 133:1–3 | David heading. Aaron illustrates unity without a shared historical meeting. |
+| 134:1–3 | The text leaves the servants’ specific offices open. |
+
+Verified all 2,236 verses in 370 sections through Psalm 134. Next review Psalm 135. Formal inventory intake remains at 2 Samuel 1.

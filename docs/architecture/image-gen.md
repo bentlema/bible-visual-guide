@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review the fifteen Songs of degrees and distinguish the vows in Psalm 132 · January 1, 2027
+
+Reviewed 101 verses in 24 sections and added 33 links and a provisional city watchman prompt. Verified 2,236 verses in 370 sections through Psalm 134, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Psalm 135. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review all 22 stanzas of Psalm 119 · January 1, 2027
 
 Reviewed 176 verses and verified the KJV headings in order. Added 21 transitions and 15 parallels. Verified 2,135 verses in 346 sections through Psalm 119, link targets, unique pairs and unchanged cast. Added a stanza regression test. Local Python execution unavailable while offline. Continue at Psalm 120. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

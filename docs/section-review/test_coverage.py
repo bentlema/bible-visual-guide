@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_songs_of_degrees_vows_and_anointing(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Psalms 132:1-5", "parallel", "2 Samuel 7:1-3"], links)
+        self.assertIn(["Psalms 132:11-18", "recalls", "2 Samuel 7:4-17"], links)
+        self.assertIn(["Acts 2:22-36", "recalls", "Psalms 132:11-18"], links)
+        self.assertIn(["Psalms 133:1-3", "parallel", "Leviticus 8:10-13"], links)
+
     def test_psalm_119_stanzas_in_order(self):
         lines = (review.HERE / "psalms.txt").read_text(encoding="utf8").splitlines()
         rows = [line.split(" | ") for line in lines if line.startswith("119:")]
