@@ -11,6 +11,20 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_warning_and_return(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for runner in ("RunnerJonathan", "Ahimaaz"):
+            self.assertIn(("Newswoman", "informed", runner), edges)
+            self.assertIn(("WellWoman", "concealed", runner), edges)
+            self.assertIn((runner, "warned", "David"), edges)
+        self.assertIn(("SisterAbigail", "parent_of", "Amasa"), edges)
+        self.assertNotIn(("Abigail", "parent_of", "Amasa"), edges)
+        self.assertIn(("Barzillai", "recommended", "Chimham"), edges)
+        self.assertNotIn(("Barzillai", "parent_of", "Chimham"), edges)
+        self.assertIn(("MephJonathan", "accused", "Ziba"), edges)
+        self.assertNotIn(("Saul", "parent_of", "MephJonathan"), edges)
+
     def test_tekoah_and_the_two_tamars(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
