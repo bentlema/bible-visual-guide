@@ -11,6 +11,29 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_assyrian_succession_and_isaiah_delegation(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for son in ("AdramIsa", "ShareIsa", "Esarhaddon"):
+            self.assertIn(("Sennacherib", "parent_of", son), edges)
+        self.assertIn(("Esarhaddon", "succeeded", "Sennacherib"), edges)
+        self.assertNotIn(("Esarhaddon", "killed", "Sennacherib"), edges)
+        for officer in ("EliakimHouse", "Shebna"):
+            self.assertIn((officer, "consulted", "Isaiah"), edges)
+        self.assertNotIn(("Joah", "consulted", "Isaiah"), edges)
+
+    def test_hezekiah_family_and_assyrian_envoys(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertNotEqual(data["people"]["ZachariahAbi"], data["people"]["ZachariahKing"])
+        self.assertIn(("ZachariahAbi", "parent_of", "KingsAbi"), edges)
+        self.assertIn(("KingsAbi", "parent_of", "Hezekiah"), edges)
+        for envoy in ("KingsTartan", "KingsRabsaris", "Rabshakeh"):
+            self.assertIn(("Sennacherib", "sent", envoy), edges)
+        for official in ("EliakimHouse", "Shebna", "Joah"):
+            self.assertIn((official, "petitioned", "Rabshakeh"), edges)
+            self.assertIn((official, "reported_to", "Hezekiah"), edges)
+
     def test_ahaz_petition_and_family(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

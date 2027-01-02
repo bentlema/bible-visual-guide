@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Separate the fall of Samaria from the threat to Jerusalem in 2 Kings 17–20 · January 1, 2027
+
+Reviewed 136 verses and revised 19 drafts. Added 43 proposed relationships (936 total) and 20 reader links (3,759 across 2,618 anchors). Keep the final conqueror unnamed, distinguish the two delegations and separate the Assyrian succession from the attack. All 168 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace the two kings named Joash and the appeal of Ahaz in 2 Kings 13–16 · January 1, 2027
 
 Reviewed 112 verses and revised 21 drafts. Added 52 proposed relationships (893 total) and 42 reader links (3,739 across 2,611 anchors). Preserve the grandfather readings in 2 Kings 14:13 and 2 Chronicles 25:23. Keep the appeal of Ahaz distinct from genealogy. All 166 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
