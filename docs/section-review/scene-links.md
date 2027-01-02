@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,562 reviewed section anchors with 5,815 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,583 reviewed section anchors with 5,847 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1063,3 +1063,7 @@ Read 25:1 beside 1 Kings 4:32 and 2 Kings 18:1 for the two royal contexts. Compa
 ## Proverbs 28–31
 
 Compare the confession in 28:13 with Psalm 32:5 and the poor person’s cause in 29:14 with Lemuel’s instruction. The meeting in 29:13 changes the pair in 22:2. Read 30:5–6 alongside Psalm 18:30 and Deuteronomy 4:2. Follow the conies into the rocks in Psalm 104:18. The adjacent sections of chapter 31 follow reading order without assigning a common speaker.
+
+## Ecclesiastes 1–4
+
+Read the opening question about profit again at 3:9. Psalm 49:10 connects the mortality of wise and foolish with the transfer of wealth. Compare dust in 3:20 with Genesis 3:19 and the closing words in Ecclesiastes 12:7. The solitary worker in 4:8 leaves unasked a question raised by the preceding reflection on inheritance.

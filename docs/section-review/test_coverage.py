@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ecclesiastes_royal_comparison_and_mortality(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for target in ("1 Kings 3:5-15", "1 Kings 11:40-43"):
+            self.assertIn(["Ecclesiastes 1:12-18", "parallel", target], links)
+        self.assertIn(["Ecclesiastes 3:16-22", "parallel", "Ecclesiastes 12:1-7"], links)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertNotEqual(data["people"]["PreacherEc"], data["people"]["Solomon"])
+
     def test_proverbs_reading_links_and_closing_households(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         linked = {ref for a, _, b in links for ref in (a, b)}
