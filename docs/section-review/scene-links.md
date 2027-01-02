@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,911 reviewed section anchors with 4,369 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,916 reviewed section anchors with 4,385 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -879,3 +879,7 @@ Follow Hanani’s report into the night inspection, compare the gates with the r
 ## Nehemiah 4–6
 
 Trace the watch along the wall and the restitution pledge against the provisions on lending. Follow the open letter back to the earlier accusation. The marriage references lead to Meshullam's two work sites. Follow the completion notice into the appointment of gatekeepers in chapter 7.
+
+## Nehemiah 7–8
+
+Read the earlier roll in order or move across to Ezra 2 at each section. Follow the seventh month into the water gate reading and compare the booths with Leviticus 23 and Ezra 3.

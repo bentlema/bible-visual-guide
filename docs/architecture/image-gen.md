@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Compare the return registers and trace the water gate reading in Nehemiah 7–8 · January 1, 2027
+
+Reviewed 91 verses across 13 sections. Added 12 provisional portrait prompts, one Hilkiah identity hold, 34 relationships and 16 scene links for 3,288 relationships and 4,385 links across 2,916 sections. All 203 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace the watch, restitution and Tobiah’s family in Nehemiah 4–6 · January 1, 2027
 
 Reviewed 61 verses across 12 sections. Added 20 relationships and 25 scene links for 3,254 relationships and 4,369 links across 2,911 sections. Preserved both marriages without inferring Johanan’s mother. All 202 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 7. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

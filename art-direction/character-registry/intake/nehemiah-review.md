@@ -71,4 +71,31 @@ Read all 19 verses.
 | 15–16 | Date the wall's completion to Elul 25 after 52 days. Chapter 3 describes doors in individual work assignments. Keep 6:1 and 7:1 as separate notices concerning the doors without supplying an installation calendar. |
 | 17–19 | Arah → Shechaniah → unnamed daughter married to Tobiah. Tobiah's son Johanan married the daughter of Meshullam son of Berechiah (compare 3:4,30). Neither daughter's personal name nor Johanan's mother is given. Keep the nobles' correspondence distinct from the letters intended to intimidate Nehemiah. |
 
-Next review Nehemiah 7 alongside Ezra 2.
+## Chapter 7 · Gates and the earlier register
+
+Read all 73 verses with the eight linked sections of Ezra 2.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Hanani and Hananiah receive charge together. The watch instructions include the heat of the sun and responsibility opposite each home. |
+| 5–7 | Distinguish the governor reading the record from the earlier Nehemiah. Twelve leaders appear here, eleven in Ezra. Keep Nahamani. Compare Azariah, Raamiah, Mispereth and Nehum with Seraiah, Reelaiah, Mispar and Rehum without forcing equivalence. |
+| 8–25 | Arah has 652 here against 775 in Ezra. Azgad has 2,322 against 1,222. Preserve Hashum before Bezai and the counts 328 and 324 respectively. |
+| 26–38 | Bethlehem and Netophah together have 188 here against 123 and 56 separately in Ezra. Bethel and Ai have 123 against 223. Preserve both Elam entries of 1,254. |
+| 39–45 | The four priestly entries total 4,289. Record 74 Levites, 148 singers and 138 porters. Ezra gives 128 singers and 139 porters. |
+| 46–60 | The two service groups share a total of 392. Keep the Giddel entries under their respective headings. |
+| 61–65 | Keep the 642 distinct from the priestly inquiry. Ezra gives 652. The marriage explains the Barzillai name. The title Tirshatha in the earlier register does not establish the personal identity given in 8:9. |
+| 66–69 | Both books give 42,360 and an additional 7,337 servants. Preserve 245 singers here against 200 in Ezra. The 245 mules are an independent count. |
+| 70–73 | Preserve the three donor groups. Their recorded gifts sum to 41,000 drams of gold, 4,200 pounds of silver, 50 basons and 597 garments. Retain Ezra's account separately. |
+
+## Chapter 8 · Reading and explanation
+
+Read all 18 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Preserve the six names on Ezra's right and seven on his left from his perspective. Hold the inventory match between Hilkiah and Ezra's ancestor for review. No patronymic is supplied here. |
+| 7–8 | Keep thirteen named teaching roles and the Levites. Maaseiah occurs in both lists. Distinct provisional entries allow review without deciding if one man served twice. |
+| 9–12 | Here the narrator identifies the Tirshatha as Nehemiah. Leave the singular speaker in verse 10 unnamed. Follow the sending of portions through verse 12. |
+| 13–18 | Separate the second day of study from the feast. Compare Leviticus 23:33–44 and Ezra 3:4. Preserve the comparison with the days of Jeshua son of Nun without claiming that no earlier feast was kept. |
+
+Next review Nehemiah 9 and the covenant names in chapter 10.
