@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,606 reviewed section anchors with 5,908 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,625 reviewed section anchors with 5,931 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1075,3 +1075,7 @@ Compare the vow in 5:4–5 with Deuteronomy 23:21 and the empty hand of 5:15 wit
 ## Ecclesiastes 9–12
 
 The wise man delivers a besieged city in 9:15 while the wise man in Proverbs 21:22 scales a strong city. Compare the shared use of wisdom from opposite sides. Follow the address to youth across 11:9–12:1 and the return of dust to earth alongside Genesis 2:7 and 3:19. Read 12:8 with the opening refrain and 12:14 with the warning about judgment in 11:9.
+
+## Song of Solomon 1–4
+
+Follow the charge in 2:7, 3:5 and 8:4 and compare the separate searches in chapters 3 and 5. Read Solomon’s wedding crown beside the maternal identification in 2 Samuel 12:24 and 1 Kings 2:19. The song count in 1 Kings 4:32 supplies context for 1:1 without identifying the beloved.

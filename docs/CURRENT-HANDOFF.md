@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Song of Solomon 1–4 · The vineyard, the night search and Solomon’s crown · January 1, 2027
+
+Reviewed 61 verses across eleven sections. Added 23 reading links, two evidenced relationships and a provisional vineyard keeper study. Verified verse order, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Song of Solomon 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Ecclesiastes 9–12 · The little city, work under uncertainty and the conclusion · January 1, 2027
 
 Reviewed the final 62 verses in fourteen sections. Added 29 reading links and one relationship through the siege. Verified all 222 verses across 44 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Song of Solomon 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
