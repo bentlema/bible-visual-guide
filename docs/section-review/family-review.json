@@ -4866,6 +4866,26 @@
       ],
       "decision": "A representative of the keepers to whom Solomon let the vineyard. Leave the keeper distinct from the first-person vineyard voices and other unnamed companions. No automatic casting or rendering.",
       "prompt": "One fully clothed adult man with warm brown skin, dark eyes, short wavy hair and a close beard. A plain flax head wrap and faded indigo tunic under an ochre wool mantle. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory paper. No props or lettering. Age, appearance and clothing are artistic choices."
+    },
+    {
+      "id": "isaiah/brother-seeking-a-ruler",
+      "name": "The brother seeking a ruler",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 3:6"
+      ],
+      "decision": "Unnamed role within the prophetic exchange. No named historical identification, automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with a narrow jaw, dark brown eyes, short curls and a close beard. Ochre wool mantle over a cream linen tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory paper. No text or props. Age, appearance and dress are artistic choices."
+    },
+    {
+      "id": "isaiah/brother-refusing-rule",
+      "name": "The brother refusing rule",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 3:6-7"
+      ],
+      "decision": "Unnamed role within the prophetic exchange. No named historical identification, automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with a broad jaw, dark brown eyes, thick curls and a dark beard touched with grey. Faded olive cloak over an undyed linen tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory paper. No text or props. Age, appearance and dress are artistic choices."
     }
   ],
   "people": {
@@ -8375,7 +8395,9 @@
     "GuidePsalm55": "psalms/guide-55",
     "CopyistPr": "proverbs/one-of-hezekiahs-copyists",
     "KeeperSong": "song-of-solomon/vineyard-keeper-voice-1",
-    "TenantSong": "song-of-solomon/keeper-at-baalhamon"
+    "TenantSong": "song-of-solomon/keeper-at-baalhamon",
+    "PetitionerIsa": "isaiah/brother-seeking-a-ruler",
+    "RefuserIsa": "isaiah/brother-refusing-rule"
   },
   "columns": [
     "subject",
@@ -30763,6 +30785,42 @@
       "leased_vineyard_from",
       "Solomon",
       "Song of Solomon 8:11"
+    ],
+    [
+      "PetitionerIsa",
+      "sibling_of",
+      "RefuserIsa",
+      "Isaiah 3:6"
+    ],
+    [
+      "PetitionerIsa",
+      "addressed",
+      "RefuserIsa",
+      "Isaiah 3:6"
+    ],
+    [
+      "Isaiah",
+      "saw_vision_during_reign_of",
+      "UzziahAdult",
+      "Isaiah 1:1"
+    ],
+    [
+      "Isaiah",
+      "saw_vision_during_reign_of",
+      "JothamKing",
+      "Isaiah 1:1"
+    ],
+    [
+      "Isaiah",
+      "saw_vision_during_reign_of",
+      "Ahaz",
+      "Isaiah 1:1"
+    ],
+    [
+      "Isaiah",
+      "saw_vision_during_reign_of",
+      "Hezekiah",
+      "Isaiah 1:1"
     ]
   ],
   "scene_reviews": {

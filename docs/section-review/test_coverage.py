@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_isaiah_opening_reigns_and_brothers(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        kings = {b for a, rel, b, ref in data["links"] if a == "Isaiah"
+                 and rel == "saw_vision_during_reign_of" and ref == "Isaiah 1:1"}
+        self.assertEqual(kings, {"UzziahAdult", "JothamKing", "Ahaz", "Hezekiah"})
+        self.assertIn(["PetitionerIsa", "sibling_of", "RefuserIsa", "Isaiah 3:6"], data["links"])
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Micah 4:1-5", "parallel", "Isaiah 2:1-5"], links)
+        self.assertIn(["Isaiah 2:1-5", "parallel", "Joel 3:9-16"], links)
+
     def test_song_complete_links_and_keeper(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         linked = {ref for a, _, b in links for ref in (a, b)}
