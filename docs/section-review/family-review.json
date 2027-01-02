@@ -22708,6 +22708,36 @@
       "descended_from",
       "GershonGeRoll",
       "1 Chronicles 29:8"
+    ],
+    [
+      "ChrExodusHurGrandfatherOfBezaleel",
+      "parent_of",
+      "ExodusUriFatherOfBezaleelRoster",
+      "2 Chronicles 1:5"
+    ],
+    [
+      "ExodusUriFatherOfBezaleelRoster",
+      "parent_of",
+      "BezaleelEx",
+      "2 Chronicles 1:5"
+    ],
+    [
+      "Hiram",
+      "replied_to",
+      "Solomon",
+      "2 Chronicles 2:11-12"
+    ],
+    [
+      "Hiram",
+      "sent",
+      "HiramSmith",
+      "2 Chronicles 2:11-14"
+    ],
+    [
+      "Solomon",
+      "requested_artisan_from",
+      "Hiram",
+      "2 Chronicles 2:7"
     ]
   ],
   "scene_reviews": {
