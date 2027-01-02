@@ -631,4 +631,40 @@ Read all 18 and 52 verses respectively. Compare 1 Kings 4:31, 1 Chronicles 2:6, 
 | 89:38–45 | Leave the fallen crown undated. Compare the breached hedge in 80:12. |
 | 89:46–52 | Distinguish the lament from the blessing at verse 52, which closes Book III. |
 
-Verified all 1,439 verses in 250 sections through Psalm 89. Next review Psalm 90. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,439 verses in 250 sections through Psalm 89.
+
+## Psalms 90–91 · Numbering days and trusting in refuge
+
+Read all 17 and 16 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 90:1–6 | The heading identifies Moses. Compare the thousand years and the night watch with 2 Peter 3:8. Keep the time comparisons within each passage. |
+| 90:7–12 | Seventy or eighty years describes the span in the prayer. Deuteronomy 34:7 gives Moses’ age at death as 120. Preserve both without deriving a portrait age from the prayer. |
+| 90:13–17 | Let morning mercy answer the fading grass of evening. Preserve the repeated appeal about the work of human hands. |
+| 91:1–8 | No heading names a speaker. Leave the preceding attribution to Moses with Psalm 90. Hold the contrast between danger and shelter through night and day. |
+| 91:9–16 | Matthew 4:6 and Luke 4:10–11 cite verses 11–12 in the temptation narrative. Luke includes “to keep thee” and the psalm continues “in all thy ways”. Jesus answers with the prohibition of testing God in Deuteronomy 6:16. Keep the temple setting in the Gospels. Mark the first-person promise beginning at verse 14. |
+
+## Psalms 92–94 · Sabbath praise, kingship and justice
+
+Read all 15, 5 and 23 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 92:1–9 | The heading specifies the sabbath day without identifying a singer. Compare the wicked flourishing like grass with 37:2. |
+| 92:10–15 | Retain the KJV unicorn comparison. Contrast the enduring fruit of the righteous with the grass in verse 7. No elderly individual is named. |
+| 93:1–5 | Preserve the threefold rising of the floods in verse 3. Compare 29:10 and 89:9 without assigning a particular historical flood. |
+| 94:1–7 | Attribute the claim that God cannot see to the oppressors. Compare 10:11. |
+| 94:8–15 | The ear and eye answer the boast. Keep “thoughts of man” in 94:11 and “thoughts of the wise” in 1 Corinthians 3:20. |
+| 94:16–23 | Follow the personal testimony of a slipping foot into the public complaint against injustice framed by law. Compare 73:23 and 82:2–4. |
+
+## Psalm 95 · The invitation and the warning
+
+Read all 11 verses. The KJV psalm has no heading. Hebrews 4:7 explicitly introduces the saying with “in David”. Preserve that witness in the reading links without inventing a heading or placing a singer on screen.
+
+| Section | Decision |
+|---|---|
+| 95:1–7 | The invitation to hear starts at the end of verse 7. Keep it attached to the appeal to worship while also linking the quotation into the next scene. |
+| 95:8–11 | Compare the testing at Exodus 17:7 and the forty years in Numbers 14:26–38. Hebrews 3:7–11 spans both scenes, as do 3:15 and 4:7. Hebrews 3:16–19 and 4:1–5 revisit the generation and the oath about rest. |
+
+Verified all 1,526 verses in 263 sections through Psalm 95. Next review Psalm 96. Formal inventory intake remains at 2 Samuel 1.
