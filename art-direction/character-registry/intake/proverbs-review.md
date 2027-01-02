@@ -124,4 +124,25 @@ Read all 33, 28 and 24 verses respectively. Keep the proverbs about gifts separa
 | 18:9–15 | Brother in verse 9 is a comparison. Keep the wealthy man’s imagined wall distinct from the tower. |
 | 18:16–24 | The neighbour examines the claim in verse 17. No second witness or verdict is specified. |
 
-Verified 525 verses across 66 sections through Proverbs 18. Next review Proverbs 19. Formal inventory intake remains at 2 Samuel 1.
+Verified 525 verses across 66 sections through Proverbs 18.
+
+## Proverbs 19–21 · Witnesses, trade and the cry of the poor
+
+Read all 29, 30 and 31 verses respectively. The repeated false witness warning changes its ending between 19:5 and 19:9. The buyer of 20:14 receives one provisional portrait study across the two moments of his speech. No weights, goods or price are assigned to him.
+
+| Section | Decision |
+|---|---|
+| 19:1–7 | Leave the prince and giver unnamed. The warning in verse 5 ends with no escape. |
+| 19:8–15 | Separate the household comparisons from the sluggard. Compare the dripping in 27:15. |
+| 19:16–23 | Keep the angry man who repeatedly needs rescue separate from the son. |
+| 19:24–29 | Use the KJV bosom in both 19:24 and 26:15. No dish is specified. |
+| 20:1–7 | The one drawing out counsel is a person of understanding. Leave the faithful man question open. |
+| 20:8–15 | Preserve both speeches of the buyer without assigning him the unequal measures. |
+| 20:16–23 | The bread illustrates deceit. Its source is unspecified. Compare the pledge in 27:13. |
+| 20:24–30 | The candle represents the human spirit. Preserve the final verse without staging punishment. |
+| 21:1–8 | The waters illustrate direction. Distinguish haste in verse 5 from lying in verse 6. |
+| 21:9–16 | Keep both cries audible. The gift illustrates the effect on anger without identifying a judge. |
+| 21:17–23 | Distinguish the wilderness comparison from the rooftop in verse 9. |
+| 21:24–31 | Keep the battle prospective. Compare the limits of the horse’s strength in Psalm 33. |
+
+Verified 615 verses across 78 sections through Proverbs 21. Next review Proverbs 22. Formal inventory intake remains at 2 Samuel 1.

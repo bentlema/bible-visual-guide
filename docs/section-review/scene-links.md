@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,523 reviewed section anchors with 5,698 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,534 reviewed section anchors with 5,726 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1047,3 +1047,7 @@ Compare the fountain and snares in 13:14 and 14:27. The road that seems right re
 ## Proverbs 16–18
 
 Compare the weighing of spirits in 16:2 with hearts in 21:2. Follow the fining pot and furnace from 17:3 to 27:21 and the talebearer’s wounds from 18:8 to 26:22. Compare friendship in adversity in 17:17 with the friend closer than a brother in 18:24.
+
+## Proverbs 19–21
+
+Read 19:24 beside 26:15 for the hand hidden in the bosom. Compare the pledge in 20:16 with 27:13, the rooftop in 21:9 with 25:24 and the refusal to hear the poor in 21:13 with the hidden eyes of 28:27. The prepared horse in 21:31 recalls the question of safety in Psalm 33:17.
