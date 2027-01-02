@@ -4410,5 +4410,20 @@
   ["Nehemiah 10:35-39", "recalls", "Numbers 18:21-32"],
   ["Nehemiah 13:10-14", "recalls", "Nehemiah 10:35-39"],
   ["Nehemiah 13:15-18", "recalls", "Nehemiah 10:28-31"],
-  ["Nehemiah 13:28-31", "recalls", "Nehemiah 10:32-34"]
+  ["Nehemiah 13:28-31", "recalls", "Nehemiah 10:32-34"],
+  ["Nehemiah 11:1-2", "recalls", "Nehemiah 7:1-4"],
+  ["Nehemiah 11:3-9", "continues", "Nehemiah 11:1-2"],
+  ["Nehemiah 11:3-9", "recalls", "Nehemiah 7:70-73"],
+  ["Nehemiah 11:10-14", "continues", "Nehemiah 11:3-9"],
+  ["Nehemiah 11:10-14", "parallel", "Nehemiah 7:39-45"],
+  ["Nehemiah 11:15-19", "continues", "Nehemiah 11:10-14"],
+  ["Nehemiah 11:15-19", "recalls", "Nehemiah 7:1-4"],
+  ["Nehemiah 11:20-24", "continues", "Nehemiah 11:15-19"],
+  ["Nehemiah 11:20-24", "recalls", "Nehemiah 3:22-27"],
+  ["Nehemiah 11:20-24", "recalls", "Nehemiah 10:35-39"],
+  ["Nehemiah 11:25-36", "continues", "Nehemiah 11:20-24"],
+  ["Nehemiah 11:25-36", "parallel", "Joshua 15:20-32"],
+  ["Nehemiah 11:25-36", "parallel", "Joshua 15:33-47"],
+  ["Nehemiah 11:25-36", "parallel", "Joshua 18:21-28"],
+  ["Nehemiah 11:25-36", "parallel", "Nehemiah 7:26-38"]
 ]

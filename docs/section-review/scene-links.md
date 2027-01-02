@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,931 reviewed section anchors with 4,412 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,937 reviewed section anchors with 4,427 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -887,3 +887,7 @@ Read the earlier roll in order or move across to Ezra 2 at each section. Follow 
 ## Nehemiah 9–10
 
 Follow the confession into the sealing and the wider oath. Compare the seal lists with the earlier assembly and return register as reading aids. A parallel alone cannot establish identity. Chapter 13 revisits the chambers, Sabbath trade and wood provision.
+
+## Nehemiah 11
+
+Begin with the sparsely occupied city in chapter 7 and follow the resettlement register. The four existing Chronicles comparisons preserve the differing lines and counts. Compare the final settlement list with Joshua’s allotments as geography only.
