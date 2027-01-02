@@ -7,6 +7,25 @@ import guide_intake as producer
 
 
 class IntakeTests(unittest.TestCase):
+    def test_reference_cleanup_handles_both_word_orders_and_keeps_features(self):
+        clean = producer.portrait_expression
+        for original, expected in (
+            ("Quietly attentive, lips just parted.", "Quietly attentive, lips gently closed."),
+            ("His mouth is slightly open in mid-sentence.", "His lips rest together as he listens."),
+            ("a faint gap between the front teeth in a natural smile", "a gentle closed-mouth smile"),
+            ("an irrepressible grin", "a subtle grin"),
+            ("Let his parted lips suggest a measured answer.",
+             "Give him a focused look with relaxed, closed lips."),
+            ("lips slightly parted in the quiet certainty of speech",
+             "lips gently closed in quiet confidence"),
+            ("dry, slightly parted lips", "dry, closed lips"),
+            ("broad smile lines and a parted beard", "broad smile lines and a parted beard"),
+            (producer.FRONT_VIEW, producer.FRONT_VIEW),
+        ):
+            with self.subTest(original=original):
+                self.assertEqual(clean(original), expected)
+                self.assertEqual(clean(expected), expected)
+
     def test_weights_vary_by_individual_and_freeze_on_replay(self):
         pairs = [
             {"role": "mother", "trait": "a narrow nose"},
