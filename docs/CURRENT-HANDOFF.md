@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Psalms 1–8 and distinguish headings from prayers · January 1, 2027
+
+Verified 82 verses in 23 sections. Added 29 scene links and two relationships from the headings of Psalms 3 and 7. David fled from Absalom and sang concerning the words of Cush the Benjamite. All 216 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the Job scene review through chapter 42 · January 1, 2027
 
 Reviewed the final 146 verses in 21 sections. All 1,070 verses match the KJV sequence across 136 sections. Added 12 relationships and 36 scene links, including Job’s intercession and the daughters’ inheritance. All 215 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

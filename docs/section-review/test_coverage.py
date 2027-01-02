@@ -11,6 +11,12 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_headings(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["DavidLater", "fled_from", "Absalom", "Psalms 3:1"], data["links"])
+        self.assertIn(["DavidPsalm", "sang_concerning_words_of", "CushBen", "Psalms 7:1"], data["links"])
+        self.assertEqual(data["people"]["CushBen"], "psalms/cush-psalms-7-1")
+
     def test_job_restoration(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,081 reviewed section anchors with 4,768 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,099 reviewed section anchors with 4,797 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -931,3 +931,7 @@ Follow Elihu’s account of Job’s protest back to chapters 10, 13 and 19. Comp
 ## Job 38–42
 
 Trace the repeated challenge in 38:3 and 40:7 to Job’s response in 42:3–4. Compare the estranged relatives of 19:13–14 with the meal in 42:11. Distinguish the later household from the earlier losses. The closing years invite comparison with Job’s former expectations in 29:18.
+
+## Psalms 1–8
+
+Use continuation within each psalm and parallels between separate prayers. Compare the three beds in Psalms 3, 4 and 6. Follow Psalm 8 from the lights in Genesis 1 to the question in Job 7 and the reading in Hebrews 2. The Psalm 3 heading anchors a specific flight while Psalm 7 leaves Cush’s words unquoted.
