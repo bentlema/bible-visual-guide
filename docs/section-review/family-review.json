@@ -6475,7 +6475,53 @@
     "EzraCaseeliezer18": "ezra/eliezer-ezra-10-18",
     "EzraCasejarib18": "ezra/jarib-ezra-10-18",
     "EzraCasemaaseiah21": "ezra/maaseiah-ezra-10-21",
-    "EzraCaseeliezer23": "ezra/eliezer-ezra-10-23"
+    "EzraCaseeliezer23": "ezra/eliezer-ezra-10-23",
+    "HachaliahN": "nehemiah/hachaliah",
+    "WallImri2": "nehemiah/imri-nehemiah-3-2",
+    "Wallkoz4": "nehemiah/koz",
+    "WallMeshezabeel4": "nehemiah/meshezabeel-nehemiah-3-4",
+    "WallBerechiah4": "nehemiah/berechiah-nehemiah-3-4",
+    "WallBaana4": "nehemiah/baana-nehemiah-3-4",
+    "WallZadok4": "nehemiah/zadok-nehemiah-3-4",
+    "WallPaseah6": "nehemiah/paseah-nehemiah-3-6",
+    "Wallbesodeiah6": "nehemiah/besodeiah",
+    "Wallharhaiah8": "nehemiah/harhaiah",
+    "WallHur9": "nehemiah/hur-nehemiah-3-9",
+    "WallRephaiah9": "nehemiah/rephaiah-nehemiah-3-9",
+    "Wallharumaph10": "nehemiah/harumaph",
+    "WallJedaiah10": "nehemiah/jedaiah-nehemiah-3-10",
+    "WallHashabniah10": "nehemiah/hashabniah-nehemiah-3-10",
+    "WallHattush10": "nehemiah/hattush-nehemiah-3-10",
+    "WallHarim11": "nehemiah/harim-nehemiah-3-11",
+    "WallMalchijah11": "nehemiah/malchijah-nehemiah-3-11",
+    "Wallhalohesh12": "nehemiah/halohesh",
+    "WallRechab14": "nehemiah/rechab-nehemiah-3-14",
+    "Wallazbuk16": "nehemiah/azbuk",
+    "WallBani17": "nehemiah/bani-nehemiah-3-17",
+    "WallRehum17": "nehemiah/rehum-nehemiah-3-17",
+    "WallHenadad18": "nehemiah/henadad-nehemiah-3-18",
+    "Wallbavai18": "nehemiah/bavai",
+    "WallJeshua19": "nehemiah/jeshua-nehemiah-3-19",
+    "WallZabbai20": "nehemiah/zabbai-nehemiah-3-20",
+    "Wallananiah23": "nehemiah/ananiah",
+    "WallMaaseiah23": "nehemiah/maaseiah-nehemiah-3-23",
+    "WallAzariah23": "nehemiah/azariah-nehemiah-3-23",
+    "WallHenadad24": "nehemiah/henadad-nehemiah-3-24",
+    "WallBinnui24": "nehemiah/binnui-nehemiah-3-24",
+    "Walluzai25": "nehemiah/uzai",
+    "WallParosh25": "nehemiah/parosh-nehemiah-3-25",
+    "WallImmer29": "nehemiah/immer-nehemiah-3-29",
+    "WallShechaniah29": "nehemiah/shechaniah-nehemiah-3-29",
+    "WallShelemiah30": "nehemiah/shelemiah-nehemiah-3-30",
+    "WallHananiah30": "nehemiah/hananiah-nehemiah-3-30",
+    "Wallzalaph30": "nehemiah/zalaph",
+    "WallHanun30": "nehemiah/hanun-nehemiah-3-30",
+    "PahathWall": "ezra/pahathmoab",
+    "WallHashub11": "nehemiah/hashub-nehemiah-3-11",
+    "Wallmelatiah7": "nehemiah/melatiah",
+    "Walljadon7": "nehemiah/jadon",
+    "WallBenjamin23": "nehemiah/benjamin-nehemiah-3-23",
+    "WallHashub23": "nehemiah/hashub-nehemiah-3-23"
   },
   "columns": [
     "subject",
@@ -25623,6 +25669,270 @@
       "listed_with",
       "EzraCaseshemariah32",
       "Ezra 10:31-32"
+    ],
+    [
+      "HachaliahN",
+      "parent_of",
+      "NehemiahGov",
+      "Nehemiah 1:1"
+    ],
+    [
+      "HananiBrother",
+      "reported_to",
+      "NehemiahGov",
+      "Nehemiah 1:2-3"
+    ],
+    [
+      "HananiBrother",
+      "sibling_of",
+      "NehemiahGov",
+      "Nehemiah 7:2"
+    ],
+    [
+      "NehemiahGov",
+      "served",
+      "ArtaxCourt",
+      "Nehemiah 2:1"
+    ],
+    [
+      "ArtaxCourt",
+      "sent",
+      "NehemiahGov",
+      "Nehemiah 2:6"
+    ],
+    [
+      "ArtaxCourt",
+      "wrote_to",
+      "AsaphForest",
+      "Nehemiah 2:7-8"
+    ],
+    [
+      "SanballatN",
+      "opposed",
+      "NehemiahGov",
+      "Nehemiah 2:19-20"
+    ],
+    [
+      "TobiahN",
+      "opposed",
+      "NehemiahGov",
+      "Nehemiah 2:19-20"
+    ],
+    [
+      "GeshemN",
+      "opposed",
+      "NehemiahGov",
+      "Nehemiah 2:19-20"
+    ],
+    [
+      "WallImri2",
+      "parent_of",
+      "ZaccurN",
+      "Nehemiah 3:2"
+    ],
+    [
+      "Wallkoz4",
+      "parent_of",
+      "EzraUriah33",
+      "Nehemiah 3:4"
+    ],
+    [
+      "WallMeshezabeel4",
+      "parent_of",
+      "WallBerechiah4",
+      "Nehemiah 3:4"
+    ],
+    [
+      "WallBerechiah4",
+      "parent_of",
+      "MeshullamBuilder",
+      "Nehemiah 3:4"
+    ],
+    [
+      "WallBaana4",
+      "parent_of",
+      "WallZadok4",
+      "Nehemiah 3:4"
+    ],
+    [
+      "WallPaseah6",
+      "parent_of",
+      "JehoiadaGate",
+      "Nehemiah 3:6"
+    ],
+    [
+      "Wallbesodeiah6",
+      "parent_of",
+      "MeshullamGate",
+      "Nehemiah 3:6"
+    ],
+    [
+      "Wallharhaiah8",
+      "parent_of",
+      "UzzielGold",
+      "Nehemiah 3:8"
+    ],
+    [
+      "WallHur9",
+      "parent_of",
+      "WallRephaiah9",
+      "Nehemiah 3:9"
+    ],
+    [
+      "Wallharumaph10",
+      "parent_of",
+      "WallJedaiah10",
+      "Nehemiah 3:10"
+    ],
+    [
+      "WallHashabniah10",
+      "parent_of",
+      "WallHattush10",
+      "Nehemiah 3:10"
+    ],
+    [
+      "WallHarim11",
+      "parent_of",
+      "WallMalchijah11",
+      "Nehemiah 3:11"
+    ],
+    [
+      "Wallhalohesh12",
+      "parent_of",
+      "ShallumBuilder",
+      "Nehemiah 3:12"
+    ],
+    [
+      "WallRechab14",
+      "parent_of",
+      "MalchiahDung",
+      "Nehemiah 3:14"
+    ],
+    [
+      "ColhozehGate",
+      "parent_of",
+      "ShallunFountain",
+      "Nehemiah 3:15"
+    ],
+    [
+      "Wallazbuk16",
+      "parent_of",
+      "NehemiahAzbuk",
+      "Nehemiah 3:16"
+    ],
+    [
+      "WallBani17",
+      "parent_of",
+      "WallRehum17",
+      "Nehemiah 3:17"
+    ],
+    [
+      "WallHenadad18",
+      "parent_of",
+      "Wallbavai18",
+      "Nehemiah 3:18"
+    ],
+    [
+      "WallJeshua19",
+      "parent_of",
+      "EzerN",
+      "Nehemiah 3:19"
+    ],
+    [
+      "WallZabbai20",
+      "parent_of",
+      "BaruchN",
+      "Nehemiah 3:20"
+    ],
+    [
+      "Wallananiah23",
+      "parent_of",
+      "WallMaaseiah23",
+      "Nehemiah 3:23"
+    ],
+    [
+      "WallMaaseiah23",
+      "parent_of",
+      "WallAzariah23",
+      "Nehemiah 3:23"
+    ],
+    [
+      "WallHenadad24",
+      "parent_of",
+      "WallBinnui24",
+      "Nehemiah 3:24"
+    ],
+    [
+      "Walluzai25",
+      "parent_of",
+      "PalalN",
+      "Nehemiah 3:25"
+    ],
+    [
+      "WallParosh25",
+      "parent_of",
+      "PedaiahWall",
+      "Nehemiah 3:25"
+    ],
+    [
+      "WallImmer29",
+      "parent_of",
+      "ZadokWall",
+      "Nehemiah 3:29"
+    ],
+    [
+      "WallShechaniah29",
+      "parent_of",
+      "ShemaiahEast",
+      "Nehemiah 3:29"
+    ],
+    [
+      "WallShelemiah30",
+      "parent_of",
+      "WallHananiah30",
+      "Nehemiah 3:30"
+    ],
+    [
+      "Wallzalaph30",
+      "parent_of",
+      "WallHanun30",
+      "Nehemiah 3:30"
+    ],
+    [
+      "WallHashub11",
+      "descended_from",
+      "PahathWall",
+      "Nehemiah 3:11"
+    ],
+    [
+      "JehoiadaGate",
+      "worked_with",
+      "MeshullamGate",
+      "Nehemiah 3:6"
+    ],
+    [
+      "Wallmelatiah7",
+      "worked_with",
+      "Walljadon7",
+      "Nehemiah 3:7"
+    ],
+    [
+      "WallMalchijah11",
+      "worked_with",
+      "WallHashub11",
+      "Nehemiah 3:11"
+    ],
+    [
+      "WallBenjamin23",
+      "worked_with",
+      "WallHashub23",
+      "Nehemiah 3:23"
+    ],
+    [
+      "WallHananiah30",
+      "worked_with",
+      "WallHanun30",
+      "Nehemiah 3:30"
     ]
   ],
   "scene_reviews": {

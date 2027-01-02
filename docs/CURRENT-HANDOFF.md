@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the commission and wall repairs in Nehemiah 1–3 · January 1, 2027
+
+Reviewed 63 verses in 15 sections. Added 44 relationships and 23 scene links for 3,234 relationships and 4,344 links across 2,902 sections. Distinguished the two Nehemiahs and the two Meshullams by their fathers. All 201 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the Ezra reading and reconcile the 113 register entries · January 1, 2027
 
 Reviewed the final 59 verses in ten sections, completing the supplemental reading of Ezra’s 280 verses in 51 sections. Added four portrait proposals, 106 relationships and 17 scene links for 3,190 relationships and 4,321 links across 2,891 sections. All 200 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
