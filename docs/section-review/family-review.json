@@ -4627,7 +4627,12 @@
     "AmmielLodebar": "2-samuel/ammiel-2-samuel-9-4",
     "EliamFather": "2-samuel/eliam-2-samuel-11-3",
     "KingMaacah": "2-samuel/king-maacah",
-    "MephRizpah": "2-samuel/mephibosheth-son-of-saul"
+    "MephRizpah": "2-samuel/mephibosheth-son-of-saul",
+    "AmmihudGeshur": "2-samuel/ammihud-2-samuel-13-37",
+    "GeraBahurim": "2-samuel/gera-2-samuel-16-5",
+    "TekoaHusband": "2-samuel/the-husband-in-the-woman-of-tekoahs-account",
+    "TekoaSurvivor": "2-samuel/the-surviving-son-in-the-tekoah-account",
+    "TekoaSlain": "2-samuel/the-slain-son-in-the-tekoah-account"
   },
   "columns": [
     "subject",
@@ -6309,6 +6314,270 @@
       "parent_of",
       "MephRizpah",
       "2 Samuel 21:8"
+    ],
+    [
+      "David",
+      "parent_of",
+      "TamarSister",
+      "2 Samuel 13:1-18"
+    ],
+    [
+      "TamarSister",
+      "sibling_of",
+      "Absalom",
+      "2 Samuel 13:1"
+    ],
+    [
+      "TamarSister",
+      "sibling_of",
+      "Amnon",
+      "2 Samuel 13:2"
+    ],
+    [
+      "Jonadab",
+      "friend_of",
+      "Amnon",
+      "2 Samuel 13:3"
+    ],
+    [
+      "Jonadab",
+      "advised",
+      "Amnon",
+      "2 Samuel 13:5"
+    ],
+    [
+      "Amnon",
+      "petitioned",
+      "David",
+      "2 Samuel 13:6"
+    ],
+    [
+      "David",
+      "sent",
+      "TamarSister",
+      "2 Samuel 13:7"
+    ],
+    [
+      "Amnon",
+      "instructed",
+      "AttendantAmnon",
+      "2 Samuel 13:17-18"
+    ],
+    [
+      "Absalom",
+      "hosted",
+      "TamarSister",
+      "2 Samuel 13:20"
+    ],
+    [
+      "Absalom",
+      "petitioned",
+      "David",
+      "2 Samuel 13:24-27"
+    ],
+    [
+      "Absalom",
+      "ordered_death_of",
+      "Amnon",
+      "2 Samuel 13:28-29"
+    ],
+    [
+      "Jonadab",
+      "reported_to",
+      "David",
+      "2 Samuel 13:32-35"
+    ],
+    [
+      "AmmihudGeshur",
+      "parent_of",
+      "Talmai",
+      "2 Samuel 13:37"
+    ],
+    [
+      "Talmai",
+      "sheltered",
+      "Absalom",
+      "2 Samuel 13:37-38"
+    ],
+    [
+      "Joab",
+      "instructed",
+      "TekoaWoman",
+      "2 Samuel 14:2-3"
+    ],
+    [
+      "TekoaWoman",
+      "petitioned",
+      "David",
+      "2 Samuel 14:4-20"
+    ],
+    [
+      "TekoaWoman",
+      "described_in_story",
+      "TekoaHusband",
+      "2 Samuel 14:5"
+    ],
+    [
+      "TekoaWoman",
+      "described_in_story",
+      "TekoaSlain",
+      "2 Samuel 14:6"
+    ],
+    [
+      "TekoaWoman",
+      "described_in_story",
+      "TekoaSurvivor",
+      "2 Samuel 14:6-7"
+    ],
+    [
+      "TekoaHusband",
+      "father_in_example_of",
+      "TekoaSlain",
+      "2 Samuel 14:5-6"
+    ],
+    [
+      "TekoaHusband",
+      "father_in_example_of",
+      "TekoaSurvivor",
+      "2 Samuel 14:5-6"
+    ],
+    [
+      "David",
+      "questioned",
+      "TekoaWoman",
+      "2 Samuel 14:18-19"
+    ],
+    [
+      "Joab",
+      "brought_back",
+      "Absalom",
+      "2 Samuel 14:23"
+    ],
+    [
+      "Absalom",
+      "parent_of",
+      "TamarDaughter",
+      "2 Samuel 14:27"
+    ],
+    [
+      "Absalom",
+      "summoned",
+      "Joab",
+      "2 Samuel 14:29"
+    ],
+    [
+      "Joab",
+      "questioned",
+      "Absalom",
+      "2 Samuel 14:31"
+    ],
+    [
+      "Joab",
+      "reported_to",
+      "David",
+      "2 Samuel 14:33"
+    ],
+    [
+      "David",
+      "summoned",
+      "Absalom",
+      "2 Samuel 14:33"
+    ],
+    [
+      "Ahithophel",
+      "served",
+      "David",
+      "2 Samuel 15:12"
+    ],
+    [
+      "Absalom",
+      "summoned",
+      "Ahithophel",
+      "2 Samuel 15:12"
+    ],
+    [
+      "WarningMessenger",
+      "reported_to",
+      "David",
+      "2 Samuel 15:13"
+    ],
+    [
+      "IttaiGittite",
+      "accompanied",
+      "David",
+      "2 Samuel 15:19-22"
+    ],
+    [
+      "David",
+      "instructed",
+      "Zadok",
+      "2 Samuel 15:25-28"
+    ],
+    [
+      "Zadok",
+      "parent_of",
+      "Ahimaaz",
+      "2 Samuel 15:27"
+    ],
+    [
+      "Abiathar",
+      "parent_of",
+      "RunnerJonathan",
+      "2 Samuel 15:27"
+    ],
+    [
+      "Hushai",
+      "friend_of",
+      "David",
+      "2 Samuel 15:32-37"
+    ],
+    [
+      "David",
+      "instructed",
+      "Hushai",
+      "2 Samuel 15:33-36"
+    ],
+    [
+      "Ziba",
+      "accused",
+      "MephJonathan",
+      "2 Samuel 16:3"
+    ],
+    [
+      "GeraBahurim",
+      "parent_of",
+      "Shimei",
+      "2 Samuel 16:5"
+    ],
+    [
+      "Shimei",
+      "cursed",
+      "David",
+      "2 Samuel 16:5-8"
+    ],
+    [
+      "Abishai",
+      "petitioned",
+      "David",
+      "2 Samuel 16:9"
+    ],
+    [
+      "Hushai",
+      "greeted",
+      "Absalom",
+      "2 Samuel 16:16"
+    ],
+    [
+      "Absalom",
+      "questioned",
+      "Hushai",
+      "2 Samuel 16:17"
+    ],
+    [
+      "Ahithophel",
+      "advised",
+      "Absalom",
+      "2 Samuel 16:20-23"
     ]
   ],
   "scene_reviews": {

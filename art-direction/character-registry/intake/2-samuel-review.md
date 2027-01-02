@@ -193,4 +193,53 @@ Read all 31 verses.
 | 24–25 | Solomon is a subsequent son of David and Bathsheba. Jedidiah refers to this same child through Nathan’s message. Compare Bathshua and Ammiel in 1 Chronicles 3:5 without assigning the father of Machir by name alone. |
 | 26–31 | Distinguish Joab’s message from the city of waters and David’s arrival with the remaining people. Compare the abbreviated report in 1 Chronicles 20:1–3. Keep the crown transfer in view, the treatment of captives in narration and the return to Jerusalem at the end. |
 
-Next review 2 Samuel 13, keeping Tamar the sister of Absalom distinct from his daughter in 14:27.
+## Chapter 13 · Tamar and the king’s sons
+
+Read all 39 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Tamar is sister to Absalom and Amnon. Compare the royal daughters’ dress in v. 18 and 1 Chronicles 3:9. Leave her mother open. Jonadab is Amnon’s friend and the son of David’s brother Shimeah. |
+| 6–14 | David sends Tamar to prepare food. Show the two cakes and preserve her explicit refusal in narration. Keep Amnon’s assault off screen. |
+| 15–22 | The attendant bolts the door. Ashes and the torn garment mark grief. Tamar stays in Absalom’s house. David is angry and Absalom says nothing to Amnon. |
+| 23–29 | Two full years later David declines the invitation to Baalhazor but lets the princes go. Absalom orders the servants to kill Amnon. The others flee on mules. |
+| 30–36 | Treat the report that all died as false. Jonadab corrects it. The watchman sees the company before the princes return weeping. |
+| 37–39 | Talmai son of Ammihud shelters Absalom three years. Compare 3:3 for the maternal connection through Maacah. Preserve David’s mourning and longing. |
+
+## Chapter 14 · The appeal and the return
+
+Read all 33 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Joab coaches the wise woman of Tekoah. Her dead husband, the fight between two sons and the relatives demanding the survivor belong to her plea. Keep the coal image and David’s oath. Exclude this household from genealogy. |
+| 12–20 | The woman invokes water spilled on the ground and turns to the banished son. David questions her and she acknowledges Joab’s role. |
+| 21–24 | Joab brings Absalom from Geshur to his own house without an audience. |
+| 25–27 | Record the annual cutting and two hundred shekels by the king’s weight. Three sons are unnamed. Daughter Tamar is distinct from his sister. Keep 18:18 alongside this passage without inventing deaths or dating the pillar. |
+| 28–33 | Two years in Jerusalem follow the exile. Two summonses go unanswered before the servants burn Joab’s barley. Joab conveys the appeal. Absalom bows and David kisses him. |
+
+## Chapter 15 · Hebron and the flight
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Fifty runners and the gate greetings establish Absalom’s campaign. His wish to judge does not establish an appointment. |
+| 7–12 | Preserve the KJV “after forty years” without fixing an epoch. The vow made in Geshur gains leave for Hebron. Separate the spies’ trumpet signal, the two hundred unsuspecting guests and the summons to Ahithophel of Giloh. |
+| 13–18 | An unnamed messenger warns David. Ten concubines remain. Keep the Cherethites, Pelethites and six hundred Gittites distinct. |
+| 19–23 | Ittai the Gittite pledges loyalty and crosses with his company. Avoid conflation with Ribai’s son or assigning individual parentage to the little ones. Retain the crossing of Kidron. |
+| 24–29 | David sends the ark back. Ahimaaz belongs to Zadok and Jonathan to Abiathar. Keep the latter separate from Saul’s son. |
+| 30–37 | Barefoot and weeping with covered head on Olivet, David hears of Ahithophel and prays. Hushai arrives with torn coat and earth on his head. The relay through priests and sons is still a plan. |
+
+## Chapter 16 · Contested loyalties
+
+Read all 23 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Ziba brings two saddled asses, bread, raisins, summer fruit and wine. Attribute the claim about Mephibosheth to Ziba. Compare the grant here with Mephibosheth’s reply and the division in 19:24–30. |
+| 5–14 | Shimei son of Gera belongs to the family of Saul’s house. Leave exact descent open. Retain the stones, dust and curses and David’s refusal of Abishai’s request. |
+| 15–19 | Read Hushai’s greeting and professed service against 15:34 and 1 Chronicles 27:33. Preserve his friendship with David. |
+| 20–23 | Connect the rooftop tent to the ten women left in 15:16. Keep the abuse off screen. The oracle comparison describes the esteem for Ahithophel’s counsel without declaring it revelation. |
+
+Next review 2 Samuel 17, checking the proposed messenger relay against the actual journey.

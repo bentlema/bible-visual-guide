@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_tekoah_and_the_two_tamars(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for father, child in (("David", "TamarSister"), ("Absalom", "TamarDaughter"),
+                              ("Zadok", "Ahimaaz"), ("Abiathar", "RunnerJonathan")):
+            self.assertIn((father, "parent_of", child), edges)
+        for son in ("TekoaSlain", "TekoaSurvivor"):
+            self.assertIn(("TekoaWoman", "described_in_story", son), edges)
+            self.assertIn(("TekoaHusband", "father_in_example_of", son), edges)
+            self.assertFalse(any(rel == "parent_of" and b == son for _, rel, b in edges))
+        self.assertIn(("Ziba", "accused", "MephJonathan"), edges)
+
     def test_jonathans_household_and_davids_children(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = dict(review.CAST, **data["people"])

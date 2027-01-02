@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review 2 Samuel 13–16 and distinguish the two Tamars · January 1, 2027
+
+Reviewed 132 verses, revised 15 scene drafts and added 44 proposed links (323 total). Separate testimony from verified descent and exclude the Tekoah plea from automatic ancestry. Continue with 2 Samuel 17. All 68 local tests passed. The portrait snapshot still matches 637 drafts. No deployments, approvals or paid renders.
+
 ## Trace Jonathan’s line and the households of Uriah and David in 2 Samuel 9–12 · January 1, 2027
 
 Reviewed 90 verses across four chapters. Twelve scene revisions distinguish royal messages, the two campaigns, the parable and the two births. Added 37 proposed links, including two cross-checks in 21:8 to distinguish Saul’s son from Jonathan’s son. Keep the Ammonite namesake question and the Eliam comparison open. Continue at 2 Samuel 13.
