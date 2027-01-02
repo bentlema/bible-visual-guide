@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Song of Solomon 5–8 · The garden response, the Shulamite and the vineyard accounts · January 1, 2027
+
+Reviewed 56 verses in fourteen sections and added 23 reading links, one lease relationship and a provisional tenant study. Verified all 117 verses across 25 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Isaiah 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Song of Solomon 1–4 · The vineyard, the night search and Solomon’s crown · January 1, 2027
 
 Reviewed 61 verses across eleven sections. Added 23 reading links, two evidenced relationships and a provisional vineyard keeper study. Verified verse order, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Song of Solomon 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
