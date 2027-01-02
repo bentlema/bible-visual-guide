@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the priestly succession and both wall processions in Nehemiah 12 · January 1, 2027
+
+Reviewed 47 verses across eight sections. Added 62 provisional portrait prompts, five identity holds, 98 relationships and 25 scene links for 3,539 relationships and 4,452 links across 2,945 sections. All 206 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Preserve the Jerusalem family lines in Nehemiah 11 · January 1, 2027
 
 Reviewed 36 verses across six sections alongside 1 Chronicles 9. Added 12 provisional portrait prompts, one Jozabad identity hold, 54 relationships and 15 scene links for 3,441 relationships and 4,427 links across 2,937 sections. All 205 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 12. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
