@@ -194,4 +194,53 @@ Read all 20 verses.
 | 10–16 | Urijah receives a pattern, builds before the king’s return and follows his orders. Keep the two altars distinct. No dimensions or deity for the Damascus altar are supplied here. |
 | 17–20 | Compare the earlier sea on twelve oxen and lavers on bases in 1 Kings 7:23–39. Leave the altered entrance’s precise geometry open. Preserve the Jerusalem burial and exclusion from royal sepulchres in 2 Chronicles 28:27. Hezekiah succeeds. |
 
-Next review 2 Kings 17, distinguishing the earlier deportations from the fall of Samaria.
+## Chapter 17 · The fall of Samaria
+
+Read all 41 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Keep nine years for Hoshea and his accession in Ahaz’s twelfth year alongside 15:30. Verse 3 names Shalmaneser and verse 4 continues with the king imprisoning Hoshea. Messengers go to So without a recorded reply. Retain the title alone for the final capture. Compare 18:9–11. |
+| 7–18 | This is the narrator’s explanation of the exile. The warning reaches both kingdoms. Compare the two calves of 1 Kings 12:25–33. Leave the prophets and seers collective. |
+| 19–23 | Do not omit Judah’s own disobedience. The break with David’s house recalls 1 Kings 12:16–20. Jeroboam is the son of Nebat here. Do not stage another deportation. |
+| 24–28 | Keep all five origins of the new inhabitants. No personal name is supplied here for the ruler or for the priest sent back to Bethel. Use the report of lions rather than a close view of deaths. |
+| 29–33 | Preserve Babylon’s Succothbenoth, Cuth’s Nergal, Hamath’s Ashima, the Avites’ Nibhaz and Tartak, and the Sepharvites’ Adrammelech and Anammelech. Do not turn these names into human ancestry or assign the acts of the newly made priests to the returned priest. |
+| 34–41 | Preserve both the language of fear in verses 33 and 41 and its denial in verse 34. The covenant forbids serving other gods. Compare Jacob’s naming in Genesis 35:10. The final generations are collective. |
+
+## Chapter 18 · Hezekiah and the two Assyrian campaigns
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Compare Abi daughter of Zachariah with Abijah daughter of Zechariah in 2 Chronicles 29:1. The same king, accession at twenty-five and twenty-nine years reigning support the shared maternal identity. Do not merge her father with the northern king. Compare Numbers 21:9 for the serpent. Moses is recalled only. |
+| 9–12 | Pair Hezekiah’s years four and six with Hoshea’s seven and nine. The rulers supply the dates without meeting at Samaria. Shalmaneser begins the siege. Keep “they took it” without naming an individual in verse 10. |
+| 13–16 | Compare Isaiah 36:1 for the fourteenth year. Preserve the separate tribute account in Kings. Sennacherib is at Lachish. Distinguish silver from both treasuries and gold removed from doors and pillars. |
+| 17–25 | Kings names Tartan, Rabsaris and Rabshakeh. Isaiah 36:2 singles out the speaker. Distinguish the three Judean officers by role and preserve the parentage in Isaiah 36:3. Keep the horses a conditional offer and the claimed divine commission in the speaker’s voice. |
+| 26–37 | Compare Isaiah 36:11,13,21–22 and 2 Chronicles 32:18. All three officers request the language change and return to report. The people obey the order to remain silent. The recollection of Samaria in the speech supplies no new conqueror identity. |
+
+## Chapter 19 · The letter and the answer
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Compare Isaiah 37:2. Eliakim and Shebna go with the elders of the priests. Do not carry Joah into this delegation from the previous report. The birth language is part of the plea. |
+| 8–13 | Libnah follows Lachish. Preserve Tirhakah’s advance as reported in Isaiah 37:9. No encounter is described here. The kings invoked by the messengers need no new personal names or appearances. |
+| 14–19 | Preserve the order of receiving, reading and spreading the letter. The destruction of idols is acknowledged in prayer. Keep the distinction between those objects and the living God. |
+| 20–28 | Isaiah sends an answer. No face-to-face audience is required. Zion is personified. The hook and bridle belong to the warning, without a new captive portrait. |
+| 29–34 | Keep the first two seasons distinct from the third. Sowing and vineyard planting return. The arrow, shield and siege bank are explicitly excluded from the promised outcome. |
+| 35–37 | Retain 185,000 in narration. Leave the interval between return and death unspecified. Compare Isaiah 37:38. Adrammelech and Sharezer kill their father and flee. Esarhaddon succeeds. The three share a father without an inferred mother. The name in 17:31 belongs to a god of Sepharvaim. |
+
+## Chapter 20 · Hezekiah’s illness and the visitors from Babylon
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | “In those days” does not place the illness after the assassination. Preserve the return before the middle court, the third-day promise and fifteen added years. Compare Isaiah 38:5,21–22 for the different placement of the figs and question. |
+| 8–11 | The forward movement is an option. Show the shadow going backward ten degrees on the dial of Ahaz. Compare Isaiah 38:8 without supplying elapsed minutes or a mechanism. |
+| 12–19 | Compare Berodachbaladan with Merodachbaladan in Isaiah 39:1. The father Baladan, kingship and message support the shared identity. The king sends a present. He does not have to visit. Retain the inquiry in 2 Chronicles 32:31 and leave the future descendants unnamed. |
+| 20–21 | Compare the watercourse of Gihon in 2 Chronicles 32:30. Do not supply engineering dimensions. Use the child stage for Manasseh’s accession per 21:1. |
+
+Next review 2 Kings 21, beginning with Manasseh and the parallel account in 2 Chronicles 33.

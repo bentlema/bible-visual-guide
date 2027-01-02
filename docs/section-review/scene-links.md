@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,611 reviewed section anchors with 3,739 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,618 reviewed section anchors with 3,759 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -757,3 +757,7 @@ The northern reign summary leads back to the same burial through 14:11–16. Fol
 ## Judah and Assyria in 2 Kings 15–16
 
 Read the siege alongside Isaiah 7 and compare the outcome of the appeal in Chronicles. Follow the sea and lavers back to their construction in 1 Kings 7. The palace conspiracy leaves the roles of Argob and Arieh open.
+
+## Samaria and Jerusalem in 2 Kings 17–20
+
+The paired dates in 18:9–12 return to the fall reported in 17:1–6. Follow the serpent back to Numbers and the covenant name to Genesis. Compare the threat at Libnah with the speech at Jerusalem. The reading order from 19:35–37 to 20:1–7 does not date the illness after Sennacherib’s death.

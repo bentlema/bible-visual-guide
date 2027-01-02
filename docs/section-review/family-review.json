@@ -4758,7 +4758,20 @@
     "KingsArieh": "2-kings/arieh",
     "KingsElah2Kings1530": "2-kings/elah-2-kings-15-30",
     "KingsZadok2Kings1533": "2-kings/zadok-2-kings-15-33",
-    "KingsJerusha": "2-kings/jerusha"
+    "KingsJerusha": "2-kings/jerusha",
+    "KingsSo": "2-kings/so",
+    "KingsAbi": "2-kings/abi",
+    "KingsTartan": "2-kings/tartan",
+    "KingsRabsaris": "2-kings/rabsaris",
+    "KingsHilkiah2Kings1818": "2-kings/hilkiah-2-kings-18-18",
+    "KingsAsaph2Kings1818": "2-kings/asaph-2-kings-18-18",
+    "ZachariahAbi": "2-chronicles/zechariah-2-chronicles-29-1",
+    "KingsAmoz": "2-kings/amoz",
+    "KingsTirhakah": "2-kings/tirhakah",
+    "KingsKingOfHamath": "2-kings/king-of-hamath",
+    "KingsKingOfArpad": "2-kings/king-of-arpad",
+    "KingsKingOfTheCityOfSepharvaim": "2-kings/king-of-the-city-of-sepharvaim",
+    "KingsBaladan": "2-kings/baladan"
   },
   "columns": [
     "subject",
@@ -10124,6 +10137,264 @@
       "succeeded",
       "Ahaz",
       "2 Kings 16:20"
+    ],
+    [
+      "Shalmaneser",
+      "captured",
+      "Hoshea",
+      "2 Kings 17:3-4"
+    ],
+    [
+      "Hoshea",
+      "sent_messengers_to",
+      "KingsSo",
+      "2 Kings 17:4"
+    ],
+    [
+      "KingsAbi",
+      "parent_of",
+      "Hezekiah",
+      "2 Kings 18:2"
+    ],
+    [
+      "Sennacherib",
+      "opposed",
+      "Hezekiah",
+      "2 Kings 18:13-16"
+    ],
+    [
+      "Sennacherib",
+      "sent",
+      "KingsTartan",
+      "2 Kings 18:17"
+    ],
+    [
+      "Sennacherib",
+      "sent",
+      "KingsRabsaris",
+      "2 Kings 18:17"
+    ],
+    [
+      "Sennacherib",
+      "sent",
+      "Rabshakeh",
+      "2 Kings 18:17"
+    ],
+    [
+      "KingsHilkiah2Kings1818",
+      "parent_of",
+      "EliakimHouse",
+      "2 Kings 18:18"
+    ],
+    [
+      "KingsAsaph2Kings1818",
+      "parent_of",
+      "Joah",
+      "2 Kings 18:18"
+    ],
+    [
+      "EliakimHouse",
+      "served",
+      "Hezekiah",
+      "2 Kings 18:18"
+    ],
+    [
+      "Joah",
+      "served",
+      "Hezekiah",
+      "2 Kings 18:18"
+    ],
+    [
+      "Shebna",
+      "served",
+      "Hezekiah",
+      "2 Kings 18:18"
+    ],
+    [
+      "EliakimHouse",
+      "petitioned",
+      "Rabshakeh",
+      "2 Kings 18:26"
+    ],
+    [
+      "Joah",
+      "petitioned",
+      "Rabshakeh",
+      "2 Kings 18:26"
+    ],
+    [
+      "Shebna",
+      "petitioned",
+      "Rabshakeh",
+      "2 Kings 18:26"
+    ],
+    [
+      "EliakimHouse",
+      "reported_to",
+      "Hezekiah",
+      "2 Kings 18:37"
+    ],
+    [
+      "Joah",
+      "reported_to",
+      "Hezekiah",
+      "2 Kings 18:37"
+    ],
+    [
+      "Shebna",
+      "reported_to",
+      "Hezekiah",
+      "2 Kings 18:37"
+    ],
+    [
+      "ZachariahAbi",
+      "parent_of",
+      "KingsAbi",
+      "2 Kings 18:2"
+    ],
+    [
+      "Hezekiah",
+      "sent",
+      "EliakimHouse",
+      "2 Kings 19:2"
+    ],
+    [
+      "Hezekiah",
+      "sent",
+      "Shebna",
+      "2 Kings 19:2"
+    ],
+    [
+      "KingsAmoz",
+      "parent_of",
+      "Isaiah",
+      "2 Kings 19:2"
+    ],
+    [
+      "EliakimHouse",
+      "consulted",
+      "Isaiah",
+      "2 Kings 19:2-5"
+    ],
+    [
+      "Shebna",
+      "consulted",
+      "Isaiah",
+      "2 Kings 19:2-5"
+    ],
+    [
+      "KingsTirhakah",
+      "marched_against",
+      "Sennacherib",
+      "2 Kings 19:9"
+    ],
+    [
+      "Sennacherib",
+      "invoked_as_examples",
+      "KingsKingOfHamath",
+      "2 Kings 19:9-13"
+    ],
+    [
+      "Sennacherib",
+      "invoked_as_examples",
+      "KingsKingOfArpad",
+      "2 Kings 19:9-13"
+    ],
+    [
+      "Sennacherib",
+      "invoked_as_examples",
+      "KingsKingOfTheCityOfSepharvaim",
+      "2 Kings 19:9-13"
+    ],
+    [
+      "Isaiah",
+      "sent_word_to",
+      "Hezekiah",
+      "2 Kings 19:20"
+    ],
+    [
+      "Sennacherib",
+      "parent_of",
+      "AdramIsa",
+      "2 Kings 19:37"
+    ],
+    [
+      "Sennacherib",
+      "parent_of",
+      "ShareIsa",
+      "2 Kings 19:37"
+    ],
+    [
+      "Sennacherib",
+      "parent_of",
+      "Esarhaddon",
+      "2 Kings 19:37"
+    ],
+    [
+      "AdramIsa",
+      "killed",
+      "Sennacherib",
+      "2 Kings 19:37"
+    ],
+    [
+      "ShareIsa",
+      "killed",
+      "Sennacherib",
+      "2 Kings 19:37"
+    ],
+    [
+      "Esarhaddon",
+      "succeeded",
+      "Sennacherib",
+      "2 Kings 19:37"
+    ],
+    [
+      "Isaiah",
+      "warned",
+      "Hezekiah",
+      "2 Kings 20:1"
+    ],
+    [
+      "KingsBaladan",
+      "parent_of",
+      "MerodachIsa",
+      "2 Kings 20:12"
+    ],
+    [
+      "MerodachIsa",
+      "gave_gifts_to",
+      "Hezekiah",
+      "2 Kings 20:12"
+    ],
+    [
+      "Hezekiah",
+      "parent_of",
+      "ManassehChild",
+      "2 Kings 20:21"
+    ],
+    [
+      "ManassehChild",
+      "succeeded",
+      "Hezekiah",
+      "2 Kings 20:21"
+    ],
+    [
+      "AdramIsa",
+      "sibling_of",
+      "ShareIsa",
+      "2 Kings 19:37"
+    ],
+    [
+      "ShareIsa",
+      "sibling_of",
+      "Esarhaddon",
+      "2 Kings 19:37"
+    ],
+    [
+      "AdramIsa",
+      "sibling_of",
+      "Esarhaddon",
+      "2 Kings 19:37"
     ]
   ],
   "scene_reviews": {
