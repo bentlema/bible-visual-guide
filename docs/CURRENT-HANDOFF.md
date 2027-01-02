@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Complete Psalms Book I and trace the Jeduthun headings · January 1, 2027
+
+Reviewed 65 verses in 11 sections and added 26 scene links and four relationships. Verified all 616 verses through Psalm 41. The friend in 41:9 has a provisional anonymous prompt. All 221 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 42. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 33–37 and hold the Abimelech identification · January 1, 2027
 
 Reviewed 124 verses in 18 sections and added 34 scene links. Verified all 551 verses through Psalm 37. Recorded Abimelech driving David away in the Psalm 34 heading and held the Achish comparison open. The provisional prompt has no render or cast assignment. All 220 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 38. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
