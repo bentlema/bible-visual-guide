@@ -134,4 +134,52 @@ Read all 16 verses against 1 Kings 14.
 | 9–12 | Trace the lost gold shields back to chapter 9 and show the guard returning the brass replacements after use. |
 | 13–16 | Naamah is Rehoboam’s mother. Retain age 41 at accession, seventeen years in Jerusalem and the conflict with Jeroboam before Abijah succeeds. |
 
-Next review 2 Chronicles 13, comparing Michaiah daughter of Uriel with the maternal evidence in chapter 11 and 1 Kings 15.
+## Chapter 13 · Abijah
+
+Read all 22 verses against 2 Chronicles 11:18–22 and 1 Kings 14–15.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | The accession in Jeroboam’s eighteenth year, three years in Jerusalem and succession by Asa support identifying Abijah with Abijam. Retain the maternal readings below. The army figures describe opposing forces. |
+| 4–12 | Keep the words about Rehoboam’s youth within Abijah’s argument. Do not infer a child portrait against the accession age in 12:13. Compare the displaced priests with 11:13–17. |
+| 13–20 | Keep the ambush behind Judah. Narrate 500,000 fallen. Preserve Ephrain. The closing notice of Jeroboam’s death gives no battlefield location. |
+| 21–22 | Record the household totals without inventing individual identities. Iddo is cited as a source, not an eyewitness in the scene. |
+
+### Maternal evidence
+
+- 2 Chronicles 11:20–22 names Maachah daughter of Absalom as Abijah’s mother and records his elevation. 1 Kings 15:2 calls Abijam’s mother Maachah daughter of Abishalom.
+- 2 Chronicles 13:2 names Michaiah daughter of Uriel of Gibeah. Preserve the explicitly named father within that study and the reported maternity. The graph does not add a second biological mother.
+- 2 Samuel 14:27 names Tamar as Absalom’s daughter. It does not say she married Uriel or bore Maachah. No intermediate marriage, merged fathers or additional generation is justified by these passages.
+- 1 Kings 15:8 identifies Asa as Abijam’s son. Preserve the mother terminology for Maachah in 1 Kings 15:10,13 and 2 Chronicles 15:16 without treating it as independent proof of another immediate biological link. The identity hold remains open.
+
+## Chapter 14 · Asa and Zerah
+
+Read all 15 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Retain the ten years of quiet. Distinguish the removal of high places in the cities of Judah from the later qualification about Israel. Judah contributes 300,000 and Benjamin 280,000. |
+| 9–11 | Keep Zerah’s million and 300 chariots in narration. No identification with a named pharaoh is established here. |
+| 12–15 | Mark Gerar as the pursuit destination and Jerusalem as the return. The spoil leads into the next assembly. |
+
+## Chapter 15 · The covenant
+
+Read all 19 verses alongside 1 Kings 15:9–15.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | The speaker is Azariah son of Oded. Keep the period of distress inside the speech without assigning a date. |
+| 8–15 | Preserve the reference to Oded in verse 8 alongside Azariah’s speech. The assembly is in month three of year fifteen. Narrate 700 oxen and 7,000 sheep. The oath includes a death provision without reporting an execution. |
+| 16–19 | Preserve the removal from office and the destruction at Kidron. Keep the qualification about high places and the year thirty-five boundary. |
+
+## Chapter 16 · Ramah and Hanani
+
+Read all 14 verses against 1 Kings 15–16.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Keep year thirty-six for Baasha at Ramah. In 1 Kings 15:33 his reign begins in Asa’s third year and lasts 24 years. In 16:8 Elah begins in Asa’s twenty-sixth. Flag the chronological tension. Do not silently change the date or assume a different epoch. The Syrian league with Baasha is the prior arrangement Asa asks Benhadad to break. |
+| 7–10 | Hanani contrasts reliance on Syria with the earlier deliverance. Preserve the mention of the Lubims in his speech without adding them to chapter 14’s muster. Record both rebuke and imprisonment. |
+| 11–14 | Retain the account of seeking physicians and the narrator’s spiritual assessment. Avoid an inferred diagnosis or depicting cremation from the burning alone. |
+
+Next review 2 Chronicles 17, tracing Jehoshaphat’s teaching delegation and commanders.
