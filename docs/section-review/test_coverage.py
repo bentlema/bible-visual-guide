@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_7_report_and_response(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["WomanPr", "addressed", "SimplePr", "Proverbs 7:13-15"], data["links"])
+        self.assertIn(["WomanPr", "reported_whereabouts_of", "AbsentPr", "Proverbs 7:19-20"], data["links"])
+        self.assertIn(["SimplePr", "followed", "WomanPr", "Proverbs 7:22"], data["links"])
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Proverbs 6:6-11", "parallel", "Proverbs 24:30-34"], links)
+
     def test_proverbs_opening_attribution_and_counsel(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertIn(["Proverbs 1:1-7", "parallel", "1 Kings 4:29-34"], links)

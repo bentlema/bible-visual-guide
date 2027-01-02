@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,456 reviewed section anchors with 5,568 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,473 reviewed section anchors with 5,594 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1027,3 +1027,7 @@ Compare provision in Psalms 104 and 145, the bowed raised in 145 and 146, and pr
 ## Proverbs 1–3
 
 Read the opening beside 1 Kings 4 and Psalm 111. Compare Wisdom’s invitations in chapters 1 and 8. Trace the necklace from parental instruction to mercy and truth. Retain the separate citations of correction in Hebrews 12 and humility in James 4 and 1 Peter 5.
+
+## Proverbs 4–7
+
+Compare the pledge with 11:15 and the ant with 30:25. Follow the repeated language about folded hands from 6:10–11 to 24:33–34. Compare the lamp in 6:23 with Psalm 119:105. The door avoided in chapter 5 and approached in chapter 7 links two warnings without merging their characters.
