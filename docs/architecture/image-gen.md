@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Trace Jonathan’s line and the households of Uriah and David in 2 Samuel 9–12 · January 1, 2027
+
+Reviewed 90 verses across four chapters. Twelve scene revisions distinguish royal messages, the two campaigns, the parable and the two births. Added 37 proposed links, including two cross-checks in 21:8 to distinguish Saul’s son from Jonathan’s son. Keep the Ammonite namesake question and the Eliam comparison open. Continue at 2 Samuel 13.
+
+All 67 local section tests passed. The audit counts 279 proposed relationships and 229 portrait studies. The production checkpoint, graph deployment, images, decisions and spending are unchanged.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review David’s household and kingdom in 2 Samuel 3–8 · January 1, 2027
 
 Reviewed all 146 verses in chapters 3–8 and updated eleven scene descriptions. Added fourteen proposed links for messages, counsel, reactions and reports. Keep accusations in dialogue, distinguish Joab’s act from Abishai’s shared responsibility and preserve the different names in the parallel birth lists. The prophet Nathan and David’s son remain separate. Continue at chapter 9 with 1 Chronicles 8–9.
