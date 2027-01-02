@@ -11,6 +11,20 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_general_letters_identity_boundaries(self):
+        def cast(book, span):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(span + " ")]
+            return set(row.split(" | ")[0].split()[1:])
+        for book, span in (("1-peter", "5:12-14"), ("2-john", "1:1-3"),
+                           ("jude", "1:1-2"), ("jude", "1:8-10")):
+            self.assertEqual(cast(book, span), {"-"})
+        self.assertEqual(cast("1-peter", "3:18-22"), {"NoahC"})
+        self.assertEqual(cast("2-peter", "2:4-5"), {"NoahC"})
+        self.assertEqual(cast("3-john", "1:5-8"), {"GaiusRecipientOfThreeJo0"})
+        self.assertEqual(cast("jude", "1:11-11"), {"CainHeb", "Balaam", "Korah"})
+
+
     def test_hebrews_james_shared_studies(self):
         def cast(book, span):
             rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -2352,6 +2366,94 @@ class CanonTests(unittest.TestCase):
             ["Hebrews 11:22-22","parallel","Exodus 13:17-19"],
             ["James 2:21-24","parallel","Hebrews 11:17-19"],
             ["James 2:25-26","parallel","Hebrews 11:30-31"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["1 Peter 1:3-9","continues","1 Peter 1:1-2"],
+            ["1 Peter 1:10-12","continues","1 Peter 1:3-9"],
+            ["1 Peter 1:13-16","continues","1 Peter 1:10-12"],
+            ["1 Peter 1:17-21","continues","1 Peter 1:13-16"],
+            ["1 Peter 1:22-25","continues","1 Peter 1:17-21"],
+            ["1 Peter 2:1-3","continues","1 Peter 1:22-25"],
+            ["1 Peter 2:4-8","continues","1 Peter 2:1-3"],
+            ["1 Peter 2:9-10","continues","1 Peter 2:4-8"],
+            ["1 Peter 2:13-17","continues","1 Peter 2:11-12"],
+            ["1 Peter 2:18-20","continues","1 Peter 2:13-17"],
+            ["1 Peter 2:21-25","continues","1 Peter 2:18-20"],
+            ["1 Peter 3:1-6","continues","1 Peter 2:21-25"],
+            ["1 Peter 3:7-7","continues","1 Peter 3:1-6"],
+            ["1 Peter 3:8-12","continues","1 Peter 3:7-7"],
+            ["1 Peter 3:13-17","continues","1 Peter 3:8-12"],
+            ["1 Peter 3:18-22","continues","1 Peter 3:13-17"],
+            ["1 Peter 4:1-6","continues","1 Peter 3:18-22"],
+            ["1 Peter 4:12-16","continues","1 Peter 4:7-11"],
+            ["1 Peter 4:17-19","continues","1 Peter 4:12-16"],
+            ["1 Peter 5:5-7","continues","1 Peter 5:1-4"],
+            ["1 Peter 5:8-11","continues","1 Peter 5:5-7"],
+            ["2 Peter 1:5-11","continues","2 Peter 1:1-4"],
+            ["2 Peter 1:12-15","continues","2 Peter 1:5-11"],
+            ["2 Peter 1:16-18","continues","2 Peter 1:12-15"],
+            ["2 Peter 1:19-21","continues","2 Peter 1:16-18"],
+            ["2 Peter 2:4-5","continues","2 Peter 2:1-3"],
+            ["2 Peter 2:6-9","continues","2 Peter 2:4-5"],
+            ["2 Peter 2:10-14","continues","2 Peter 2:6-9"],
+            ["2 Peter 2:15-16","continues","2 Peter 2:10-14"],
+            ["2 Peter 2:17-19","continues","2 Peter 2:15-16"],
+            ["2 Peter 2:20-22","continues","2 Peter 2:17-19"],
+            ["2 Peter 3:3-7","continues","2 Peter 3:1-2"],
+            ["2 Peter 3:8-9","continues","2 Peter 3:3-7"],
+            ["2 Peter 3:10-13","continues","2 Peter 3:8-9"],
+            ["2 Peter 3:14-16","continues","2 Peter 3:10-13"],
+            ["2 Peter 3:17-18","continues","2 Peter 3:14-16"],
+            ["1 John 1:5-7","continues","1 John 1:1-4"],
+            ["1 John 1:8-10","continues","1 John 1:5-7"],
+            ["1 John 2:1-2","continues","1 John 1:8-10"],
+            ["1 John 2:3-6","continues","1 John 2:1-2"],
+            ["1 John 2:7-11","continues","1 John 2:3-6"],
+            ["1 John 2:15-17","continues","1 John 2:12-14"],
+            ["1 John 2:24-27","continues","1 John 2:18-23"],
+            ["1 John 2:28-29","continues","1 John 2:24-27"],
+            ["1 John 3:1-3","continues","1 John 2:28-29"],
+            ["1 John 3:4-10","continues","1 John 3:1-3"],
+            ["1 John 3:11-15","continues","1 John 3:4-10"],
+            ["1 John 3:16-18","continues","1 John 3:11-15"],
+            ["1 John 3:19-24","continues","1 John 3:16-18"],
+            ["1 John 4:7-12","continues","1 John 4:1-6"],
+            ["1 John 4:13-16","continues","1 John 4:7-12"],
+            ["1 John 4:17-21","continues","1 John 4:13-16"],
+            ["1 John 5:1-5","continues","1 John 4:17-21"],
+            ["1 John 5:6-8","continues","1 John 5:1-5"],
+            ["1 John 5:9-12","continues","1 John 5:6-8"],
+            ["1 John 5:13-15","continues","1 John 5:9-12"],
+            ["1 John 5:16-17","continues","1 John 5:13-15"],
+            ["1 John 5:18-21","continues","1 John 5:16-17"],
+            ["2 John 1:4-6","continues","2 John 1:1-3"],
+            ["2 John 1:7-9","continues","2 John 1:4-6"],
+            ["2 John 1:10-11","continues","2 John 1:7-9"],
+            ["2 John 1:12-13","continues","2 John 1:10-11"],
+            ["3 John 1:5-8","continues","3 John 1:1-4"],
+            ["3 John 1:9-10","continues","3 John 1:5-8"],
+            ["3 John 1:11-12","continues","3 John 1:9-10"],
+            ["3 John 1:13-14","continues","3 John 1:11-12"],
+            ["Jude 1:3-4","continues","Jude 1:1-2"],
+            ["Jude 1:5-7","continues","Jude 1:3-4"],
+            ["Jude 1:8-10","continues","Jude 1:5-7"],
+            ["Jude 1:11-11","continues","Jude 1:8-10"],
+            ["Jude 1:12-13","continues","Jude 1:11-11"],
+            ["Jude 1:14-16","continues","Jude 1:12-13"],
+            ["Jude 1:17-19","continues","Jude 1:14-16"],
+            ["Jude 1:20-23","continues","Jude 1:17-19"],
+            ["Jude 1:24-25","continues","Jude 1:20-23"],
+            ["1 John 3:16-18","parallel","James 2:14-17"],
+            ["1 John 3:11-15","parallel","Hebrews 11:4-4"],
+            ["1 John 3:11-15","parallel","Jude 1:11-11"],
+            ["2 John 1:10-11","parallel","3 John 1:5-8"],
+            ["3 John 1:5-8","parallel","1 John 3:16-18"],
+            ["Jude 1:12-13","parallel","2 Peter 2:17-19"],
+            ["Jude 1:20-23","parallel","James 5:19-20"],
+            ["1 Peter 3:18-22","parallel","Hebrews 11:7-7"],
+            ["2 Peter 2:4-5","parallel","Hebrews 11:7-7"],
+            ["1 Peter 5:1-4","parallel","Titus 1:5-9"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

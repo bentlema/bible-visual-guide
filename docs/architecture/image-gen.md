@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Review Peter, John and Jude on witnesses, hospitality and namesakes · January 1, 2027
+
+Revised 21 descriptions across six letters. Preserve the greeting by Silvanus and from Marcus without resolving their identities or assigning biological descent. Jude names James as brother while the portrait matches remain uncertain. Compare 2 John 10–11 with 3 John 5–8 for distinct instructions concerning teachers and travellers. Keep the two lists in 1 John 5:6–8 intact in the KJV reading.
+
+All 61 local coverage tests passed. The 85 added links bring the register to 3,381 pairs across 2,375 anchors. The historical audit covers 4,834 drafts and 31,102 verses. Continue with Revelation. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Connect Hebrews and James through Abraham and Rahab · January 1, 2027
 
 Revised 25 section descriptions. Both accounts of Abraham’s trial retain the same father study and keep Isaac off camera pending age review. Compare James 2:25 with Joshua 2:15–21 for the escape route and Hebrews 11:31 for the welcome. Keep Levi outside Abraham’s meeting with Melchisedec. Hebrews 10:34 preserves the writer’s first-person testimony without assigning an identity.
