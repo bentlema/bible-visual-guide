@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_all_psalter_sections_have_scene_links(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        linked = {ref for a, _, b in links for ref in (a, b)}
+        rows = (review.HERE / "psalms.txt").read_text(encoding="utf8").splitlines()
+        for row in rows:
+            self.assertIn("Psalms " + row.split()[0], linked)
+
+    def test_psalter_closing_songs(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for prior in ("145:14-21", "149:1-5", "98:4-9"):
+            self.assertIn(["Psalms 150:3-6", "parallel", "Psalms " + prior], links)
+        self.assertIn(["Psalms 149:6-9", "continues", "Psalms 149:1-5"], links)
+
     def test_psalms_135_136_kings_and_refrain(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for song in ("Psalms 135:8-14", "Psalms 136:17-22"):

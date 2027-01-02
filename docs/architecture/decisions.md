@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Complete the Psalms scene review and verify every section has a reading link · January 1, 2027
+
+Reviewed the final 80 verses in 14 sections and added 28 reading links. Verified all 2,461 verses in order across 410 sections, each described and linked. Checked new targets, duplicate pairs and unchanged cast. Local Python execution unavailable while offline. Next review Proverbs 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 135–144 and trace the two kings in Numbers 21 · January 1, 2027
 
 Reviewed 145 verses in 26 sections and added 41 links. Verified 2,381 verses in 396 sections through Psalm 144, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Psalm 145. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
