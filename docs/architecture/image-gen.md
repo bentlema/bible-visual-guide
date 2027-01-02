@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Follow the second round of speeches in Job 15–21 · January 1, 2027
+
+Reviewed 186 verses in 21 sections. Verified the first 520 verses in order across 66 sections. Added one provisional family portrait prompt, nine relationships and 45 scene links for 3,669 relationships and 4,629 links across 3,016 sections. All 212 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Follow Bildad, Zophar and Job through the first round in Job 8–14 · January 1, 2027
 
 Reviewed 174 verses across 22 sections. Added nine relationships and 46 scene links for 3,660 relationships and 4,584 links across 2,996 sections. All 211 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 15. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
