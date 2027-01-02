@@ -8174,7 +8174,9 @@
     "EstherMother": "esther/the-mother-of-esther",
     "HammedathaE": "esther/hammedatha",
     "MotherUz": "job/jobs-mother",
-    "FatherUz": "job/jobs-father"
+    "FatherUz": "job/jobs-father",
+    "BarachelUz": "job/barachel",
+    "RamUz": "job/ram-job-32-2"
   },
   "columns": [
     "subject",
@@ -30226,6 +30228,60 @@
       "challenged",
       "ZopharUz",
       "Job 27:5-12"
+    ],
+    [
+      "BarachelUz",
+      "parent_of",
+      "ElihuUz",
+      "Job 32:2"
+    ],
+    [
+      "ElihuUz",
+      "of_kindred_of",
+      "RamUz",
+      "Job 32:2"
+    ],
+    [
+      "ElihuUz",
+      "addressed",
+      "JobAsh",
+      "Job 33:1"
+    ],
+    [
+      "ElihuUz",
+      "invited_reply_from",
+      "JobAsh",
+      "Job 33:31-33"
+    ],
+    [
+      "ElihuUz",
+      "advised",
+      "JobAsh",
+      "Job 35:14"
+    ],
+    [
+      "ElihuUz",
+      "warned",
+      "JobAsh",
+      "Job 36:18-21"
+    ],
+    [
+      "ElihuUz",
+      "addressed",
+      "EliphazUz",
+      "Job 32:6-14"
+    ],
+    [
+      "ElihuUz",
+      "addressed",
+      "BildadUz",
+      "Job 32:6-14"
+    ],
+    [
+      "ElihuUz",
+      "addressed",
+      "ZopharUz",
+      "Job 32:6-14"
     ]
   ],
   "scene_reviews": {

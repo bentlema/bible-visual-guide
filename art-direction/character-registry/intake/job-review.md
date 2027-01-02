@@ -315,4 +315,67 @@ Read all 40 verses.
 | 24–34 | Keep the tests of trust and worship conditional. Compare the KJV reference to Adam with Genesis 3:8–13. |
 | 35–40 | The desired written accusation differs from the record Job wanted in 19:23–24. Preserve the conditional crop failure. The closing formula ends this address before Elihu. |
 
-Verified all 759 verses through chapter 31 in 96 sections. Next review Job 32 and Elihu’s introduction.
+Verified all 759 verses through chapter 31 in 96 sections.
+
+## Chapter 32 · Elihu enters
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Compare the three visitors at 2:11. Verse 2 names Barachel as father and Ram as kindred. Leave intermediate generations and any identification with another Ram open. Preserve the two grounds of anger. |
+| 6–14 | The three are addressed together. Age explains Elihu’s delay, inspiration his willingness to answer. |
+| 15–22 | The wine under pressure illustrates the need to speak. No new feast or named addressee. |
+
+## Chapter 33 · Answering Job
+
+Read all 33 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | Compare clay in 10:9, dread in 13:21, stocks in 13:27 and enmity in 19:11. Elihu combines these themes in his own account. |
+| 13–22 | Dreams terrify Job in 7:14. Elihu proposes a warning purpose and adds a sickbed example. |
+| 23–30 | Leave the interpreter unnamed. Compare the desired daysman of 9:33. The conditional restoration does not advance Job’s biography. |
+| 31–33 | Record an invitation. The next speech supplies no reply from Job. |
+
+## Chapter 34 · Testing words
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Compare 12:11 and 27:2 closely. In 21:14–16 Job reports the words of the prosperous wicked and distances himself from their counsel. Attribute the charge in 34:9 to Elihu. |
+| 10–20 | Compare the common Maker in 31:15. Withdrawal of breath is conditional. |
+| 21–30 | Read the cry of the poor beside 24:12. Preserve the different perspectives. |
+| 31–37 | Elihu proposes a confession and charges rebellion. Neither becomes an admission by Job. |
+
+## Chapter 35 · Profit and trust
+
+Read all 16 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Compare Eliphaz’s profit questions in 22:2–3. The address includes companions. |
+| 9–16 | Distinguish the oppressed voices from Elihu’s counsel to Job in verse 14. Compare 23:8–10. |
+
+## Chapter 36 · Affliction and instruction
+
+Read all 33 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | Compare discipline in 5:17. Keep the two possible outcomes distinct. |
+| 13–23 | Contrast the ransom found in 33:24 with the warning in 36:18. Record the warning without inferring an actual payment. |
+| 24–33 | Follow the shift from instruction to rain and clouds. Compare the weather and wisdom of 28:25–28. |
+
+## Chapter 37 · The sky above Job
+
+Read all 24 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–13 | Compare thunder in 26:14. Keep all three purposes in 37:13 open. |
+| 14–20 | Questions about clouds anticipate chapter 38. Preserve the looking glass as a comparison. |
+| 21–24 | End with Elihu. The LORD answers Job in 38:1. |
+
+Verified all 924 verses through chapter 37 in 115 sections. Next review Job 38 and the answer from the whirlwind.
