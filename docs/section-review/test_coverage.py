@@ -11,6 +11,20 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_kings_transition_and_mantle(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("JoramNorth", "succeeded", "AhaziahKing"), edges)
+        self.assertNotIn(("AhaziahKing", "parent_of", "JoramNorth"), edges)
+        self.assertIn(("JehoshaphatKing", "parent_of", "JoramJudah"), edges)
+        self.assertNotEqual(data["people"]["JoramNorth"], data["people"]["JoramJudah"])
+        self.assertNotIn(("Elijah", "parent_of", "Elisha"), edges)
+        for captain in ("CaptainFirst", "CaptainSecond", "CaptainThird"):
+            self.assertIn(("AhaziahKing", "sent", captain), edges)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["2 Kings 9:21-26", "recalls", "1 Kings 21:11-16"], links)
+        self.assertIn(["2 Kings 2:1-8", "continues", "1 Kings 19:19-21"], links)
+
     def test_elijah_and_two_jehus(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
