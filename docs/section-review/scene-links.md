@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,202 reviewed section anchors with 3,108 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,249 reviewed section anchors with 3,184 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -695,3 +695,9 @@ Revised 51 of 55 descriptions in 2 Corinthians. Titus is absent at Troas and pre
 Revised 55 descriptions. Keep the fourteen-year interval without equating the visit with a disputed Acts episode. Preserve the four uncertain James and John fellowship links in Galatians 2. Keep the covenant illustration in Galatians 4 distinct from parentage. In Ephesians keep the prison location unspecified, the armour figurative and the purpose of Tychicus’s mission separate from the bracketed subscription.
 
 All 57 local coverage tests passed. Checked the existing Galatians graph flags and the absence of parent assignments from the allegory. The 69 additional reading links bring the register to 3,108 pairs across 2,202 anchors. The historical audit covers 4,834 drafts and 31,102 verses. [Titus graph #259](https://github.com/bentlema/terraform/pull/259) remains pending after GitHub jobs failed without recorded steps. No deployment, rendering, asset or approval changes.
+
+## Follow the messengers and greetings in Philippians, Colossians and Thessalonians
+
+Revised 68 descriptions. Distinguish the intended dispatch of Timothy from the return of Epaphroditus. Keep Epaphras’s report at Colosse separate from the gift from Philippi. Tychicus and Onesimus share a mission. Leave the Marcus and Silvanus portrait matches unresolved. The reading paths between 1 Thessalonians 4–5 and 2 Thessalonians 2 compare passages without supplying dates, resolving the restrainer’s identity or erasing the KJV wording in each letter.
+
+All 58 local coverage tests passed. Read 35 relationship records in the four books, including five flagged links. The 76 additional links bring the register to 3,184 pairs across 2,249 anchors. Historical coverage remains 4,834 drafts and 31,102 verses. [Graph #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approvals.
