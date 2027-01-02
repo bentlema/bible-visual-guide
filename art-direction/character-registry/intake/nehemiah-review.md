@@ -98,4 +98,31 @@ Read all 18 verses.
 | 9–12 | Here the narrator identifies the Tirshatha as Nehemiah. Leave the singular speaker in verse 10 unnamed. Follow the sending of portions through verse 12. |
 | 13–18 | Separate the second day of study from the feast. Compare Leviticus 23:33–44 and Ezra 3:4. Preserve the comparison with the days of Jeshua son of Nun without claiming that no earlier feast was kept. |
 
-Next review Nehemiah 9 and the covenant names in chapter 10.
+## Chapter 9 · Confession and covenant
+
+Read all 38 verses. The speakers recount earlier events within the prayer.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Day twenty-four includes a quarter day of reading and another of confession and worship. Both lists contain eight positions. Bani occurs twice in verse 4 and once in verse 5. Leave the correspondence open. Reuse Jeshua, Kadmiel, Sherebiah and Shebaniah across the adjacent lists without assuming identity with later sealers. |
+| 6–8 | Follow creation, Abram's departure, his new name and the promise. Keep the patriarch in the remembered account. |
+| 9–15 | Preserve the order of the prayer from Egypt to Sinai and provision in the wilderness. |
+| 16–21 | Leave the captain unnamed. Preserve both the rebellion and the provision of guidance, food and water over forty years. |
+| 22–25 | Compare Numbers 21 for Sihon and Og. Keep the strong cities and planted land in the next generation's account. |
+| 26–31 | Compare Judges 2:11–19 for the repeated pattern of distress and deliverance. Leave the prophets unnamed. |
+| 32–38 | Return to present distress under foreign kings and the written pledge. Distinguish the sealing from the wider oath in 10:28–29. |
+
+## Chapter 10 · Seals and obligations
+
+Read all 39 verses. The register has 84 positions. The 83 sealed_with links connect each entry to the opening governor for navigation. The names may represent households. Do not count them as 84 independently identified portrait subjects.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep Nehemiah and Zidkijah first, then 21 names in verses 2–8. Hold the imported Azariah, Malchijah and Daniel matches for review. The list supplies no patronymics for those three. |
+| 9–13 | Preserve 17 Levite entries. Jeshua is son of Azaniah. Binnui belongs to the sons of Henadad. Keep both Shebaniah positions and both Hodijah positions. |
+| 14–27 | Preserve 44 chief entries. Hanan appears in verses 22 and 26 as well as the Levite list in verse 10. Hold the identification of Malluch with the Ezra 10:29 entry. |
+| 28–31 | Include wives, sons and daughters with understanding. Distinguish marriage, trade and debt obligations. Compare Deuteronomy 15 and Nehemiah 13. |
+| 32–34 | Keep the annual third of a shekel and the household wood lots distinct. |
+| 35–39 | Compare Numbers 18:8–32 for firstborn redemption and the tithe of tithes. Keep the priest's presence at collection distinct from the later delivery to the chambers. |
+
+Next review Nehemiah 11 and compare the Jerusalem residents with 1 Chronicles 9.

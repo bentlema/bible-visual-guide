@@ -11,6 +11,21 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_nehemiah_seals_and_repeated_names(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        seals = [b for a, r, b, v in data["links"] if a == "NehemiahGov"
+                 and r == "sealed_with" and v.startswith("Nehemiah 10:")]
+        self.assertEqual(83, len(seals))
+        self.assertEqual(83, len(set(seals)))
+        self.assertIn("JeshuaSeal", seals)
+        self.assertNotIn("JeshuaHigh", seals)
+        self.assertEqual({"HananRoll10v10", "HananRoll10v22", "HananRoll10v26"},
+                         {t for t in seals if t.startswith("HananRoll")})
+        self.assertEqual(3, sum(t.startswith("HodijahRoll") for t in seals))
+        self.assertEqual(3, sum(t.startswith("ShebaniahRoll") for t in seals))
+        self.assertEqual(3, len({data["people"][t] for t in (
+            "BaniRoll9v4", "BaniRoll9v4Second", "BaniRoll9v5")}))
+
     def test_nehemiah_water_gate(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         def group(kind, ref):

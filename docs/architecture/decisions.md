@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the prayer and 84 covenant entries in Nehemiah 9–10 · January 1, 2027
+
+Reviewed 77 verses across 13 sections. Added 47 provisional portrait prompts, four identity holds, 99 relationships and 27 scene links for 3,387 relationships and 4,412 links across 2,931 sections. Register positions remain distinct pending identity review. All 204 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 11. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Compare the return registers and trace the water gate reading in Nehemiah 7–8 · January 1, 2027
 
 Reviewed 91 verses across 13 sections. Added 12 provisional portrait prompts, one Hilkiah identity hold, 34 relationships and 16 scene links for 3,288 relationships and 4,385 links across 2,916 sections. All 203 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
