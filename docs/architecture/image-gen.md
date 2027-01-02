@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Distinguish the city and temple correspondence in Ezra 4–6 · January 1, 2027
+
+Reviewed 63 verses across 14 sections. Added 23 scene links and 21 relationships for 4,292 links across 2,879 sections and 3,022 relationships. Preserved Berechiah between Iddo and Zechariah. All 198 coverage and nine portrait tests passed locally with historical inventory. Continue at Ezra 7. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace the return register and foundation in Ezra 1–3 · January 1, 2027
 
 Reviewed 94 verses across 15 sections. Added 29 scene links and 16 relationships for 4,269 links across 2,867 sections and 3,001 relationships. Compared all eight register sections with Nehemiah 7. All 197 coverage and nine portrait tests passed locally using historical inventory. Continue at Ezra 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
