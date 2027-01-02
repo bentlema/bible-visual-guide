@@ -394,4 +394,30 @@ Read all 33 verses alongside 2 Kings 22–23.
 | 22–28 | Compare Tikvath and Hasrah with Tikvah and Harhas in 2 Kings 22:14. Keep Huldah’s answer to the king distinct from the public warning. Her assurance concerns the evil he will not see. Preserve the burial wording for comparison with chapter 35. |
 | 29–33 | Josiah now reads to the assembly. Keep the covenant and the people’s response distinct from the earlier private reading. |
 
-Next review 2 Chronicles 35, comparing Josiah’s Passover and death with 2 Kings 23.
+## Chapter 35 · Josiah’s Passover and death
+
+Read all 27 verses against 2 Kings 23.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Day fourteen of month one differs from Hezekiah’s second-month observance. The command about the ark does not specify a previous hiding place. |
+| 7–9 | Josiah gives 30,000 lambs and kids and 3,000 bullocks. Temple rulers give 2,600 small cattle and 300 oxen to the priests. Levite chiefs give 5,000 and 500 to Levites. Distinguish Jehiel from Jeiel. Hold the Hashabiah match with David’s earlier tribal officer. |
+| 10–15 | Preserve the different cooking methods and the provision for those on duty. David’s music leaders belong to the earlier command. |
+| 16–19 | Retain the eighteenth regnal year and seven days of unleavened bread. The comparison reaches back to Samuel’s time. |
+| 20–24 | Chronicles moves from wounding at Megiddo to a second chariot, return to Jerusalem and death. In 2 Kings 23:29–30 the servants carry Josiah dead from Megiddo. Preserve the differing sequences. Read Huldah’s assurance in 34:28 with its statement that Josiah would not see the coming calamity. |
+| 25–27 | Jeremiah laments Josiah. The text does not identify a specific surviving poem. Do not invent a lament or attribute a particular chapter to this event. |
+
+## Chapter 36 · Exile and proclamation
+
+Read all 23 verses against 2 Kings 23–25, 1 Chronicles 3:15 and Ezra 1:1–4.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Keep the brothers distinct. Necho removes Jehoahaz and renames Eliakim as Jehoiakim. The levy is 100 talents of silver and one of gold. |
+| 5–8 | Jehoiakim is bound for transport. The vessels are explicitly placed in Babylon. Do not infer the king’s arrival from that of the vessels. |
+| 9–10 | Retain eight years and three months ten days here alongside eighteen years and three months in 2 Kings 24:8. Preserve the brother wording here. The explicit father’s brother in 2 Kings 24:17 and sons of Josiah in 1 Chronicles 3:15 support the uncle relationship. No second sibling edge or forced age reconciliation. |
+| 11–16 | Preserve Zedekiah’s oath, rebellion and refusal to humble himself before Jeremiah. Distinguish repeated messages to the people from the king’s encounter. |
+| 17–21 | Compare the land’s sabbaths with Leviticus 26:34 and the seventy years with Jeremiah 25:11. Keep the different removals of temple vessels distinct. |
+| 22–23 | Compare Jeremiah 29:10 and the overlapping proclamation in Ezra 1. The invitation ends Chronicles. The response belongs to Ezra. |
+
+Next review Ezra 1, comparing the proclamation and the returned vessels with the end of Chronicles.

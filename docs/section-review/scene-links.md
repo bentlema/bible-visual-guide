@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,841 reviewed section anchors with 4,217 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,847 reviewed section anchors with 4,240 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -851,3 +851,7 @@ Return from the reopened doors and restored vessels to Ahaz’s closure. Compare
 ## The siege and the book
 
 Compare the Assyrian challenge with the earlier reforms and Isaiah 36. Follow the sign and embassy into Isaiah 38–39. From Amon’s refusal to humble himself return to Manasseh’s prayer. Compare Josiah’s public reading with Shaphan’s reading to the king.
+
+## Closing 2 Chronicles
+
+Compare the first-month Passover with Hezekiah’s delayed observance and follow Josiah’s wound back to Huldah’s answer. The exile links lead to Leviticus and Jeremiah. The final proclamation opens a two-way reading path to Ezra 1:1–4. All 152 section ranges have matching review rows and cover the 822 verses in sequence.
