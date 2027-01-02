@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,478 reviewed section anchors with 5,612 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,495 reviewed section anchors with 5,640 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1035,3 +1035,7 @@ Compare the pledge with 11:15 and the ant with 30:25. Follow the repeated langua
 ## Proverbs 8–9
 
 Compare the sea’s appointed boundary with Job 38 and the gathering of waters in Genesis 1. Follow the invitations in Proverbs 9 both in reading order and directly across the intervening counsel. The road toward death at the end of chapter 7 is a thematic parallel only.
+
+## Proverbs 10–12
+
+Compare the wise son in 10:1 with 15:20 and the fortified city in 10:15 with 18:11. Read the scales of 11:1 alongside Leviticus 19:36, Proverbs 16:11 and 20:23. The LORD’s delight and abomination recur in 11:20. Trace the worker tilling for bread from 12:11 to 28:19.

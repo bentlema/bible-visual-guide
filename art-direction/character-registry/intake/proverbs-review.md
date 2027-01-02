@@ -62,4 +62,25 @@ Read all 36 and 18 verses respectively. In 9:4 and 9:16 the opening “Whoso is 
 | 9:7–12 | Preserve the intervening teaching and compare the beginning of knowledge in 1:7. |
 | 9:13–18 | The final warning belongs to the narrator. Leave the guests unnamed and preserve the distinction from the woman in chapter 7. |
 
-Verified 256 verses across 31 sections through Proverbs 9. Next review Proverbs 10. Formal inventory intake remains at 2 Samuel 1.
+Verified 256 verses across 31 sections through Proverbs 9.
+
+## Proverbs 10–12 · Paired sayings about work, speech and justice
+
+Read all 32, 31 and 28 verses respectively. Use separate illustrations for adjacent comparisons. The reading order follows the text without implying that the same family or worker appears throughout. The gracious woman in 11:16 has a provisional portrait prompt only.
+
+| Section | Decision |
+|---|---|
+| 10:1–5 | The heading supplies the attribution. The parents and harvest workers are illustrative roles. |
+| 10:6–14 | Keep the repeated warnings about the mouth in verses 6 and 11. Retain the 1 Peter 4 parallel. |
+| 10:15–22 | Compare the strong city in 18:11. Keep the blessing in verse 22 distinct from the rich man’s image of security. |
+| 10:23–32 | The sensory comparisons describe the senders’ experience. Keep the judgment on speech in the reading. |
+| 11:1–8 | Compare the weights in Leviticus 19 and Proverbs 16 and 20. |
+| 11:9–14 | The confidential matter stays private. The public council illustrates a separate saying. |
+| 11:15–22 | Record a representative study for verse 16. The final comparison supplies no identity for her. |
+| 11:23–31 | Keep the sale of grain distinct from the earlier image of generosity. |
+| 12:1–7 | Compare chapter 31 without identifying the wives or assigning a named husband. |
+| 12:8–14 | Keep care for an animal visible in its own right. Compare the tillage saying in 28:19. |
+| 12:15–22 | The sword is a simile. No physical attack is described. |
+| 12:23–28 | Keep the hunter and the discouraged hearer separate. |
+
+Verified 347 verses across 43 sections through Proverbs 12. Next review Proverbs 13. Formal inventory intake remains at 2 Samuel 1.
