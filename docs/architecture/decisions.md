@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Complete Psalms Book II and trace the quotations of Psalm 69 · January 1, 2027
+
+Reviewed 85 verses in 12 sections. Added 28 scene links and a provisional portrait study for the unnamed older speaker in Psalm 71. Verified 1,081 verses through Psalm 72 and 5,131 scene links across the register. All 226 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 73. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 61–68 and trace the crossing and sanctuary procession · January 1, 2027
 
 Reviewed 116 verses in 20 sections. Added 35 scene links and one provisional prompt for the woman dividing spoil. Verified 996 verses through Psalm 68. Keep the wilderness occasion open and distinguish tribal names from individual portraits. All 225 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 69. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,260 reviewed section anchors with 5,103 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,268 reviewed section anchors with 5,131 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -971,3 +971,7 @@ Psalm 57 links to both cave accounts as comparisons. Psalm 59 links to the watch
 ## Psalms 61–68
 
 The sea crossing in Psalm 66 recalls Exodus 14. Compare the Jordan crossing separately. The blessing in Psalm 67 echoes Numbers 6. Psalm 68 opens with language like Numbers 10:35 and recalls Sinai alongside Judges 5. The link to Ephesians 4 preserves the distinct wording about gifts in each passage.
+
+## Psalms 69–72
+
+John 2:17 and Romans 15:3 draw on different halves of Psalm 69:9. Matthew 27:34 and John 19:29–30 each connect to 69:21. Psalm 71 remains anonymous. The last line of Psalm 72 connects to the genealogy at the close of Ruth.
