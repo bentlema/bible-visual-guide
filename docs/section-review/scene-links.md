@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,081 reviewed section anchors with 2,904 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,129 reviewed section anchors with 2,982 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -677,3 +677,9 @@ Revised 34 of 38 descriptions. Romans 1:3 and 2 Timothy 2:8 connect Davidic desc
 Revised 36 descriptions. Paul’s descent from Abraham and affiliation with Benjamin have separate evidence. Hold the planned visit to Spain as a proposal. Remove the portrait assignments of Aristobulus and Narcissus from their household greetings while retaining the records and relationships. Preserve the distinction between Rufus’s parent and Paul’s address to her. Keep the KJV subscription separate from the doxology. The comparison with Acts 18:24–28 concerns the same helpers and does not identify the incident in which they risked their lives.
 
 [Graph #256](https://github.com/bentlema/terraform/pull/256) and [#257](https://github.com/bentlema/terraform/pull/257) merged. Live deployment remains unverified. All 147 relationship and 54 coverage tests passed locally. Adding 41 reading links brings the register to 2,904 pairs across 2,081 anchors. Historical coverage remains 4,834 drafts across 31,102 verses. No changes to rendering, assets or approvals.
+
+## Follow the Corinthian households, testimony and collection through 1 Corinthians
+
+Revised 67 of 71 descriptions. The report from Chloe’s people and baptism of Stephanas’s household do not require portraits of those two namesakes in 1:10–17. Stephanas remains in the named delegation in 16:17. Keep 23,000 in one day in 10:8 and the plague count of 24,000 in Numbers 25:9 without inventing a chronology. Keep James unassigned in the appearance list. Distinguish Paul’s handwritten salutation from the bracketed subscription.
+
+[Graph #258](https://github.com/bentlema/terraform/pull/258) merged. Deployment remains unverified. All 148 relationship and 55 coverage tests passed locally. The 78 new reading links bring the register to 2,982 pairs across 2,129 anchors. All 31,102 verse addresses remain covered by 4,834 drafts. No changes to rendering, assets or approval history.
