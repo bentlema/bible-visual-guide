@@ -29806,6 +29806,186 @@
       "instructed",
       "MordE",
       "Esther 4:15-17"
+    ],
+    [
+      "EstherE",
+      "invited",
+      "AhasE",
+      "Esther 5:4-5"
+    ],
+    [
+      "EstherE",
+      "invited",
+      "HamanE",
+      "Esther 5:4-5"
+    ],
+    [
+      "ZereshE",
+      "spouse_of",
+      "HamanE",
+      "Esther 5:10"
+    ],
+    [
+      "ZereshE",
+      "advised",
+      "HamanE",
+      "Esther 5:14"
+    ],
+    [
+      "HamanE",
+      "plotted_against",
+      "MordE",
+      "Esther 5:14"
+    ],
+    [
+      "HamanE",
+      "advised",
+      "AhasE",
+      "Esther 6:6-9"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "HamanE",
+      "Esther 6:10"
+    ],
+    [
+      "HamanE",
+      "proclaimed_honour_for",
+      "MordE",
+      "Esther 6:11"
+    ],
+    [
+      "ZereshE",
+      "warned",
+      "HamanE",
+      "Esther 6:13"
+    ],
+    [
+      "EstherE",
+      "petitioned",
+      "AhasE",
+      "Esther 7:3-4"
+    ],
+    [
+      "EstherE",
+      "accused",
+      "HamanE",
+      "Esther 7:6"
+    ],
+    [
+      "HamanE",
+      "pleaded_with",
+      "EstherE",
+      "Esther 7:7"
+    ],
+    [
+      "AhasE",
+      "granted_estate_to",
+      "EstherE",
+      "Esther 8:1"
+    ],
+    [
+      "AhasE",
+      "entrusted_ring_to",
+      "MordE",
+      "Esther 8:2"
+    ],
+    [
+      "EstherE",
+      "appointed",
+      "MordE",
+      "Esther 8:2"
+    ],
+    [
+      "AhasE",
+      "authorized_writing_by",
+      "EstherE",
+      "Esther 8:7-8"
+    ],
+    [
+      "AhasE",
+      "authorized_writing_by",
+      "MordE",
+      "Esther 8:7-8"
+    ],
+    [
+      "EstherE",
+      "wrote_with",
+      "MordE",
+      "Esther 9:29"
+    ],
+    [
+      "AhasE",
+      "promoted",
+      "MordE",
+      "Esther 10:2-3"
+    ],
+    [
+      "MordE",
+      "second_to",
+      "AhasE",
+      "Esther 10:3"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "ParshandathaEsther",
+      "Esther 9:7-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "DalphonEsther",
+      "Esther 9:7-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "AspathaEsther",
+      "Esther 9:7-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "PorathaEsther",
+      "Esther 9:8-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "AdaliaEsther",
+      "Esther 9:8-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "AridathaEsther",
+      "Esther 9:8-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "ParmashtaEsther",
+      "Esther 9:9-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "ArisaiEsther",
+      "Esther 9:9-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "AridaiEsther",
+      "Esther 9:9-10"
+    ],
+    [
+      "HamanE",
+      "parent_of",
+      "VajezathaEsther",
+      "Esther 9:9-10"
     ]
   ],
   "scene_reviews": {

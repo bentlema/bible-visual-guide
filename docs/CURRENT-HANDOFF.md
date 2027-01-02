@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Complete Esther from the first banquet to Mordecai’s office · January 1, 2027
+
+Reviewed the remaining 90 verses across 21 sections. Verified all 167 verses in 39 sections in KJV order. Added 30 relationships and 22 scene links for 3,636 relationships and 4,502 links across 2,948 sections. All 209 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the court, kinship and first decree in Esther 1–4 · January 1, 2027
 
 Reviewed 77 verses across 18 sections. Added 55 relationships and 14 scene links for 3,606 relationships and 4,480 links across 2,948 sections. Preserved Mordecai’s distinct kinship and caregiving roles. All 208 coverage and nine portrait tests passed locally with historical inventory. Continue at Esther 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

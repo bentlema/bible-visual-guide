@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,948 reviewed section anchors with 4,480 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,948 reviewed section anchors with 4,502 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -903,3 +903,7 @@ Follow the public reading back to Moses and Balaam. Compare the interrupted prov
 ## Esther 1–4
 
 The Shushan link marks a common setting. Follow the command concerning Vashti into the search for a queen. Compare the two multilingual dispatches and follow the copy of the second decree through Hatach to Esther. The sceptre exception leads into chapter 5.
+
+## Esther 5–10
+
+Follow the honour in the street back to the record of service. Compare the two dispatches and the later decisions about spoil. Keep the royal writing distinct from the Purim letters and return from Mordecai’s final office to the transfer of the ring.
