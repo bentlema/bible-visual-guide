@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Psalms 73–77 and trace Asaph’s recollection of deliverance · January 1, 2027
+
+Reviewed 93 verses in 14 sections. Added 28 scene links and the direction of Asaph’s psalm to Jeduthun. Verified 1,174 verses through Psalm 77, new link targets, duplicate pairs and unchanged cast tokens against retained and GitHub data. The executor was offline for the Python suite. GitHub validation pending. Continue at Psalm 78. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete Psalms Book II and trace the quotations of Psalm 69 · January 1, 2027
 
 Reviewed 85 verses in 12 sections. Added 28 scene links and a provisional portrait study for the unnamed older speaker in Psalm 71. Verified 1,081 verses through Psalm 72 and 5,131 scene links across the register. All 226 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 73. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

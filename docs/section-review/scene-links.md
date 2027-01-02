@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,268 reviewed section anchors with 5,131 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,279 reviewed section anchors with 5,159 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -975,3 +975,7 @@ The sea crossing in Psalm 66 recalls Exodus 14. Compare the Jordan crossing sepa
 ## Psalms 69–72
 
 John 2:17 and Romans 15:3 draw on different halves of Psalm 69:9. Matthew 27:34 and John 19:29–30 each connect to 69:21. Psalm 71 remains anonymous. The last line of Psalm 72 connects to the genealogy at the close of Ruth.
+
+## Psalms 73–77
+
+Trace the shift of slippery ground in Psalm 73 from the speaker’s near fall to the fate of those he envied. Compare the music headings in Psalms 39, 62 and 77 with 1 Chronicles 25:6. Keep the leaders named in Psalm 77 distinct from the longer list at Micah 6:4.

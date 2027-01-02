@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_77_heading_and_leaders(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["AsaphSinger", "directed_psalm_to", "JeduthunC", "Psalms 77:1"], data["links"])
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Psalms 77:16-20", "recalls", "Exodus 14:21-25"], links)
+        self.assertIn(["Psalms 77:16-20", "parallel", "Micah 6:4-4"], links)
+        rows = (review.HERE / "psalms.txt").read_text(encoding="utf8").splitlines()
+        self.assertTrue(any(row.startswith("77:16-20 Moses Aaron | ") for row in rows))
+
     def test_psalms_book_two_close(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for source in ("John 2:12-17", "Romans 15:1-6"):
