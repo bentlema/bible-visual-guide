@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Complete the Ezra reading and reconcile the 113 register entries · January 1, 2027
+
+Reviewed the final 59 verses in ten sections, completing the supplemental reading of Ezra’s 280 verses in 51 sections. Added four portrait proposals, 106 relationships and 17 scene links for 3,190 relationships and 4,321 links across 2,891 sections. All 200 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace Ezra’s delegation and the temple gifts in Ezra 7–8 · January 1, 2027
 
 Reviewed 64 verses across 12 sections. Added three portrait proposals, 62 relationships and 12 scene links for 3,084 relationships and 4,304 links across 2,879 sections. Verified all eleven envoys and kept the longer priestly genealogy intact. All 199 coverage and nine portrait tests passed locally with historical inventory. Continue at Ezra 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

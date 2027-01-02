@@ -4302,5 +4302,22 @@
   ["Ezra 8:24-30", "recalls", "Ezra 7:11-20"],
   ["Ezra 8:24-30", "recalls", "Ezra 1:7-11"],
   ["Ezra 8:31-36", "recalls", "Ezra 7:7-10"],
-  ["Ezra 8:31-36", "recalls", "Ezra 6:16-18"]
+  ["Ezra 8:31-36", "recalls", "Ezra 6:16-18"],
+  ["Ezra 9:1-4", "continues", "Ezra 8:31-36"],
+  ["Ezra 9:5-9", "continues", "Ezra 9:1-4"],
+  ["Ezra 9:5-9", "recalls", "Ezra 6:13-15"],
+  ["Ezra 9:5-9", "recalls", "2 Chronicles 36:17-21"],
+  ["Ezra 9:10-15", "continues", "Ezra 9:5-9"],
+  ["Ezra 9:10-15", "recalls", "Deuteronomy 7:1-11"],
+  ["Ezra 10:1-5", "continues", "Ezra 9:10-15"],
+  ["Ezra 10:6-8", "continues", "Ezra 10:1-5"],
+  ["Ezra 10:9-14", "continues", "Ezra 10:6-8"],
+  ["Ezra 10:9-14", "parallel", "Nehemiah 13:23-27"],
+  ["Ezra 10:15-17", "continues", "Ezra 10:9-14"],
+  ["Ezra 10:18-24", "continues", "Ezra 10:15-17"],
+  ["Ezra 10:18-24", "recalls", "Ezra 2:36-42"],
+  ["Ezra 10:25-33", "continues", "Ezra 10:18-24"],
+  ["Ezra 10:25-33", "recalls", "Ezra 2:3-20"],
+  ["Ezra 10:34-44", "continues", "Ezra 10:25-33"],
+  ["Ezra 10:34-44", "recalls", "Ezra 10:1-5"]
 ]

@@ -99,4 +99,30 @@ Read all 36 verses.
 | 24–30 | Keep 650 talents of silver, 100 talents of silver vessels, 100 talents of gold, twenty gold basons of 1,000 drams and two fine copper vessels distinct. Link Sherebiah and Hashabiah to the trust without assigning a new priestly lineage. |
 | 31–36 | Depart Ahava on day twelve. After three days in Jerusalem, four men receive the weighing on day four. Record Uriah, Phinehas, Jeshua and Binnui as their respective fathers. Keep Phinehas and Jeshua separate from prominent namesakes. Preserve the offerings of 12 bullocks, 96 rams, 77 lambs and 12 goats before the commissions reach the officials. |
 
-Next review Ezra 9 and the individual cases in chapter 10.
+## Chapter 9 · Report and confession
+
+Read all 15 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | The princes report the involvement of leaders. Keep the eight peoples in the report without inferring any individual wife's origin. Ezra sits until the evening sacrifice. |
+| 5–9 | Ezra includes himself in the confession. Retain the nail and wall in the prayer without inferring a dated construction event. |
+| 10–15 | Compare Deuteronomy 7:1–11. Keep the question in verse 14 and the closing acknowledgment in verse 15 distinct. |
+
+## Chapter 10 · Assembly, examination and register
+
+Read all 44 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Shechaniah, son of Jehiel, speaks of hope and proposes the covenant. The shared Elam heading makes Jehiel in verse 26 worth comparing. Leave the identification open. |
+| 6–8 | The chamber belongs to Johanan son of Eliashib. Do not assume he is present or show a forfeiture merely because the proclamation threatens one. |
+| 9–14 | Mark day twenty of the ninth month. The crowd cites heavy rain and the number of cases in asking for appointments. |
+| 15–17 | Follow the KJV wording about Jonathan and Jahaziah and the two who helped them. Avoid assigning motives. Examination runs from the first day of the tenth month to the first day of the first month. |
+| 18–24 | Count 17 priests (4 + 2 + 5 + 6), six Levites, one singer and three porters. Keep the ram with the first group. Kelaiah is explicitly Kelita. Jozabad appears in separate priestly and Levitical lists. |
+| 25–33 | Count 52 entries (7 + 6 + 6 + 4 + 6 + 8 + 8 + 7). Preserve Malchiah and Malchijah. Continue Harim's list through verse 32. |
+| 34–44 | Count 27 entries under the repeated Bani heading and seven under Nebo. Preserve both Shelemiah entries. Verse 44 gives no individual child assignments or case outcomes. |
+
+The register has 113 entries. The historical inventory anchors 109 here. Supplemental prompts distinguish Eliezer and Jarib in verse 18, Maaseiah in verse 21 and Eliezer in verse 23. Keep possible matches with the envoys in 8:16 open. A listed_with link groups entries for navigation without asserting kinship, household leadership or a separate approval.
+
+All 280 verses in 51 sections have received this supplemental reading. Continue at Nehemiah 1.
