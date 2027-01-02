@@ -905,4 +905,27 @@ Read all 145 verses. Checked the refrain in each verse of Psalm 136. Psalms 138�
 | 144:5–11 | Preserve the repeated appeal around verses 9–10. |
 | 144:12–15 | Keep the household and civic blessings prospective. |
 
-Verified all 2,381 verses in 396 sections through Psalm 144. Next review Psalm 145. Formal inventory intake remains at 2 Samuel 1.
+Verified all 2,381 verses in 396 sections through Psalm 144.
+
+## Psalms 145–150 · Closing praise
+
+Read all 80 verses. Psalm 145 names David in its heading. Leave the voices of the last five songs unnamed.
+
+| Section | Decision |
+|---|---|
+| 145:1–7 | David’s heading identifies the voice. The generations remain unnamed. |
+| 145:8–13 | Keep the KJV sequence from verse 13 directly into verse 14. |
+| 145:14–21 | The open hand expresses provision. Compare Psalm 104. |
+| 146:1–5 | Keep the mortal prince anonymous. |
+| 146:6–10 | Separate examples of mercy without inventing a single family. |
+| 147:1–6 | Leave the gathering undated. |
+| 147:7–11 | Keep the change from physical power to trust. |
+| 147:12–20 | Keep the closing distinction concerning the nations in the reading. |
+| 148:1–6 | The heavenly summons precedes the earthly one. |
+| 148:7–14 | Keep the KJV word dragons without assigning a species. |
+| 149:1–5 | Keep the audible singing of verse 5. |
+| 149:6–9 | Leave the rulers and historical setting unspecified. |
+| 150:1–2 | Mark the change from place to grounds for praise. |
+| 150:3–6 | Preserve the KJV instrument order without imposing modern organ design. |
+
+Verified all 2,461 KJV verses in order across 410 sections and 150 psalms. Each section has a scene description and at least one reading link. This checks editorial coverage only. Formal inventory intake remains at 2 Samuel 1. Next review Proverbs 1.

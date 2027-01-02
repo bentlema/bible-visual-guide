@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,432 reviewed section anchors with 5,521 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,446 reviewed section anchors with 5,549 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1019,3 +1019,7 @@ Compare the maker of heaven and earth in Psalms 121, 124 and 134. Set the full s
 ## Psalms 135–144
 
 Keep the Numbers 21 accounts for each king linked separately to both songs. Compare the suspended harps in exile with the songs of restoration in Psalm 126. Follow the search of the heart from the opening to the close of Psalm 139. The training, storm and rescue in Psalm 144 each have distinct parallels in Psalm 18.
+
+## Psalms 145–150
+
+Compare provision in Psalms 104 and 145, the bowed raised in 145 and 146, and praise by all flesh in 145 with every breathing creature in 150. Follow the instruments from 149 into the closing song. The full-book check also connects the deceitful tongue in 120:2–3 with 52:2–4 without transferring Doeg’s identity. All 410 Psalms sections now participate in the reading graph.
