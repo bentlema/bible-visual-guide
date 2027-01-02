@@ -73,4 +73,30 @@ Read all 22 verses.
 | 16–18 | Record 100 bullocks, 200 rams, 400 lambs and twelve goats for the twelve tribes. |
 | 19–22 | Passover falls on day fourteen of month one. Preserve the seven days of celebration and the title king of Assyria without inferring a new personal identity. |
 
-Next review Ezra 7 and compare the priestly descent with 1 Chronicles 6.
+## Chapter 7 · The scribe and his commission
+
+Read all 28 verses alongside 1 Chronicles 6:4–15.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Ezra lists sixteen forebears. Between Meraioth and the Azariah who fathered Amariah, Chronicles gives Amariah, Ahitub, Zadok, Ahimaaz, Azariah and Johanan. Preserve the longer chain. Treat Ezra's connection to the priestly Seraiah as descent without asserting immediate paternity. |
+| 7–10 | The first day of month one begins the journey from Babylon. Distinguish the departure from Ahava in 8:31. Arrival falls on day one of month five. |
+| 11–20 | Distinguish the voluntary travellers, gifts from the king and his seven counsellors, local offerings, vessels and supplementary treasury provision. |
+| 21–24 | The limits cover 100 talents of silver, 100 measures of wheat and 100 baths each of wine and oil. Salt has no prescribed quantity. Exemptions apply to the listed temple workers. |
+| 25–28 | The commission ends at verse 26. Ezra's blessing and gathering of leaders follow. |
+
+## Chapter 8 · The company and the weighing
+
+Read all 36 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Track priestly and Davidic descent separately. Use the existing Hattush cross-reference to 1 Chronicles 3:22. Keep Zechariah of verse 3 separate from verses 11 and 16. The son of Jahaziel remains unnamed. |
+| 6–14 | Preserve Josiphiah's unnamed son. Distinguish the father Bebai from the clan label. The sixty accompany the three Adonikam leaders together and the seventy accompany both Bigvai leaders. |
+| 15–17 | Keep all eleven envoys, nine chiefs and two men of understanding. Elnathan occupies positions four, six and eleven. The recipient is Iddo of Casiphia. |
+| 18–20 | Retain the counts of eighteen, twenty and 220 separately. Keep open whether the man of understanding is Sherebiah. Preserve Merari between Levi and Mahli when comparing 1 Chronicles 6:1,19. |
+| 21–23 | Ezra declines to request a military escort. The fast concerns the route, the children and the goods. |
+| 24–30 | Keep 650 talents of silver, 100 talents of silver vessels, 100 talents of gold, twenty gold basons of 1,000 drams and two fine copper vessels distinct. Link Sherebiah and Hashabiah to the trust without assigning a new priestly lineage. |
+| 31–36 | Depart Ahava on day twelve. After three days in Jerusalem, four men receive the weighing on day four. Record Uriah, Phinehas, Jeshua and Binnui as their respective fathers. Keep Phinehas and Jeshua separate from prominent namesakes. Preserve the offerings of 12 bullocks, 96 rams, 77 lambs and 12 goats before the commissions reach the officials. |
+
+Next review Ezra 9 and the individual cases in chapter 10.

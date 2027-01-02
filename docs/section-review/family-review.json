@@ -3243,6 +3243,36 @@
       ],
       "decision": "Compare the overseer under Hezekiah without assuming identity.",
       "prompt": "A mature man with a rounded jaw, a dark beard and a slate blue wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "ezra/phinehas-father-of-eleazar",
+      "name": "Phinehas father of Eleazar",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:33"
+      ],
+      "decision": "Keep the named father distinct from earlier namesakes and household labels pending independent evidence.",
+      "prompt": "A mature man with a high brow, greying curls and a clay red mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "ezra/jeshua-father-of-jozabad",
+      "name": "Jeshua father of Jozabad",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:33"
+      ],
+      "decision": "Keep the named father distinct from earlier namesakes and household labels pending independent evidence.",
+      "prompt": "A mature man with a narrow chin, silver beard and a muted green tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "ezra/bebai-father-of-zechariah",
+      "name": "Bebai father of Zechariah",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:11"
+      ],
+      "decision": "Keep the named father distinct from earlier namesakes and household labels pending independent evidence.",
+      "prompt": "A mature man with a broad forehead, close dark beard and an ochre wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -6260,7 +6290,37 @@
     "BarzillaiPriest": "ezra/barzillai-ezra-2-61",
     "BarzillaiDaughter": "ezra/the-daughter-of-barzillai-whose-husband-took-the-family-name",
     "IddoProphetLine": "ezra/iddo-ezra-5-1",
-    "BerechiahProphetLine": "zechariah/berechiah-zechariah-1-1"
+    "BerechiahProphetLine": "zechariah/berechiah-zechariah-1-1",
+    "PhinehasWeigh": "ezra/phinehas-father-of-eleazar",
+    "JeshuaWeigh": "ezra/jeshua-father-of-jozabad",
+    "BebaiFather": "ezra/bebai-father-of-zechariah",
+    "EzraZerahiah4": "ezra/zerahiah-ezra-8-4",
+    "EzraElihoenai4": "ezra/elihoenai",
+    "EzraJonathan6": "ezra/jonathan-ezra-8-6",
+    "EzraEbed6": "ezra/ebed",
+    "EzraAthaliah7": "ezra/athaliah-ezra-8-7",
+    "EzraJeshaiah7": "ezra/jeshaiah-ezra-8-7",
+    "EzraMichael8": "ezra/michael-ezra-8-8",
+    "EzraZebadiah8": "ezra/zebadiah-ezra-8-8",
+    "EzraJehiel9": "ezra/jehiel-ezra-8-9",
+    "EzraObadiah9": "ezra/obadiah-ezra-8-9",
+    "EzraZechariah11": "ezra/zechariah-ezra-8-11",
+    "EzraHakkatan12": "ezra/hakkatan",
+    "EzraJohanan12": "ezra/johanan-ezra-8-12",
+    "EzraUriah33": "ezra/uriah",
+    "EzraBinnui33": "ezra/binnui-ezra-8-33",
+    "EzraEliezer16": "ezra/eliezer-ezra-8-16",
+    "EzraAriel16": "ezra/ariel",
+    "EzraShemaiah16": "ezra/shemaiah-ezra-8-16",
+    "EzraJarib16": "ezra/jarib",
+    "EzraNathan16": "ezra/nathan-ezra-8-16",
+    "EzraMeshullam16": "ezra/meshullam-ezra-8-16",
+    "EzraJoiarib16": "ezra/joiarib-ezra-8-16",
+    "EzraZechariah3": "ezra/zechariah-ezra-8-3",
+    "EzraEliphelet13": "ezra/eliphelet-ezra-8-13",
+    "EzraJeiel13": "ezra/jeiel-ezra-8-13",
+    "EzraShemaiah13": "ezra/shemaiah-ezra-8-13",
+    "EzraJeshaiah19": "ezra/jeshaiah-ezra-8-19"
   },
   "columns": [
     "subject",
@@ -24400,6 +24460,378 @@
       "commanded",
       "ShetharE",
       "Ezra 6:6-12"
+    ],
+    [
+      "EzraScribe",
+      "descended_from",
+      "SeraiahPriest",
+      "Ezra 7:1-5"
+    ],
+    [
+      "ChrAzariahSonOfJohanan",
+      "descended_from",
+      "ChrMeraioth1Chronicles66",
+      "Ezra 7:3"
+    ],
+    [
+      "GershomE",
+      "descended_from",
+      "Phinehas",
+      "Ezra 8:2"
+    ],
+    [
+      "DanielE",
+      "descended_from",
+      "Ithamar",
+      "Ezra 8:2"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "descended_from",
+      "David",
+      "Ezra 8:2"
+    ],
+    [
+      "EzraZerahiah4",
+      "parent_of",
+      "EzraElihoenai4",
+      "Ezra 8:4"
+    ],
+    [
+      "EzraJonathan6",
+      "parent_of",
+      "EzraEbed6",
+      "Ezra 8:6"
+    ],
+    [
+      "EzraAthaliah7",
+      "parent_of",
+      "EzraJeshaiah7",
+      "Ezra 8:7"
+    ],
+    [
+      "EzraMichael8",
+      "parent_of",
+      "EzraZebadiah8",
+      "Ezra 8:8"
+    ],
+    [
+      "EzraJehiel9",
+      "parent_of",
+      "EzraObadiah9",
+      "Ezra 8:9"
+    ],
+    [
+      "BebaiFather",
+      "parent_of",
+      "EzraZechariah11",
+      "Ezra 8:11"
+    ],
+    [
+      "EzraHakkatan12",
+      "parent_of",
+      "EzraJohanan12",
+      "Ezra 8:12"
+    ],
+    [
+      "EzraUriah33",
+      "parent_of",
+      "MeremothE",
+      "Ezra 8:33"
+    ],
+    [
+      "PhinehasWeigh",
+      "parent_of",
+      "EleazarE",
+      "Ezra 8:33"
+    ],
+    [
+      "JeshuaWeigh",
+      "parent_of",
+      "JozabadE",
+      "Ezra 8:33"
+    ],
+    [
+      "EzraBinnui33",
+      "parent_of",
+      "NoadiahE",
+      "Ezra 8:33"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraEliezer16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraEliezer16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraAriel16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraAriel16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraShemaiah16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraShemaiah16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "ElnathanA",
+      "Ezra 8:16"
+    ],
+    [
+      "ElnathanA",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraJarib16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraJarib16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "ElnathanB",
+      "Ezra 8:16"
+    ],
+    [
+      "ElnathanB",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraNathan16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraNathan16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "ZechariahEnvoy",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraMeshullam16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraMeshullam16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "EzraJoiarib16",
+      "Ezra 8:16"
+    ],
+    [
+      "EzraJoiarib16",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "ElnathanC",
+      "Ezra 8:16"
+    ],
+    [
+      "ElnathanC",
+      "sent_to",
+      "IddoCasiphia",
+      "Ezra 8:16-17"
+    ],
+    [
+      "GershomE",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-2"
+    ],
+    [
+      "DanielE",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-2"
+    ],
+    [
+      "ChrHattush1Chronicles322",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-2"
+    ],
+    [
+      "EzraZechariah3",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-3"
+    ],
+    [
+      "EzraElihoenai4",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-4"
+    ],
+    [
+      "JahazielSon",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-5"
+    ],
+    [
+      "EzraEbed6",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-6"
+    ],
+    [
+      "EzraJeshaiah7",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-7"
+    ],
+    [
+      "EzraZebadiah8",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-8"
+    ],
+    [
+      "EzraObadiah9",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-9"
+    ],
+    [
+      "JosiphiahSon",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-10"
+    ],
+    [
+      "EzraZechariah11",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-11"
+    ],
+    [
+      "EzraJohanan12",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-12"
+    ],
+    [
+      "EzraEliphelet13",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-13"
+    ],
+    [
+      "EzraJeiel13",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-13"
+    ],
+    [
+      "EzraShemaiah13",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-13"
+    ],
+    [
+      "UthaiE",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-14"
+    ],
+    [
+      "ZabbudE",
+      "travelled_with",
+      "EzraScribe",
+      "Ezra 8:1-14"
+    ],
+    [
+      "EzraJeshaiah19",
+      "descended_from",
+      "MerariGeRoll",
+      "Ezra 8:19"
+    ],
+    [
+      "HashabiahE",
+      "listed_with",
+      "EzraJeshaiah19",
+      "Ezra 8:19"
+    ],
+    [
+      "EzraScribe",
+      "entrusted_vessels_to",
+      "SherebiahE",
+      "Ezra 8:24-30"
+    ],
+    [
+      "EzraScribe",
+      "entrusted_vessels_to",
+      "HashabiahE",
+      "Ezra 8:24-30"
+    ],
+    [
+      "MeremothE",
+      "worked_with",
+      "EleazarE",
+      "Ezra 8:33-34"
+    ],
+    [
+      "MeremothE",
+      "worked_with",
+      "JozabadE",
+      "Ezra 8:33-34"
+    ],
+    [
+      "MeremothE",
+      "worked_with",
+      "NoadiahE",
+      "Ezra 8:33-34"
     ]
   ],
   "scene_reviews": {
