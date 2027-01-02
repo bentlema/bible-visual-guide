@@ -11,6 +11,25 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ahaz_petition_and_family(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("Ahaz", "petitioned", "Tiglath"), edges)
+        self.assertNotIn(("Tiglath", "parent_of", "Ahaz"), edges)
+        self.assertIn(("JothamKing", "parent_of", "Ahaz"), edges)
+        self.assertIn(("Ahaz", "parent_of", "Hezekiah"), edges)
+        self.assertIn(("Pekah", "succeeded", "Pekahiah"), edges)
+        self.assertNotIn(("Pekahiah", "parent_of", "Pekah"), edges)
+
+    def test_joash_opponent_and_father(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertNotEqual(data["people"]["JoashNorth"], data["people"]["JoashAdult"])
+        self.assertIn(("JoashNorth", "captured", "Amaziah"), edges)
+        self.assertNotIn(("JoashNorth", "parent_of", "Amaziah"), edges)
+        self.assertIn(("JehoaddanJudah", "parent_of", "Amaziah"), edges)
+        self.assertIn(("JoashNorth", "parent_of", "JeroboamSecond"), edges)
+
     def test_jehu_and_joash_households(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

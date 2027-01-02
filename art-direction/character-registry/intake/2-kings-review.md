@@ -145,4 +145,53 @@ Read all 21 verses.
 | 17–18 | Hazael takes Gath. Jehoash sends dedicated things of Jehoshaphat, Jehoram, Ahaziah and his own, plus gold. Do not assume the Syrian action in 2 Chronicles 24:23–24 is this same encounter. |
 | 19–21 | Locate the conspiracy at Millo on the descent to Silla. Compare 2 Chronicles 24:25–27. Retain Jozachar and Zabad as variant readings for the son of Shimeath. Keep Shomer and Shimrith distinct pending review of Jehozabad’s parentage. Burial in David’s city does not imply the royal sepulchres. Amaziah succeeds. |
 
-Next review 2 Kings 13, distinguishing the northern Joash from Jehoash of Judah.
+## Chapter 13 · The northern Joash and Elisha
+
+Read all 25 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Jehoahaz son of Jehu begins in the twenty-third year of Joash of Judah and reigns seventeen years. Do not identify the unnamed saviour of verse 5 solely from 14:27. Keep the military remnant in verse 7 distinct from a census of Israel. |
+| 10–13 | The son of Jehoahaz reigns sixteen years beginning in the Judean king’s thirty-seventh year. Keep both synchronisms without inventing a date of co-regency. Joash and Jehoash here designate the same northern ruler. Compare 14:15–16 for the same burial and succession. |
+| 14–19 | The cry recalls 2:12. “My father” does not assign parentage. Distinguish the eastward shot from the three strikes. Five or six are what Elisha says should have happened. |
+| 20–21 | Distinguish Elisha’s burial from the interrupted burial. The unnamed man revives on contact with the bones. A link to the prophet’s burial does not call for a living prophet in this scene. |
+| 22–25 | Preserve the covenant explanation. Benhadad son of Hazael is distinct from the earlier king in 8:7–15. Count three defeats, without inferring three cities or three battles at Aphek. |
+
+## Chapter 14 · Amaziah and the sons of two kings named Joash
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Jehoaddan of Jerusalem is Amaziah’s mother. His twenty-five years at accession and twenty-nine years reigning agree with 2 Chronicles 25:1–4. Joash of Judah is his father. David is an ancestor. Compare the spared children with Deuteronomy 24:16. |
+| 7–10 | Compare 2 Chronicles 25:11–13,17–19. Keep the ten thousand in the valley separate from the additional captives in Chronicles. No human marriage follows from the thistle’s proposal. |
+| 11–16 | Joash of Israel captures Amaziah. The grandfather of the captive reads Ahaziah in verse 13 and Jehoahaz in 2 Chronicles 25:23. Preserve the variants for Chronicles review. Do not make the captor’s father the captive’s grandfather on the strength of the same spelling. Both accounts measure four hundred cubits. |
+| 17–22 | Compare 2 Chronicles 25:25–28 and 26:1–2. Retain city of David and city of Judah in their respective readings. The shared father, age, accession and rebuilding support one young king under Azariah and Uzziah. Preserve Elath and Eloth. |
+| 23–29 | Jeroboam son of Joash reigns forty-one years. Keep the earlier Jeroboam son of Nebat separate. Jonah 1:1 agrees on Amittai but opens a different commission. Do not insert Nineveh into the border prophecy. Zachariah follows his father Jeroboam. |
+
+## Chapter 15 · Judah’s household and the northern successions
+
+Read all 38 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Azariah and Uzziah share the same father, accession at sixteen, fifty-two years reigning and son Jotham. Compare Jecholiah with Jecoliah in 2 Chronicles 26:3. Keep the chief priest Azariah distinct in 26:20–23. Jotham judges while his father lives. Preserve the field of burial in Chronicles. |
+| 8–12 | Count Jehoahaz, Joash, Jeroboam and Zachariah after Jehu (10:30,35 and 13:9 and 14:16,29). Shallum son of Jabesh ends the line after Zachariah’s six months. |
+| 13–16 | Preserve the change from Azariah to Uzziah in the synchronism. Menahem son of Gadi ends Shallum’s full month. Keep Tiphsah distinct from Samaria. |
+| 17–22 | Menahem reigns ten years. Distinguish individual levy from total payment. Preserve the names Pul and Tiglathpileser in their respective episodes. Compare 1 Chronicles 5:26 before resolving identity. |
+| 23–26 | Menahem’s son Pekahiah reigns two years. Pekah son of Remaliah is his captain. Keep Argob and Arieh as associated names only. Neither side nor kinship is certain. |
+| 27–31 | Keep the deportations under Pekah distinct from the later fall of Samaria. Hoshea is Elah’s son. Retain the twentieth year of Jotham in verse 30 alongside sixteen years reigning in verse 33. Defer calendar reconciliation. |
+| 32–38 | Compare Jerusha and Jerushah daughter of Zadok in 2 Chronicles 27:1–3. Both accounts give age twenty-five and sixteen years reigning. Verse 37 names Judah as the target. Hold personal opposition links to Jotham pending stronger evidence. |
+
+## Chapter 16 · Ahaz and the appeal to Assyria
+
+Read all 20 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Ahaz begins at twenty and reigns sixteen years. Keep the unnamed son here and the plural children of 2 Chronicles 28:3 unidentified. Isaiah 7:1 confirms the failed assault on Jerusalem. Preserve the separate losses in 2 Chronicles 28:5 and the reversal at Elath following 14:22. |
+| 7–9 | “Thy servant and thy son” belongs to the petition. Jotham remains the father. Preserve the capture of Damascus and the negative assessment of Assyrian help in 2 Chronicles 28:16–21. Do not infer lasting relief. |
+| 10–16 | Urijah receives a pattern, builds before the king’s return and follows his orders. Keep the two altars distinct. No dimensions or deity for the Damascus altar are supplied here. |
+| 17–20 | Compare the earlier sea on twelve oxen and lavers on bases in 1 Kings 7:23–39. Leave the altered entrance’s precise geometry open. Preserve the Jerusalem burial and exclusion from royal sepulchres in 2 Chronicles 28:27. Hezekiah succeeds. |
+
+Next review 2 Kings 17, distinguishing the earlier deportations from the fall of Samaria.

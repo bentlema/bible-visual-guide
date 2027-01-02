@@ -4747,7 +4747,18 @@
     "KingsTheSecondMothersSonInTheSiegeAccount": "2-kings/the-second-mothers-son-in-the-siege-account",
     "KingsRechab2Kings1015": "2-kings/rechab-2-kings-10-15",
     "KingsShimeath": "2-kings/shimeath",
-    "ZibiahJoash": "2-kings/zibiah"
+    "ZibiahJoash": "2-kings/zibiah",
+    "KingsAmittai": "2-kings/amittai",
+    "JehoaddanJudah": "2-chronicles/jehoaddan",
+    "KingsJecholiah": "2-kings/jecholiah",
+    "KingsJabesh": "2-kings/jabesh",
+    "KingsGadi": "2-kings/gadi",
+    "KingsRemaliah": "2-kings/remaliah",
+    "KingsArgob": "2-kings/argob",
+    "KingsArieh": "2-kings/arieh",
+    "KingsElah2Kings1530": "2-kings/elah-2-kings-15-30",
+    "KingsZadok2Kings1533": "2-kings/zadok-2-kings-15-33",
+    "KingsJerusha": "2-kings/jerusha"
   },
   "columns": [
     "subject",
@@ -9801,6 +9812,318 @@
       "killed",
       "JoashAdult",
       "2 Kings 12:21"
+    ],
+    [
+      "Hazael",
+      "opposed",
+      "JehoahazNorth",
+      "2 Kings 13:3"
+    ],
+    [
+      "BenSon",
+      "opposed",
+      "JehoahazNorth",
+      "2 Kings 13:3"
+    ],
+    [
+      "JehoahazNorth",
+      "parent_of",
+      "JoashNorth",
+      "2 Kings 13:9"
+    ],
+    [
+      "JoashNorth",
+      "succeeded",
+      "JehoahazNorth",
+      "2 Kings 13:9"
+    ],
+    [
+      "JoashNorth",
+      "parent_of",
+      "JeroboamSecond",
+      "2 Kings 14:23"
+    ],
+    [
+      "JeroboamSecond",
+      "succeeded",
+      "JoashNorth",
+      "2 Kings 13:13"
+    ],
+    [
+      "JoashNorth",
+      "visited",
+      "Elisha",
+      "2 Kings 13:14"
+    ],
+    [
+      "Elisha",
+      "instructed",
+      "JoashNorth",
+      "2 Kings 13:15-19"
+    ],
+    [
+      "RevivedMan",
+      "revived_at_burial_of",
+      "Elisha",
+      "2 Kings 13:21"
+    ],
+    [
+      "Hazael",
+      "parent_of",
+      "BenSon",
+      "2 Kings 13:24"
+    ],
+    [
+      "BenSon",
+      "succeeded",
+      "Hazael",
+      "2 Kings 13:24"
+    ],
+    [
+      "JoashNorth",
+      "defeated",
+      "BenSon",
+      "2 Kings 13:25"
+    ],
+    [
+      "JoashNorth",
+      "warned",
+      "Amaziah",
+      "2 Kings 14:8-10"
+    ],
+    [
+      "JoashNorth",
+      "captured",
+      "Amaziah",
+      "2 Kings 14:12-13"
+    ],
+    [
+      "Amaziah",
+      "parent_of",
+      "UzziahYoung",
+      "2 Kings 14:21"
+    ],
+    [
+      "UzziahYoung",
+      "succeeded",
+      "Amaziah",
+      "2 Kings 14:21"
+    ],
+    [
+      "KingsAmittai",
+      "parent_of",
+      "JonahP",
+      "2 Kings 14:25"
+    ],
+    [
+      "JeroboamSecond",
+      "parent_of",
+      "ZachariahKing",
+      "2 Kings 14:29"
+    ],
+    [
+      "ZachariahKing",
+      "succeeded",
+      "JeroboamSecond",
+      "2 Kings 14:29"
+    ],
+    [
+      "JehoaddanJudah",
+      "parent_of",
+      "Amaziah",
+      "2 Kings 14:2"
+    ],
+    [
+      "KingsJecholiah",
+      "parent_of",
+      "UzziahYoung",
+      "2 Kings 15:2"
+    ],
+    [
+      "UzziahAdult",
+      "parent_of",
+      "JothamKing",
+      "2 Kings 15:5"
+    ],
+    [
+      "JothamKing",
+      "succeeded",
+      "UzziahAdult",
+      "2 Kings 15:7"
+    ],
+    [
+      "KingsJabesh",
+      "parent_of",
+      "ShallumKing",
+      "2 Kings 15:10"
+    ],
+    [
+      "ShallumKing",
+      "killed",
+      "ZachariahKing",
+      "2 Kings 15:10"
+    ],
+    [
+      "ShallumKing",
+      "succeeded",
+      "ZachariahKing",
+      "2 Kings 15:10"
+    ],
+    [
+      "KingsGadi",
+      "parent_of",
+      "Menahem",
+      "2 Kings 15:14"
+    ],
+    [
+      "Menahem",
+      "killed",
+      "ShallumKing",
+      "2 Kings 15:14"
+    ],
+    [
+      "Menahem",
+      "succeeded",
+      "ShallumKing",
+      "2 Kings 15:14"
+    ],
+    [
+      "Menahem",
+      "gave_silver_to",
+      "Pul",
+      "2 Kings 15:19"
+    ],
+    [
+      "Menahem",
+      "parent_of",
+      "Pekahiah",
+      "2 Kings 15:22"
+    ],
+    [
+      "Pekahiah",
+      "succeeded",
+      "Menahem",
+      "2 Kings 15:22"
+    ],
+    [
+      "KingsRemaliah",
+      "parent_of",
+      "Pekah",
+      "2 Kings 15:25"
+    ],
+    [
+      "Pekah",
+      "killed",
+      "Pekahiah",
+      "2 Kings 15:25"
+    ],
+    [
+      "KingsArgob",
+      "listed_with",
+      "Pekahiah",
+      "2 Kings 15:25"
+    ],
+    [
+      "KingsArieh",
+      "listed_with",
+      "Pekahiah",
+      "2 Kings 15:25"
+    ],
+    [
+      "Pekah",
+      "succeeded",
+      "Pekahiah",
+      "2 Kings 15:25"
+    ],
+    [
+      "Tiglath",
+      "opposed",
+      "Pekah",
+      "2 Kings 15:29"
+    ],
+    [
+      "KingsElah2Kings1530",
+      "parent_of",
+      "Hoshea",
+      "2 Kings 15:30"
+    ],
+    [
+      "Hoshea",
+      "killed",
+      "Pekah",
+      "2 Kings 15:30"
+    ],
+    [
+      "Hoshea",
+      "succeeded",
+      "Pekah",
+      "2 Kings 15:30"
+    ],
+    [
+      "KingsZadok2Kings1533",
+      "parent_of",
+      "KingsJerusha",
+      "2 Kings 15:33"
+    ],
+    [
+      "KingsJerusha",
+      "parent_of",
+      "JothamKing",
+      "2 Kings 15:33"
+    ],
+    [
+      "JothamKing",
+      "parent_of",
+      "Ahaz",
+      "2 Kings 15:38"
+    ],
+    [
+      "Ahaz",
+      "succeeded",
+      "JothamKing",
+      "2 Kings 15:38"
+    ],
+    [
+      "Rezin",
+      "fought_against",
+      "Ahaz",
+      "2 Kings 16:5"
+    ],
+    [
+      "Pekah",
+      "fought_against",
+      "Ahaz",
+      "2 Kings 16:5"
+    ],
+    [
+      "Ahaz",
+      "petitioned",
+      "Tiglath",
+      "2 Kings 16:7-8"
+    ],
+    [
+      "Tiglath",
+      "killed",
+      "Rezin",
+      "2 Kings 16:9"
+    ],
+    [
+      "Ahaz",
+      "instructed",
+      "Urijah",
+      "2 Kings 16:10-16"
+    ],
+    [
+      "Ahaz",
+      "parent_of",
+      "Hezekiah",
+      "2 Kings 16:20"
+    ],
+    [
+      "Hezekiah",
+      "succeeded",
+      "Ahaz",
+      "2 Kings 16:20"
     ]
   ],
   "scene_reviews": {

@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the two kings named Joash and the appeal of Ahaz in 2 Kings 13–16 · January 1, 2027
+
+Reviewed 112 verses and revised 21 drafts. Added 52 proposed relationships (893 total) and 42 reader links (3,739 across 2,611 anchors). Preserve the grandfather readings in 2 Kings 14:13 and 2 Chronicles 25:23. Keep the appeal of Ahaz distinct from genealogy. All 166 local tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the two royal houses in 2 Kings 8–12 · January 1, 2027
 
 Reviewed 144 verses and revised 21 drafts. Added 67 proposed relationships (841 total) and 43 reader links (3,697 across 2,586 anchors). Preserve both accession ages for Ahaziah and distinguish repair expenditure from the later surplus. All 164 local coverage and portrait audit tests passed. The historical snapshot matches 637 drafts. Continue at 2 Kings 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
