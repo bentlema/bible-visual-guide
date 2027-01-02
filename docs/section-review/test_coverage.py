@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_34_identity_hold(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertNotEqual(data["people"]["AbimelechPsalm"], data["people"]["Achish"])
+        self.assertTrue(any(item["person"] == "AbimelechPsalm" and item.get("candidate") == "Achish"
+                            and item["action"] == "hold" for item in data["anchor_reviews"]))
+        rows = (review.HERE / "psalms.txt").read_text(encoding="utf8").splitlines()
+        cast = next(row for row in rows if row.startswith("34:1-7 ")).split(" | ")[0].split()[1:]
+        self.assertEqual(cast, ["DavidFugitive"])
+
     def test_psalms_geography_and_quotations(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertIn(["Psalms 29:5-9", "parallel", "Deuteronomy 3:1-11"], links)
