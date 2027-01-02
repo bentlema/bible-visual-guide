@@ -3113,6 +3113,16 @@
       ],
       "decision": "Compare Jehiel in 23:8 and Jehieli in 26:21 without assigning a father from office alone.",
       "prompt": "A man with brown eyes, wavy black hair, a close beard and a slate blue mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/shimrith-the-moabitess",
+      "name": "Shimrith the Moabitess",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 24:26"
+      ],
+      "decision": "Preserve the named mother in this account. Hold comparison with Shomer in 2 Kings 12:21 without assigning an additional biological parent or commissioning a second portrait.",
+      "prompt": "An adult woman with a broad brow, dark brown eyes and a muted blue veil over a high linen neckline. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -6055,7 +6065,20 @@
     "IshmaelJudge": "2-chronicles/ishmael-2-chronicles-19-11",
     "ZechariahJahaziel": "2-chronicles/zechariah-2-chronicles-20-14",
     "BenaiahJeiel": "2-chronicles/benaiah-2-chronicles-20-14",
-    "DodavahFather": "2-chronicles/dodavah"
+    "DodavahFather": "2-chronicles/dodavah",
+    "JehielBrother21": "2-chronicles/jehiel-2-chronicles-21-2",
+    "ZechariahBrother21": "2-chronicles/zechariah-2-chronicles-21-2",
+    "MichaelBrother21": "2-chronicles/michael-2-chronicles-21-2",
+    "ShephatiahBrother21": "2-chronicles/shephatiah-2-chronicles-21-2",
+    "JerohamFather23": "2-chronicles/jeroham-2-chronicles-23-1",
+    "IshmaelCaptain23": "2-chronicles/ishmael-2-chronicles-23-1",
+    "JehohananFather23": "2-chronicles/jehohanan-2-chronicles-23-1",
+    "ObedFather23": "2-chronicles/obed-2-chronicles-23-1",
+    "MaaseiahCaptain23": "2-chronicles/maaseiah-2-chronicles-23-1",
+    "AdaiahFather23": "2-chronicles/adaiah-2-chronicles-23-1",
+    "ElishaphatCaptain23": "2-chronicles/elishaphat",
+    "ZichriFather23": "2-chronicles/zichri-2-chronicles-23-1",
+    "ShimrithMoab": "2-chronicles/shimrith-the-moabitess"
   },
   "columns": [
     "subject",
@@ -23211,6 +23234,192 @@
       "warned",
       "JehoshaphatKing",
       "2 Chronicles 20:37"
+    ],
+    [
+      "JehoshaphatKing",
+      "parent_of",
+      "JehielBrother21",
+      "2 Chronicles 21:2"
+    ],
+    [
+      "JoramJudah",
+      "sibling_of",
+      "JehielBrother21",
+      "2 Chronicles 21:1-3"
+    ],
+    [
+      "JoramJudah",
+      "killed",
+      "JehielBrother21",
+      "2 Chronicles 21:4"
+    ],
+    [
+      "JehoshaphatKing",
+      "parent_of",
+      "ZechariahBrother21",
+      "2 Chronicles 21:2"
+    ],
+    [
+      "JoramJudah",
+      "sibling_of",
+      "ZechariahBrother21",
+      "2 Chronicles 21:1-3"
+    ],
+    [
+      "JoramJudah",
+      "killed",
+      "ZechariahBrother21",
+      "2 Chronicles 21:4"
+    ],
+    [
+      "JehoshaphatKing",
+      "parent_of",
+      "MichaelBrother21",
+      "2 Chronicles 21:2"
+    ],
+    [
+      "JoramJudah",
+      "sibling_of",
+      "MichaelBrother21",
+      "2 Chronicles 21:1-3"
+    ],
+    [
+      "JoramJudah",
+      "killed",
+      "MichaelBrother21",
+      "2 Chronicles 21:4"
+    ],
+    [
+      "JehoshaphatKing",
+      "parent_of",
+      "ShephatiahBrother21",
+      "2 Chronicles 21:2"
+    ],
+    [
+      "JoramJudah",
+      "sibling_of",
+      "ShephatiahBrother21",
+      "2 Chronicles 21:1-3"
+    ],
+    [
+      "JoramJudah",
+      "killed",
+      "ShephatiahBrother21",
+      "2 Chronicles 21:4"
+    ],
+    [
+      "JerohamFather23",
+      "parent_of",
+      "AzariahJeroham",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Jehoiada",
+      "made_covenant_with",
+      "AzariahJeroham",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "JehohananFather23",
+      "parent_of",
+      "IshmaelCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Jehoiada",
+      "made_covenant_with",
+      "IshmaelCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "ObedFather23",
+      "parent_of",
+      "AzariahObed",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Jehoiada",
+      "made_covenant_with",
+      "AzariahObed",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "AdaiahFather23",
+      "parent_of",
+      "MaaseiahCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Jehoiada",
+      "made_covenant_with",
+      "MaaseiahCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "ZichriFather23",
+      "parent_of",
+      "ElishaphatCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Jehoiada",
+      "made_covenant_with",
+      "ElishaphatCaptain23",
+      "2 Chronicles 23:1"
+    ],
+    [
+      "Elijah",
+      "wrote_to",
+      "JoramJudah",
+      "2 Chronicles 21:12-15"
+    ],
+    [
+      "Athaliah",
+      "advised",
+      "AhaziahSouth",
+      "2 Chronicles 22:3"
+    ],
+    [
+      "Jehoiada",
+      "anointed",
+      "JoashChild",
+      "2 Chronicles 23:11"
+    ],
+    [
+      "RepairScribe",
+      "worked_with",
+      "ChestOfficer",
+      "2 Chronicles 24:11"
+    ],
+    [
+      "JoashAdult",
+      "worked_with",
+      "Jehoiada",
+      "2 Chronicles 24:12-14"
+    ],
+    [
+      "Jehoiada",
+      "parent_of",
+      "ZechariahPriest",
+      "2 Chronicles 24:20"
+    ],
+    [
+      "JoashAdult",
+      "ordered_death_of",
+      "ZechariahPriest",
+      "2 Chronicles 24:21-22"
+    ],
+    [
+      "ShimrithMoab",
+      "reported_parent_of",
+      "JehozabadKing",
+      "2 Chronicles 24:26"
+    ],
+    [
+      "Jozachar",
+      "conspired_with",
+      "JehozabadKing",
+      "2 Chronicles 24:25-26"
     ]
   ],
   "scene_reviews": {

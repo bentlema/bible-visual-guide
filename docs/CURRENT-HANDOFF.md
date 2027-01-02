@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Judah’s succession and Joash in 2 Chronicles 21–24 · January 1, 2027
+
+Reviewed 80 verses in 16 sections. Added 22 scene links, 31 relationships and one comparison study for totals of 4,169 links across 2,837 sections, 2,889 relationships and 266 studies. Preserved the accession age conflict and the Shimrith and Shomer readings. All 192 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace Jehoshaphat’s teachers, judges and alliances in 2 Chronicles 17–20 · January 1, 2027
 
 Reviewed 101 verses in 18 sections. Added 22 scene links and 38 relationships for 4,147 links across 2,835 sections and 2,858 relationships. Checked all sixteen teachers and the line of Jahaziel. All 191 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
