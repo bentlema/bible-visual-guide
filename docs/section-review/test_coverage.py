@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_dedication_prayer_and_response(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for petition in ("6:22-31", "6:40-42"):
+            self.assertIn(["2 Chronicles 7:11-16", "recalls", "2 Chronicles " + petition], links)
+        for section in ("132:6-10", "132:11-18"):
+            self.assertIn(["2 Chronicles 6:40-42", "recalls", "Psalms " + section], links)
+
     def test_gibeon_and_tyrian_workmen(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}

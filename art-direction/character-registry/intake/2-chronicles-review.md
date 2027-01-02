@@ -44,4 +44,38 @@ Read all 22 verses against 1 Kings 7.
 | 11–18 | The artisan finishes the brass work for Solomon. Keep 400 pomegranates on the wreaths alongside 3:16’s hundred on the chains. Preserve Zeredathah here and Zarthan in 1 Kings 7:46. |
 | 19–22 | Return to gold implements before the oracle. Compare the written allocations in 1 Chronicles 28 without inventing numerical weights. |
 
-Next review 2 Chronicles 5, following the ark, the singers and the cloud into the dedication.
+## Chapter 5 · Bringing up the ark
+
+Read all 14 verses alongside 1 Kings 7:51 and 8:1–11.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | The completed treasury receives David’s gifts before the seventh-month assembly. Preserve the Levites lifting the ark in verse 4 and the shared transport in verse 5. |
+| 6–10 | Distinguish the unnumbered sacrifices here from the later totals. Priests bring the ark into the oracle. Its two tables recall Horeb. No inspection ceremony is described. |
+| 11–14 | The priests present do not wait by course. Show the three singing houses beside 120 priestly trumpeters. Use the names as group headings without assuming every founder was personally present. Compare the cloud interrupting service with Exodus 40:34–35. |
+
+## Chapter 6 · The king’s prayer
+
+Read all 42 verses alongside 1 Kings 8 and Psalm 132.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Solomon blesses the standing congregation before praying. David’s desire and the commission to his son are recollections. |
+| 12–17 | Distinguish the brass platform from the altar. Retain the transition from standing to kneeling and the condition concerning David’s descendants. Compare the rising from prayer in 1 Kings 8:54. |
+| 18–21 | The house gives direction to prayer. Heaven is the place of hearing. Compare the earlier words to Huram in 2:6. |
+| 22–31 | The oath, defeat, drought and afflictions form four conditional cases. Do not place these disasters on the dedication day. |
+| 32–39 | Separate the stranger, those sent to battle and those carried away. Keep the last group’s confession and return of heart distinct from physical return. |
+| 40–42 | Compare Psalm 132:8–10 for the ark, rest and anointed. Verse 9 of the psalm says righteousness and verse 16 supplies the salvation wording. The links indicate verbal correspondence without dating either passage. |
+
+## Chapter 7 · Fire, feast and response
+
+Read all 22 verses alongside 1 Kings 8:62–66 and 9:1–9.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | The fire follows the prayer. Here the priests cannot enter. In chapter 5 the cloud prevents ministry. Preserve both moments. |
+| 4–10 | Narrate 22,000 oxen and 120,000 sheep. Retain seven days of dedication, seven of feast, the eighth-day assembly and departure on the twenty-third of the seventh month. Keep the eighth-day dismissal wording in Kings without inventing an extra ceremony. |
+| 11–16 | Both buildings are complete. Leave the interval after the feast unspecified. Compare Gibeon and the petitions about drought, blight and attentive hearing. Preserve the call to turn from wicked ways within the answer to Solomon. |
+| 17–22 | Distinguish the charge to Solomon from the plural warning against idolatry. The travellers’ exchange is prospective. Do not depict a ruined temple as the present setting. |
+
+Next review 2 Chronicles 8, comparing Solomon’s cities, service arrangements and fleet with 1 Kings 9.

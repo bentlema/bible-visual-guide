@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the temple dedication and prayer in 2 Chronicles 5–7 · January 1, 2027
+
+Reviewed all 78 verses in 13 sections. Added 21 scene links and two relationships for totals of 4,074 links across 2,817 sections and 2,786 relationships. Distinguished the cloud from the later fire and linked the closing prayer to Psalm 132. All 188 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Compare Gibeon and the temple works in 2 Chronicles 1–4 · January 1, 2027
 
 Reviewed 74 verses across 14 sections. Added 26 scene links and five relationships for 4,053 links across 2,814 sections and 2,784 relationships. Corrected the greater house to fir and preserved differences in the accounts of the artisan, workforce, pillars and sea. All 187 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
