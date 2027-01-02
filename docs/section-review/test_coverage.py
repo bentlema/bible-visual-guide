@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_titus_at_troas_macedonia_and_collection(self):
+        rows = (review.HERE / "2-corinthians.txt").read_text(encoding="utf8").splitlines()
+        casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
+                 for row in rows if row.strip()}
+        titus = "TitusFellowLabourerSecCor0"
+        self.assertNotIn(titus, casts["2:12-13"])
+        self.assertIn(titus, casts["7:5-7"])
+        self.assertEqual(casts["8:16-21"], {titus, "BrotherPraisedAmongSecCor1"})
+        self.assertEqual(casts["8:22-24"], casts["8:16-21"] | {"DiligentBrotherSentSecCor2"})
+        self.assertEqual(casts["12:14-18"], {titus, "PaulOfTarsusAc21"})
+        self.assertEqual(casts["12:1-6"], {"-"})
+
     def test_corinthian_households_and_hearers(self):
         rows = (review.HERE / "1-corinthians.txt").read_text(encoding="utf8").splitlines()
         casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
@@ -1942,6 +1954,66 @@ class CanonTests(unittest.TestCase):
             ["1 Corinthians 16:1-4","parallel","Romans 15:22-29"],
             ["1 Corinthians 16:1-4","parallel","2 Corinthians 9:1-5"],
             ["1 Corinthians 16:5-9","route","Acts 19:21-27"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["2 Corinthians 1:3-7","continues","2 Corinthians 1:1-2"],
+            ["2 Corinthians 1:8-11","continues","2 Corinthians 1:3-7"],
+            ["2 Corinthians 1:12-14","continues","2 Corinthians 1:8-11"],
+            ["2 Corinthians 1:15-22","continues","2 Corinthians 1:12-14"],
+            ["2 Corinthians 1:23-24","continues","2 Corinthians 1:15-22"],
+            ["2 Corinthians 2:1-4","continues","2 Corinthians 1:23-24"],
+            ["2 Corinthians 2:5-11","continues","2 Corinthians 2:1-4"],
+            ["2 Corinthians 2:14-17","continues","2 Corinthians 2:12-13"],
+            ["2 Corinthians 3:1-6","continues","2 Corinthians 2:14-17"],
+            ["2 Corinthians 3:7-11","continues","2 Corinthians 3:1-6"],
+            ["2 Corinthians 3:12-18","continues","2 Corinthians 3:7-11"],
+            ["2 Corinthians 4:1-6","continues","2 Corinthians 3:12-18"],
+            ["2 Corinthians 4:7-12","continues","2 Corinthians 4:1-6"],
+            ["2 Corinthians 4:13-15","continues","2 Corinthians 4:7-12"],
+            ["2 Corinthians 4:16-18","continues","2 Corinthians 4:13-15"],
+            ["2 Corinthians 5:1-5","continues","2 Corinthians 4:16-18"],
+            ["2 Corinthians 5:6-10","continues","2 Corinthians 5:1-5"],
+            ["2 Corinthians 5:11-15","continues","2 Corinthians 5:6-10"],
+            ["2 Corinthians 5:16-21","continues","2 Corinthians 5:11-15"],
+            ["2 Corinthians 6:1-2","continues","2 Corinthians 5:16-21"],
+            ["2 Corinthians 6:3-10","continues","2 Corinthians 6:1-2"],
+            ["2 Corinthians 6:11-13","continues","2 Corinthians 6:3-10"],
+            ["2 Corinthians 6:14-18","continues","2 Corinthians 6:11-13"],
+            ["2 Corinthians 7:1-1","continues","2 Corinthians 6:14-18"],
+            ["2 Corinthians 7:2-4","continues","2 Corinthians 7:1-1"],
+            ["2 Corinthians 7:5-7","continues","2 Corinthians 7:2-4"],
+            ["2 Corinthians 7:8-12","continues","2 Corinthians 7:5-7"],
+            ["2 Corinthians 7:13-16","continues","2 Corinthians 7:8-12"],
+            ["2 Corinthians 8:10-15","continues","2 Corinthians 8:6-9"],
+            ["2 Corinthians 8:16-21","continues","2 Corinthians 8:10-15"],
+            ["2 Corinthians 10:7-11","continues","2 Corinthians 10:1-6"],
+            ["2 Corinthians 10:12-18","continues","2 Corinthians 10:7-11"],
+            ["2 Corinthians 11:1-4","continues","2 Corinthians 10:12-18"],
+            ["2 Corinthians 11:5-12","continues","2 Corinthians 11:1-4"],
+            ["2 Corinthians 11:13-15","continues","2 Corinthians 11:5-12"],
+            ["2 Corinthians 11:16-21","continues","2 Corinthians 11:13-15"],
+            ["2 Corinthians 11:22-29","continues","2 Corinthians 11:16-21"],
+            ["2 Corinthians 11:30-33","continues","2 Corinthians 11:22-29"],
+            ["2 Corinthians 12:7-10","continues","2 Corinthians 12:1-6"],
+            ["2 Corinthians 12:11-13","continues","2 Corinthians 12:7-10"],
+            ["2 Corinthians 12:14-18","continues","2 Corinthians 12:11-13"],
+            ["2 Corinthians 12:19-21","continues","2 Corinthians 12:14-18"],
+            ["2 Corinthians 13:1-4","continues","2 Corinthians 12:19-21"],
+            ["2 Corinthians 13:5-10","continues","2 Corinthians 13:1-4"],
+            ["2 Corinthians 13:11-14","continues","2 Corinthians 13:5-10"],
+            ["2 Corinthians 7:8-12","recalls","2 Corinthians 2:1-4"],
+            ["2 Corinthians 12:14-18","recalls","2 Corinthians 8:6-9"],
+            ["2 Corinthians 13:1-4","recalls","2 Corinthians 12:14-18"],
+            ["2 Corinthians 12:11-13","recalls","2 Corinthians 11:5-12"],
+            ["2 Corinthians 1:15-22","parallel","1 Corinthians 16:5-9"],
+            ["2 Corinthians 5:6-10","parallel","Romans 14:10-13"],
+            ["2 Corinthians 6:14-18","parallel","1 Corinthians 3:16-17"],
+            ["2 Corinthians 8:1-5","parallel","Romans 15:22-29"],
+            ["2 Corinthians 8:10-15","parallel","1 Corinthians 16:1-4"],
+            ["2 Corinthians 11:1-4","recalls","Genesis 3:1-5"],
+            ["2 Corinthians 11:5-12","parallel","1 Corinthians 9:15-18"],
+            ["2 Corinthians 13:5-10","parallel","1 Corinthians 11:27-34"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

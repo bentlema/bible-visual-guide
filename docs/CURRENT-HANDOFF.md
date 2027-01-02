@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Follow Titus from Troas to Macedonia and distinguish the Corinthian messengers · January 1, 2027
+
+Revised 51 of 55 descriptions in 2 Corinthians. Titus is absent at Troas and present in Macedonia. Keep the two companions in 8:18–22 distinct and leave the brother in 12:18 unidentified. Do not merge the hardship catalogue with the voyage to Rome or assign the thorn a diagnosis.
+
+[Graph #259](https://github.com/bentlema/terraform/pull/259) remains pending. All 149 local relationship tests passed but GitHub reported failures without recorded steps, including a retry of the relationship check. No deployment. All 56 local coverage tests passed, and the historical audit accounted for 4,834 drafts and 31,102 verses. The 57 additional reading links bring the total to 3,039 pairs across 2,161 anchors. No change to assets, approvals or spending.
+
 ## Follow the Corinthian households, testimony and collection through 1 Corinthians · January 1, 2027
 
 Revised 67 of 71 descriptions. The report from Chloe’s people and baptism of Stephanas’s household do not require portraits of those two namesakes in 1:10–17. Stephanas remains in the named delegation in 16:17. Keep 23,000 in one day in 10:8 and the plague count of 24,000 in Numbers 25:9 without inventing a chronology. Keep James unassigned in the appearance list. Distinguish Paul’s handwritten salutation from the bracketed subscription.

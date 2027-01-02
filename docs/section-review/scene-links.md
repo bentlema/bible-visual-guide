@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,129 reviewed section anchors with 2,982 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,161 reviewed section anchors with 3,039 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -683,3 +683,9 @@ Revised 36 descriptions. Paul’s descent from Abraham and affiliation with Benj
 Revised 67 of 71 descriptions. The report from Chloe’s people and baptism of Stephanas’s household do not require portraits of those two namesakes in 1:10–17. Stephanas remains in the named delegation in 16:17. Keep 23,000 in one day in 10:8 and the plague count of 24,000 in Numbers 25:9 without inventing a chronology. Keep James unassigned in the appearance list. Distinguish Paul’s handwritten salutation from the bracketed subscription.
 
 [Graph #258](https://github.com/bentlema/terraform/pull/258) merged. Deployment remains unverified. All 148 relationship and 55 coverage tests passed locally. The 78 new reading links bring the register to 2,982 pairs across 2,129 anchors. All 31,102 verse addresses remain covered by 4,834 drafts. No changes to rendering, assets or approval history.
+
+## Follow Titus from Troas to Macedonia and distinguish the Corinthian messengers
+
+Revised 51 of 55 descriptions in 2 Corinthians. Titus is absent at Troas and present in Macedonia. Keep the two companions in 8:18–22 distinct and leave the brother in 12:18 unidentified. Do not merge the hardship catalogue with the voyage to Rome or assign the thorn a diagnosis.
+
+[Graph #259](https://github.com/bentlema/terraform/pull/259) remains pending. All 149 local relationship tests passed but GitHub reported failures without recorded steps, including a retry of the relationship check. No deployment. All 56 local coverage tests passed, and the historical audit accounted for 4,834 drafts and 31,102 verses. The 57 additional reading links bring the total to 3,039 pairs across 2,161 anchors. No change to assets, approvals or spending.
