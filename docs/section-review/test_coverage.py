@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ecclesiastes_complete_reading_and_siege(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        linked = {ref for a, _, b in links for ref in (a, b)}
+        for row in (review.HERE / "ecclesiastes.txt").read_text(encoding="utf8").splitlines():
+            self.assertIn("Ecclesiastes " + row.split()[0], linked)
+        self.assertIn(["Ecclesiastes 12:1-7", "continues", "Ecclesiastes 11:7-10"], links)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["WiseEc", "delivered_city_besieged_by", "SiegeEc", "Ecclesiastes 9:14-15"], data["links"])
+
     def test_ecclesiastes_vows_enjoyment_and_judgment(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for source, target in (("5:1-7", "Deuteronomy 23:15-25"),
