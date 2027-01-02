@@ -11,6 +11,21 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_galatia_pillars_and_ephesus_messenger(self):
+        def casts(book):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            return {row.split()[0]: set(row.split(" | ")[0].split()[1:])
+                    for row in rows if row.strip()}
+        gal = casts("galatians")
+        self.assertIn("JamesBrotherOfGal2", gal["1:18-24"])
+        self.assertEqual(gal["2:6-10"], {"PaulOfTarsusAc21", "PeterMt", "BarnabasTheLeviteAc7"})
+        self.assertIn("TitusFellowLabourerSecCor0", gal["2:1-5"])
+        self.assertEqual(gal["4:21-27"], {"AbrahamC", "HagarGal8", "SarahIsa"})
+        self.assertEqual(gal["4:28-31"], {"-"})
+        eph = casts("ephesians")
+        self.assertEqual(eph["6:18-20"], {"PaulOfTarsusAc21"})
+        self.assertEqual(eph["6:21-24"], {"TychicusOfAsiaAc87"})
+
     def test_titus_at_troas_macedonia_and_collection(self):
         rows = (review.HERE / "2-corinthians.txt").read_text(encoding="utf8").splitlines()
         casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
@@ -2014,6 +2029,78 @@ class CanonTests(unittest.TestCase):
             ["2 Corinthians 11:1-4","recalls","Genesis 3:1-5"],
             ["2 Corinthians 11:5-12","parallel","1 Corinthians 9:15-18"],
             ["2 Corinthians 13:5-10","parallel","1 Corinthians 11:27-34"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Galatians 1:6-10","continues","Galatians 1:1-5"],
+            ["Galatians 1:11-17","continues","Galatians 1:6-10"],
+            ["Galatians 1:18-24","continues","Galatians 1:11-17"],
+            ["Galatians 2:1-5","continues","Galatians 1:18-24"],
+            ["Galatians 2:6-10","continues","Galatians 2:1-5"],
+            ["Galatians 2:15-21","continues","Galatians 2:11-14"],
+            ["Galatians 3:1-5","continues","Galatians 2:15-21"],
+            ["Galatians 3:6-9","continues","Galatians 3:1-5"],
+            ["Galatians 3:10-14","continues","Galatians 3:6-9"],
+            ["Galatians 3:15-18","continues","Galatians 3:10-14"],
+            ["Galatians 3:19-22","continues","Galatians 3:15-18"],
+            ["Galatians 3:23-29","continues","Galatians 3:19-22"],
+            ["Galatians 4:1-7","continues","Galatians 3:23-29"],
+            ["Galatians 4:8-11","continues","Galatians 4:1-7"],
+            ["Galatians 4:12-16","continues","Galatians 4:8-11"],
+            ["Galatians 4:17-20","continues","Galatians 4:12-16"],
+            ["Galatians 4:28-31","continues","Galatians 4:21-27"],
+            ["Galatians 5:1-6","continues","Galatians 4:28-31"],
+            ["Galatians 5:7-12","continues","Galatians 5:1-6"],
+            ["Galatians 5:13-15","continues","Galatians 5:7-12"],
+            ["Galatians 5:16-21","continues","Galatians 5:13-15"],
+            ["Galatians 5:22-26","continues","Galatians 5:16-21"],
+            ["Galatians 6:1-5","continues","Galatians 5:22-26"],
+            ["Galatians 6:6-10","continues","Galatians 6:1-5"],
+            ["Ephesians 1:3-6","continues","Ephesians 1:1-2"],
+            ["Ephesians 1:7-12","continues","Ephesians 1:3-6"],
+            ["Ephesians 1:13-14","continues","Ephesians 1:7-12"],
+            ["Ephesians 1:15-23","continues","Ephesians 1:13-14"],
+            ["Ephesians 2:1-7","continues","Ephesians 1:15-23"],
+            ["Ephesians 2:8-10","continues","Ephesians 2:1-7"],
+            ["Ephesians 2:11-13","continues","Ephesians 2:8-10"],
+            ["Ephesians 2:14-18","continues","Ephesians 2:11-13"],
+            ["Ephesians 2:19-22","continues","Ephesians 2:14-18"],
+            ["Ephesians 3:1-6","continues","Ephesians 2:19-22"],
+            ["Ephesians 3:7-13","continues","Ephesians 3:1-6"],
+            ["Ephesians 3:14-19","continues","Ephesians 3:7-13"],
+            ["Ephesians 3:20-21","continues","Ephesians 3:14-19"],
+            ["Ephesians 4:7-10","continues","Ephesians 4:1-6"],
+            ["Ephesians 4:11-16","continues","Ephesians 4:7-10"],
+            ["Ephesians 4:17-24","continues","Ephesians 4:11-16"],
+            ["Ephesians 4:25-28","continues","Ephesians 4:17-24"],
+            ["Ephesians 4:29-32","continues","Ephesians 4:25-28"],
+            ["Ephesians 5:1-7","continues","Ephesians 4:29-32"],
+            ["Ephesians 5:8-14","continues","Ephesians 5:1-7"],
+            ["Ephesians 5:15-21","continues","Ephesians 5:8-14"],
+            ["Ephesians 5:22-24","continues","Ephesians 5:15-21"],
+            ["Ephesians 5:25-33","continues","Ephesians 5:22-24"],
+            ["Ephesians 6:1-4","continues","Ephesians 5:25-33"],
+            ["Ephesians 6:5-9","continues","Ephesians 6:1-4"],
+            ["Ephesians 6:14-17","continues","Ephesians 6:10-13"],
+            ["Ephesians 6:18-20","continues","Ephesians 6:14-17"],
+            ["Ephesians 6:21-24","continues","Ephesians 6:18-20"],
+            ["Galatians 2:15-21","parallel","Romans 3:21-26"],
+            ["Galatians 3:15-18","parallel","Romans 4:13-17"],
+            ["Galatians 3:19-22","parallel","Romans 3:19-20"],
+            ["Galatians 4:1-7","parallel","Romans 8:12-17"],
+            ["Galatians 4:28-31","parallel","Romans 9:6-13"],
+            ["Galatians 5:7-12","parallel","1 Corinthians 5:6-8"],
+            ["Galatians 5:16-21","parallel","Romans 8:5-11"],
+            ["Galatians 6:11-18","parallel","2 Corinthians 5:16-21"],
+            ["Ephesians 1:3-6","parallel","Galatians 4:1-7"],
+            ["Ephesians 1:13-14","parallel","2 Corinthians 1:15-22"],
+            ["Ephesians 2:8-10","parallel","Romans 3:27-31"],
+            ["Ephesians 2:19-22","parallel","1 Corinthians 3:10-15"],
+            ["Ephesians 3:1-6","parallel","Galatians 3:23-29"],
+            ["Ephesians 4:11-16","parallel","1 Corinthians 12:21-27"],
+            ["Ephesians 4:29-32","recalls","Ephesians 1:13-14"],
+            ["Ephesians 5:8-14","parallel","Romans 13:11-14"],
+            ["Ephesians 6:18-20","parallel","Colossians 4:2-6"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
